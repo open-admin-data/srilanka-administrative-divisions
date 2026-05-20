@@ -1,0 +1,58 @@
+{
+  "id": "LK5109",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කෝරළේ පත්තු",
+    "en": "Koralai Pattu",
+    "slug": "koralai-pattu-lk5109"
+  },
+  "code": {
+    "id": "LK5109",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK51",
+    "level": 2,
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 16
+  },
+  "zip_codes": [
+    "30410"
+  ],
+  "geo": {
+    "lat": "7.908",
+    "lon": "81.549"
+  },
+  "metadata": {},
+  "source": {}
+}

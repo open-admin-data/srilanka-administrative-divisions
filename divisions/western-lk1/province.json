@@ -1,0 +1,31 @@
+{
+  "id": "LK1",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "බස්නාහිර පළාත",
+    "en": "Western",
+    "slug": "western-lk1"
+  },
+  "code": {
+    "id": "LK1",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "gnd": 2496,
+    "dsd": 40
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.828",
+    "lon": "80.033"
+  },
+  "metadata": {},
+  "source": {}
+}

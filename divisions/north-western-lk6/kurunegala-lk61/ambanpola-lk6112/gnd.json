@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "LK6112020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අබකොළවැව උතුර",
+      "en": "Abakolawewa North",
+      "slug": "abakolawewa-north-lk6112020"
+    },
+    "code": {
+      "id": "LK6112020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.928",
+      "lon": "80.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අබකොළවැව දකුණ",
+      "en": "Abakolawewa South",
+      "slug": "abakolawewa-south-lk6112070"
+    },
+    "code": {
+      "id": "LK6112070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.907",
+      "lon": "80.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹන්පොල උතුර",
+      "en": "Ambanpola North",
+      "slug": "ambanpola-north-lk6112030"
+    },
+    "code": {
+      "id": "LK6112030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.927",
+      "lon": "80.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹන්පොල දකුණ",
+      "en": "Ambanpola South",
+      "slug": "ambanpola-south-lk6112060"
+    },
+    "code": {
+      "id": "LK6112060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.918",
+      "lon": "80.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගම",
+      "en": "Amunugama",
+      "slug": "amunugama-lk6112025"
+    },
+    "code": {
+      "id": "LK6112025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.928",
+      "lon": "80.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බක්මීවැව",
+      "en": "Bakmeewewa",
+      "slug": "bakmeewewa-lk6112105"
+    },
+    "code": {
+      "id": "LK6112105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.885",
+      "lon": "80.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැලුන්ගල",
+      "en": "Belungala",
+      "slug": "belungala-lk6112015"
+    },
+    "code": {
+      "id": "LK6112015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.948",
+      "lon": "80.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරවැව",
+      "en": "Borawewa",
+      "slug": "borawewa-lk6112100"
+    },
+    "code": {
+      "id": "LK6112100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.888",
+      "lon": "80.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැතව",
+      "en": "Dethawa",
+      "slug": "dethawa-lk6112085"
+    },
+    "code": {
+      "id": "LK6112085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.888",
+      "lon": "80.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලබඩගම",
+      "en": "Ellabadagama",
+      "slug": "ellabadagama-lk6112055"
+    },
+    "code": {
+      "id": "LK6112055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.918",
+      "lon": "80.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාසිකොටේ නැගෙනහිර",
+      "en": "Kasikote East",
+      "slug": "kasikote-east-lk6112010"
+    },
+    "code": {
+      "id": "LK6112010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60706"
+    ],
+    "geo": {
+      "lat": "7.958",
+      "lon": "80.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාසිකොටේ බටහිර",
+      "en": "Kasikote West",
+      "slug": "kasikote-west-lk6112005"
+    },
+    "code": {
+      "id": "LK6112005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60706"
+    ],
+    "geo": {
+      "lat": "7.956",
+      "lon": "80.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැත්තපහුව",
+      "en": "Kettapahuwa",
+      "slug": "kettapahuwa-lk6112120"
+    },
+    "code": {
+      "id": "LK6112120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.877",
+      "lon": "80.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටියාව",
+      "en": "Kirimetiyawa",
+      "slug": "kirimetiyawa-lk6112065"
+    },
+    "code": {
+      "id": "LK6112065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.909",
+      "lon": "80.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ දිවුල්වැව",
+      "en": "Maha Divulwewa",
+      "slug": "maha-divulwewa-lk6112040"
+    },
+    "code": {
+      "id": "LK6112040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61514"
+    ],
+    "geo": {
+      "lat": "7.928",
+      "lon": "80.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැඩියාව",
+      "en": "Mediyawa",
+      "slug": "mediyawa-lk6112080"
+    },
+    "code": {
+      "id": "LK6112080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.885",
+      "lon": "80.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැකති කුඹුක්වැව",
+      "en": "Nekathi Kumbukwewa",
+      "slug": "nekathi-kumbukwewa-lk6112135"
+    },
+    "code": {
+      "id": "LK6112135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.866",
+      "lon": "80.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙළුම්පත්වැව",
+      "en": "Nelumpathwewa",
+      "slug": "nelumpathwewa-lk6112035"
+    },
+    "code": {
+      "id": "LK6112035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60706"
+    ],
+    "geo": {
+      "lat": "7.942",
+      "lon": "80.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පළාපත්වල",
+      "en": "Palapathwala",
+      "slug": "palapathwala-lk6112115"
+    },
+    "code": {
+      "id": "LK6112115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.884",
+      "lon": "80.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රනෝරුව",
+      "en": "Ranoruwa",
+      "slug": "ranoruwa-lk6112045"
+    },
+    "code": {
+      "id": "LK6112045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50212"
+    ],
+    "geo": {
+      "lat": "7.914",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොලව",
+      "en": "Rolawa",
+      "slug": "rolawa-lk6112125"
+    },
+    "code": {
+      "id": "LK6112125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.876",
+      "lon": "80.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සේරුගොඩ",
+      "en": "Serugoda",
+      "slug": "serugoda-lk6112075"
+    },
+    "code": {
+      "id": "LK6112075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60704"
+    ],
+    "geo": {
+      "lat": "7.9",
+      "lon": "80.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩ දිවුල්වැව",
+      "en": "Uda Divulwewa",
+      "slug": "uda-divulwewa-lk6112050"
+    },
+    "code": {
+      "id": "LK6112050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.917",
+      "lon": "80.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩංගාව",
+      "en": "Udangawa",
+      "slug": "udangawa-lk6112090"
+    },
+    "code": {
+      "id": "LK6112090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.904",
+      "lon": "80.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උදාගම",
+      "en": "Udhagama",
+      "slug": "udhagama-lk6112130"
+    },
+    "code": {
+      "id": "LK6112130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.857",
+      "lon": "80.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වළලිය",
+      "en": "Walaliya",
+      "slug": "walaliya-lk6112110"
+    },
+    "code": {
+      "id": "LK6112110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.868",
+      "lon": "80.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වදුරැස්ස",
+      "en": "Wanduressa",
+      "slug": "wanduressa-lk6112140"
+    },
+    "code": {
+      "id": "LK6112140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.855",
+      "lon": "80.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාගම්මන",
+      "en": "Waragammana",
+      "slug": "waragammana-lk6112095"
+    },
+    "code": {
+      "id": "LK6112095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6112",
+      "level": 3,
+      "name": {
+        "local": "අඹන්පොළ",
+        "en": "Ambanpola",
+        "slug": "ambanpola-lk6112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6112",
+        "level": 3,
+        "name": {
+          "local": "අඹන්පොළ",
+          "en": "Ambanpola",
+          "slug": "ambanpola-lk6112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.901",
+      "lon": "80.22"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

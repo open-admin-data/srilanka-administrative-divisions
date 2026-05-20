@@ -1,0 +1,31 @@
+{
+  "id": "LK8",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "ඌව පළාත",
+    "en": "Uva",
+    "slug": "uva-lk8"
+  },
+  "code": {
+    "id": "LK8",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "gnd": 886,
+    "dsd": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.954",
+    "lon": "81.235"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "LK8221060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආනපල්ලම",
+      "en": "Anapallama",
+      "slug": "anapallama-lk8221060"
+    },
+    "code": {
+      "id": "LK8221060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91206"
+    ],
+    "geo": {
+      "lat": "6.744",
+      "lon": "81.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආඳාවෙලයාය",
+      "en": "Andawelayaya",
+      "slug": "andawelayaya-lk8221080"
+    },
+    "code": {
+      "id": "LK8221080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.674",
+      "lon": "81.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලහරුව",
+      "en": "Balaharuwa",
+      "slug": "balaharuwa-lk8221130"
+    },
+    "code": {
+      "id": "LK8221130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91295"
+    ],
+    "geo": {
+      "lat": "6.538",
+      "lon": "81.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුදුරුවගල",
+      "en": "Buduruwagala",
+      "slug": "buduruwagala-lk8221075"
+    },
+    "code": {
+      "id": "LK8221075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.692",
+      "lon": "81.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙබරආර",
+      "en": "Debaraara",
+      "slug": "debaraara-lk8221135"
+    },
+    "code": {
+      "id": "LK8221135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.501",
+      "lon": "81.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිඹුලාමුරේ",
+      "en": "Dimbulamure",
+      "slug": "dimbulamure-lk8221035"
+    },
+    "code": {
+      "id": "LK8221035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91200"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "81.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතිලිවැව",
+      "en": "Ethiliwewa",
+      "slug": "ethiliwewa-lk8221120"
+    },
+    "code": {
+      "id": "LK8221120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91295"
+    ],
+    "geo": {
+      "lat": "6.592",
+      "lon": "81.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්බොක්ක",
+      "en": "Galbokka",
+      "slug": "galbokka-lk8221030"
+    },
+    "code": {
+      "id": "LK8221030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91204"
+    ],
+    "geo": {
+      "lat": "6.761",
+      "lon": "81.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳපානගල",
+      "en": "Handapanagala",
+      "slug": "handapanagala-lk8221105"
+    },
+    "code": {
+      "id": "LK8221105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.642",
+      "lon": "81.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතුල්කොටේ",
+      "en": "Kithulkote",
+      "slug": "kithulkote-lk8221140"
+    },
+    "code": {
+      "id": "LK8221140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.494",
+      "lon": "81.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටිකම්බොක්ක",
+      "en": "Kotikambokka",
+      "slug": "kotikambokka-lk8221025"
+    },
+    "code": {
+      "id": "LK8221025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91204"
+    ],
+    "geo": {
+      "lat": "6.772",
+      "lon": "81.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුගම",
+      "en": "Kurugama",
+      "slug": "kurugama-lk8221005"
+    },
+    "code": {
+      "id": "LK8221005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91204"
+    ],
+    "geo": {
+      "lat": "6.794",
+      "lon": "81.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහආරගම",
+      "en": "Mahaaragama",
+      "slug": "mahaaragama-lk8221110"
+    },
+    "code": {
+      "id": "LK8221110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.582",
+      "lon": "81.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙළුවගල",
+      "en": "Neluwagala",
+      "slug": "neluwagala-lk8221070"
+    },
+    "code": {
+      "id": "LK8221070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.673",
+      "lon": "81.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුගයාය",
+      "en": "Nugayaya",
+      "slug": "nugayaya-lk8221050"
+    },
+    "code": {
+      "id": "LK8221050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.703",
+      "lon": "81.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුබුදුවැව",
+      "en": "Pubuduwewa",
+      "slug": "pubuduwewa-lk8221065"
+    },
+    "code": {
+      "id": "LK8221065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.664",
+      "lon": "81.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්දෙනිගොඩයාය",
+      "en": "Randenigodayaya",
+      "slug": "randenigodayaya-lk8221100"
+    },
+    "code": {
+      "id": "LK8221100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.64",
+      "lon": "81.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්දෙණිය",
+      "en": "Randeniya",
+      "slug": "randeniya-lk8221010"
+    },
+    "code": {
+      "id": "LK8221010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91204"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "81.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිපුරගම",
+      "en": "Siripuragama",
+      "slug": "siripuragama-lk8221085"
+    },
+    "code": {
+      "id": "LK8221085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91295"
+    ],
+    "geo": {
+      "lat": "6.616",
+      "lon": "81.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාගුණය",
+      "en": "Siyambalagunaya",
+      "slug": "siyambalagunaya-lk8221015"
+    },
+    "code": {
+      "id": "LK8221015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91202"
+    ],
+    "geo": {
+      "lat": "6.803",
+      "lon": "81.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුදුපනාවෙල",
+      "en": "Sudupanawela",
+      "slug": "sudupanawela-lk8221020"
+    },
+    "code": {
+      "id": "LK8221020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91206"
+    ],
+    "geo": {
+      "lat": "6.76",
+      "lon": "81.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙළුල්ල ජනපදය",
+      "en": "Thelulla",
+      "slug": "thelulla-lk8221125"
+    },
+    "code": {
+      "id": "LK8221125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.602",
+      "lon": "81.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙළුල්ල",
+      "en": "Thelulla Colony",
+      "slug": "thelulla-colony-lk8221115"
+    },
+    "code": {
+      "id": "LK8221115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.563",
+      "lon": "81.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌව කුඩාඔය",
+      "en": "Uva Kudaoya",
+      "slug": "uva-kudaoya-lk8221145"
+    },
+    "code": {
+      "id": "LK8221145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91298"
+    ],
+    "geo": {
+      "lat": "6.542",
+      "lon": "81.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙහෙරයා‍ය",
+      "en": "Veherayaya",
+      "slug": "veherayaya-lk8221095"
+    },
+    "code": {
+      "id": "LK8221095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.641",
+      "lon": "81.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙහෙරයාය ජනපදය",
+      "en": "Veherayaya Colony",
+      "slug": "veherayaya-colony-lk8221090"
+    },
+    "code": {
+      "id": "LK8221090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.634",
+      "lon": "81.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරුණගම",
+      "en": "Warunagama",
+      "slug": "warunagama-lk8221055"
+    },
+    "code": {
+      "id": "LK8221055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91200"
+    ],
+    "geo": {
+      "lat": "6.712",
+      "lon": "81.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලවාය",
+      "en": "Wellawaya",
+      "slug": "wellawaya-lk8221040"
+    },
+    "code": {
+      "id": "LK8221040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91200"
+    ],
+    "geo": {
+      "lat": "6.722",
+      "lon": "81.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාලබෝව",
+      "en": "Yalabowa",
+      "slug": "yalabowa-lk8221045"
+    },
+    "code": {
+      "id": "LK8221045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8221",
+      "level": 3,
+      "name": {
+        "local": "වැල්ලවාය",
+        "en": "Wellawaya",
+        "slug": "wellawaya-lk8221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8221",
+        "level": 3,
+        "name": {
+          "local": "වැල්ලවාය",
+          "en": "Wellawaya",
+          "slug": "wellawaya-lk8221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91200"
+    ],
+    "geo": {
+      "lat": "6.715",
+      "lon": "81.099"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

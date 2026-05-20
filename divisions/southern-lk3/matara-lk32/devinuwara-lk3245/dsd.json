@@ -1,0 +1,58 @@
+{
+  "id": "LK3245",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දෙවිනුවර",
+    "en": "Devinuwara",
+    "slug": "devinuwara-lk3245"
+  },
+  "code": {
+    "id": "LK3245",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK32",
+    "level": 2,
+    "name": {
+      "local": "මාතර දිස්ත්‍රික්ක",
+      "en": "Matara",
+      "slug": "matara-lk32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 41
+  },
+  "zip_codes": [
+    "81030"
+  ],
+  "geo": {
+    "lat": "5.973",
+    "lon": "80.633"
+  },
+  "metadata": {},
+  "source": {}
+}

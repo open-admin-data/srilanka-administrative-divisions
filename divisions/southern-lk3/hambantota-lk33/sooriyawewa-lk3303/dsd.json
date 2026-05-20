@@ -1,0 +1,58 @@
+{
+  "id": "LK3303",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "සූරියවැව",
+    "en": "Sooriyawewa",
+    "slug": "sooriyawewa-lk3303"
+  },
+  "code": {
+    "id": "LK3303",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK33",
+    "level": 2,
+    "name": {
+      "local": "හම්බන්තොට දිස්ත්‍",
+      "en": "Hambantota",
+      "slug": "hambantota-lk33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 21
+  },
+  "zip_codes": [
+    "70230"
+  ],
+  "geo": {
+    "lat": "6.298",
+    "lon": "80.997"
+  },
+  "metadata": {},
+  "source": {}
+}

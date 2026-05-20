@@ -1,0 +1,5462 @@
+[
+  {
+    "id": "LK6187005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අහුගොඩ නැගෙනහිර",
+      "en": "Ahugoda East",
+      "slug": "ahugoda-east-lk6187005"
+    },
+    "code": {
+      "id": "LK6187005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "80.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද අහුගොඩ",
+      "en": "Ahugoda Meda",
+      "slug": "ahugoda-meda-lk6187030"
+    },
+    "code": {
+      "id": "LK6187030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.427",
+      "lon": "80.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අහුගොඩ බටහිර",
+      "en": "Ahugoda West",
+      "slug": "ahugoda-west-lk6187035"
+    },
+    "code": {
+      "id": "LK6187035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.426",
+      "lon": "80.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගම",
+      "en": "Amunugama",
+      "slug": "amunugama-lk6187010"
+    },
+    "code": {
+      "id": "LK6187010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "80.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආරගොඩ",
+      "en": "Aragoda",
+      "slug": "aragoda-lk6187280"
+    },
+    "code": {
+      "id": "LK6187280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.368",
+      "lon": "80.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරඹේපොල",
+      "en": "Arambepola",
+      "slug": "arambepola-lk6187110"
+    },
+    "code": {
+      "id": "LK6187110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.396",
+      "lon": "80.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බන්දාව",
+      "en": "Bandawa",
+      "slug": "bandawa-lk6187245"
+    },
+    "code": {
+      "id": "LK6187245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.356",
+      "lon": "80.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බරහැලගමුව",
+      "en": "Barahelagamuwa",
+      "slug": "barahelagamuwa-lk6187225"
+    },
+    "code": {
+      "id": "LK6187225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.368",
+      "lon": "80.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැවිල්ගමුව නැගෙනහ",
+      "en": "Bevilgamuwa East",
+      "slug": "bevilgamuwa-east-lk6187120"
+    },
+    "code": {
+      "id": "LK6187120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.399",
+      "lon": "80.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැවිල්ගමුව බටහිර",
+      "en": "Bevilgamuwa West",
+      "slug": "bevilgamuwa-west-lk6187125"
+    },
+    "code": {
+      "id": "LK6187125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.4",
+      "lon": "80.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගොල්ල",
+      "en": "Delgolla",
+      "slug": "delgolla-lk6187335"
+    },
+    "code": {
+      "id": "LK6187335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.345",
+      "lon": "80.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැඹෑගොඩ",
+      "en": "Dembegoda",
+      "slug": "dembegoda-lk6187135"
+    },
+    "code": {
+      "id": "LK6187135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.395",
+      "lon": "80.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙණගමුව",
+      "en": "Denagamuwa",
+      "slug": "denagamuwa-lk6187290"
+    },
+    "code": {
+      "id": "LK6187290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාලේපොල",
+      "en": "Dewalepola",
+      "slug": "dewalepola-lk6187230"
+    },
+    "code": {
+      "id": "LK6187230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.368",
+      "lon": "80.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙවටේගෙදර",
+      "en": "Dewategedara",
+      "slug": "dewategedara-lk6187045"
+    },
+    "code": {
+      "id": "LK6187045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.412",
+      "lon": "80.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්කුඹුර",
+      "en": "Divulkumbura",
+      "slug": "divulkumbura-lk6187240"
+    },
+    "code": {
+      "id": "LK6187240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.356",
+      "lon": "80.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඈගල්ල",
+      "en": "Egalla",
+      "slug": "egalla-lk6187150"
+    },
+    "code": {
+      "id": "LK6187150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.387",
+      "lon": "80.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹලවත්ත",
+      "en": "Embalawatta",
+      "slug": "embalawatta-lk6187070"
+    },
+    "code": {
+      "id": "LK6187070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.401",
+      "lon": "80.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඈපාකන්ද",
+      "en": "Epakanda",
+      "slug": "epakanda-lk6187325"
+    },
+    "code": {
+      "id": "LK6187325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.341",
+      "lon": "80.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලබඩගම",
+      "en": "Galbadagama",
+      "slug": "galbadagama-lk6187390"
+    },
+    "code": {
+      "id": "LK6187390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "80.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලෙනමුල්ල",
+      "en": "Gallenamulla",
+      "slug": "gallenamulla-lk6187155"
+    },
+    "code": {
+      "id": "LK6187155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.371",
+      "lon": "80.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්මන",
+      "en": "Gammana",
+      "slug": "gammana-lk6187015"
+    },
+    "code": {
+      "id": "LK6187015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.415",
+      "lon": "80.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගොඩ උතුර",
+      "en": "Ganegoda North",
+      "slug": "ganegoda-north-lk6187330"
+    },
+    "code": {
+      "id": "LK6187330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගොඩ දකුණ",
+      "en": "Ganegoda South",
+      "slug": "ganegoda-south-lk6187370"
+    },
+    "code": {
+      "id": "LK6187370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.335",
+      "lon": "80.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගින්නේරිය",
+      "en": "Ginneriya",
+      "slug": "ginneriya-lk6187055"
+    },
+    "code": {
+      "id": "LK6187055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.404",
+      "lon": "80.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩවෙල",
+      "en": "Godawela",
+      "slug": "godawela-lk6187300"
+    },
+    "code": {
+      "id": "LK6187300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.348",
+      "lon": "80.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩිගමුව",
+      "en": "Godigamuwa",
+      "slug": "godigamuwa-lk6187345"
+    },
+    "code": {
+      "id": "LK6187345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60312"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරොක්ගහපොත්ත",
+      "en": "Gorokgahapotta",
+      "slug": "gorokgahapotta-lk6187340"
+    },
+    "code": {
+      "id": "LK6187340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.351",
+      "lon": "80.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඹරව",
+      "en": "Habarawa",
+      "slug": "habarawa-lk6187065"
+    },
+    "code": {
+      "id": "LK6187065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "80.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳුගල",
+      "en": "Handugala",
+      "slug": "handugala-lk6187115"
+    },
+    "code": {
+      "id": "LK6187115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.394",
+      "lon": "80.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හතලිස්පහුව",
+      "en": "Hathalispahuwa",
+      "slug": "hathalispahuwa-lk6187250"
+    },
+    "code": {
+      "id": "LK6187250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.364",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරිපත්වැල්ල",
+      "en": "Hiripathwella",
+      "slug": "hiripathwella-lk6187050"
+    },
+    "code": {
+      "id": "LK6187050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.41",
+      "lon": "80.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොඳැල්ල",
+      "en": "Hondella",
+      "slug": "hondella-lk6187215"
+    },
+    "code": {
+      "id": "LK6187215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ උඩපොල",
+      "en": "Ihala Udapola",
+      "slug": "ihala-udapola-lk6187235"
+    },
+    "code": {
+      "id": "LK6187235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.367",
+      "lon": "80.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඹුලාන",
+      "en": "Imbulana",
+      "slug": "imbulana-lk6187140"
+    },
+    "code": {
+      "id": "LK6187140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "80.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඹුල්ගොඩ",
+      "en": "Imbulgoda",
+      "slug": "imbulgoda-lk6187220"
+    },
+    "code": {
+      "id": "LK6187220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.375",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුහෙන්දිවෙල",
+      "en": "Kaluhendiwala",
+      "slug": "kaluhendiwala-lk6187165"
+    },
+    "code": {
+      "id": "LK6187165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.381",
+      "lon": "80.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැබිලිත්තාවල",
+      "en": "Kebilittawala",
+      "slug": "kebilittawala-lk6187145"
+    },
+    "code": {
+      "id": "LK6187145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.382",
+      "lon": "80.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දහේන",
+      "en": "Kendahena",
+      "slug": "kendahena-lk6187195"
+    },
+    "code": {
+      "id": "LK6187195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.377",
+      "lon": "80.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලඹලාමුල්ල",
+      "en": "Kolambalamulla",
+      "slug": "kolambalamulla-lk6187175"
+    },
+    "code": {
+      "id": "LK6187175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.389",
+      "lon": "80.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොල්ලුර",
+      "en": "Kollura",
+      "slug": "kollura-lk6187260"
+    },
+    "code": {
+      "id": "LK6187260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.357",
+      "lon": "80.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරදොළුව",
+      "en": "Koradoluwa",
+      "slug": "koradoluwa-lk6187185"
+    },
+    "code": {
+      "id": "LK6187185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.385",
+      "lon": "80.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටඹුලේ",
+      "en": "Kotambule",
+      "slug": "kotambule-lk6187305"
+    },
+    "code": {
+      "id": "LK6187305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.349",
+      "lon": "80.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුලීපිටිය උතුර",
+      "en": "Kuleepitiya North",
+      "slug": "kuleepitiya-north-lk6187365"
+    },
+    "code": {
+      "id": "LK6187365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.336",
+      "lon": "80.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුලීපිටිය දකුණ",
+      "en": "Kuleepitiya South",
+      "slug": "kuleepitiya-south-lk6187405"
+    },
+    "code": {
+      "id": "LK6187405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරීපොත්ත",
+      "en": "Kureepotta",
+      "slug": "kureepotta-lk6187105"
+    },
+    "code": {
+      "id": "LK6187105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.409",
+      "lon": "80.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලිහිණිගිරිය",
+      "en": "Lihinigiriya",
+      "slug": "lihinigiriya-lk6187075"
+    },
+    "code": {
+      "id": "LK6187075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.41",
+      "lon": "80.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩලගම",
+      "en": "Madalagama",
+      "slug": "madalagama-lk6187295"
+    },
+    "code": {
+      "id": "LK6187295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.344",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහපිටිය",
+      "en": "Mahapitiya",
+      "slug": "mahapitiya-lk6187040"
+    },
+    "code": {
+      "id": "LK6187040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.413",
+      "lon": "80.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මණ්ඩාවෙල",
+      "en": "Mandawela",
+      "slug": "mandawela-lk6187100"
+    },
+    "code": {
+      "id": "LK6187100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.417",
+      "lon": "80.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මානින්ගමුව",
+      "en": "Maningamuwa",
+      "slug": "maningamuwa-lk6187090"
+    },
+    "code": {
+      "id": "LK6187090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.405",
+      "lon": "80.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතගම",
+      "en": "Mawathagama",
+      "slug": "mawathagama-lk6187095"
+    },
+    "code": {
+      "id": "LK6187095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.412",
+      "lon": "80.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවත්ත",
+      "en": "Mawatta",
+      "slug": "mawatta-lk6187310"
+    },
+    "code": {
+      "id": "LK6187310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60314"
+    ],
+    "geo": {
+      "lat": "7.363",
+      "lon": "80.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද කළුගමුව",
+      "en": "Medalassa Kalugamuwa",
+      "slug": "medalassa-kalugamuwa-lk6187080"
+    },
+    "code": {
+      "id": "LK6187080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.403",
+      "lon": "80.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද්දලන්ද",
+      "en": "Meddalanda",
+      "slug": "meddalanda-lk6187380"
+    },
+    "code": {
+      "id": "LK6187380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරුගම",
+      "en": "Morugama",
+      "slug": "morugama-lk6187385"
+    },
+    "code": {
+      "id": "LK6187385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.324",
+      "lon": "80.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නහකොටාමඩ",
+      "en": "Nahakotamada",
+      "slug": "nahakotamada-lk6187275"
+    },
+    "code": {
+      "id": "LK6187275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60308"
+    ],
+    "geo": {
+      "lat": "7.368",
+      "lon": "80.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔරුලියද්ද",
+      "en": "Oruliyadda",
+      "slug": "oruliyadda-lk6187420"
+    },
+    "code": {
+      "id": "LK6187420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71046"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "80.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනලිය උතුර",
+      "en": "Panaliya North",
+      "slug": "panaliya-north-lk6187355"
+    },
+    "code": {
+      "id": "LK6187355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60312"
+    ],
+    "geo": {
+      "lat": "7.338",
+      "lon": "80.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනලිය දකුණ",
+      "en": "Panaliya South",
+      "slug": "panaliya-south-lk6187415"
+    },
+    "code": {
+      "id": "LK6187415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60312"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "80.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරබැවිල",
+      "en": "Parabevila",
+      "slug": "parabevila-lk6187180"
+    },
+    "code": {
+      "id": "LK6187180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.391",
+      "lon": "80.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්අඹේ",
+      "en": "Polambe",
+      "slug": "polambe-lk6187210"
+    },
+    "code": {
+      "id": "LK6187210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.374",
+      "lon": "80.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගහවෙල උතුර",
+      "en": "Polgahawela North",
+      "slug": "polgahawela-north-lk6187375"
+    },
+    "code": {
+      "id": "LK6187375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගහවෙල දකුණ",
+      "en": "Polgahawela South",
+      "slug": "polgahawela-south-lk6187400"
+    },
+    "code": {
+      "id": "LK6187400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "80.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්පිටිය උතුර",
+      "en": "Polpitiya North",
+      "slug": "polpitiya-north-lk6187200"
+    },
+    "code": {
+      "id": "LK6187200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්පිටිය දකුණ",
+      "en": "Polpitiya South",
+      "slug": "polpitiya-south-lk6187270"
+    },
+    "code": {
+      "id": "LK6187270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.375",
+      "lon": "80.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූජාපිටිය",
+      "en": "Poojapitiya",
+      "slug": "poojapitiya-lk6187205"
+    },
+    "code": {
+      "id": "LK6187205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.377",
+      "lon": "80.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොතුහැර නැගෙනහිර",
+      "en": "Pothuhera East",
+      "slug": "pothuhera-east-lk6187020"
+    },
+    "code": {
+      "id": "LK6187020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.417",
+      "lon": "80.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොතුහැර බටහිර",
+      "en": "Pothuhera West",
+      "slug": "pothuhera-west-lk6187025"
+    },
+    "code": {
+      "id": "LK6187025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.419",
+      "lon": "80.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්ගොඩ",
+      "en": "Rathmalgoda",
+      "slug": "rathmalgoda-lk6187255"
+    },
+    "code": {
+      "id": "LK6187255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.366",
+      "lon": "80.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙරපිස්වත්ත",
+      "en": "Serapees Watta",
+      "slug": "serapees-watta-lk6187410"
+    },
+    "code": {
+      "id": "LK6187410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71055"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "80.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුනිලගම",
+      "en": "Sunilagama",
+      "slug": "sunilagama-lk6187285"
+    },
+    "code": {
+      "id": "LK6187285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60308"
+    ],
+    "geo": {
+      "lat": "7.357",
+      "lon": "80.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ටැංපාන",
+      "en": "Tenpana",
+      "slug": "tenpana-lk6187360"
+    },
+    "code": {
+      "id": "LK6187360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60312"
+    ],
+    "geo": {
+      "lat": "7.338",
+      "lon": "80.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලවත්තේගෙදර",
+      "en": "Thalawattegedara",
+      "slug": "thalawattegedara-lk6187170"
+    },
+    "code": {
+      "id": "LK6187170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.389",
+      "lon": "80.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තියඩෝර්වත්ත",
+      "en": "Thiyador Watta",
+      "slug": "thiyador-watta-lk6187130"
+    },
+    "code": {
+      "id": "LK6187130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60330"
+    ],
+    "geo": {
+      "lat": "7.411",
+      "lon": "80.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩපොල",
+      "en": "Udapola",
+      "slug": "udapola-lk6187160"
+    },
+    "code": {
+      "id": "LK6187160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.367",
+      "lon": "80.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුකේදෙණිය",
+      "en": "Udukedeniya",
+      "slug": "udukedeniya-lk6187350"
+    },
+    "code": {
+      "id": "LK6187350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71113"
+    ],
+    "geo": {
+      "lat": "7.357",
+      "lon": "80.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වදාකඩ",
+      "en": "Wadakada",
+      "slug": "wadakada-lk6187060"
+    },
+    "code": {
+      "id": "LK6187060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60318"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "80.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලගම්මුල්ල",
+      "en": "Walagammulla",
+      "slug": "walagammulla-lk6187190"
+    },
+    "code": {
+      "id": "LK6187190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71115"
+    ],
+    "geo": {
+      "lat": "7.389",
+      "lon": "80.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරගල",
+      "en": "Weeragala",
+      "slug": "weeragala-lk6187315"
+    },
+    "code": {
+      "id": "LK6187315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.348",
+      "lon": "80.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිගොඩපිටිය",
+      "en": "Weligodapitiya",
+      "slug": "weligodapitiya-lk6187395"
+    },
+    "code": {
+      "id": "LK6187395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71046"
+    ],
+    "geo": {
+      "lat": "7.321",
+      "lon": "80.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලෑව",
+      "en": "Wellewa",
+      "slug": "wellewa-lk6187265"
+    },
+    "code": {
+      "id": "LK6187265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60304"
+    ],
+    "geo": {
+      "lat": "7.365",
+      "lon": "80.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිහේන",
+      "en": "Yatihena",
+      "slug": "yatihena-lk6187085"
+    },
+    "code": {
+      "id": "LK6187085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60060"
+    ],
+    "geo": {
+      "lat": "7.415",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යෝගමුවාකන්ද",
+      "en": "Yogamuwakanda",
+      "slug": "yogamuwakanda-lk6187320"
+    },
+    "code": {
+      "id": "LK6187320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6187",
+      "level": 3,
+      "name": {
+        "local": "පොල්ගහවෙල",
+        "en": "Polgahawela",
+        "slug": "polgahawela-lk6187"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6187",
+        "level": 3,
+        "name": {
+          "local": "පොල්ගහවෙල",
+          "en": "Polgahawela",
+          "slug": "polgahawela-lk6187"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60300"
+    ],
+    "geo": {
+      "lat": "7.336",
+      "lon": "80.286"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

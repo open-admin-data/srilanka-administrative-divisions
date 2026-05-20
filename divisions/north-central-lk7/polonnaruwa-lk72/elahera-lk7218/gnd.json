@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "LK7218120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අතරගල්ලෑව",
+      "en": "Atharagallewa",
+      "slug": "atharagallewa-lk7218120"
+    },
+    "code": {
+      "id": "LK7218120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.746",
+      "lon": "80.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තනකඩවල උතුර",
+      "en": "Attanakadawala North",
+      "slug": "attanakadawala-north-lk7218040"
+    },
+    "code": {
+      "id": "LK7218040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.88",
+      "lon": "80.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තනකඩවල දකුණ",
+      "en": "Attanakadawala South",
+      "slug": "attanakadawala-south-lk7218045"
+    },
+    "code": {
+      "id": "LK7218045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51100"
+    ],
+    "geo": {
+      "lat": "7.867",
+      "lon": "80.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තනකඩවල බටහිර",
+      "en": "Attanakadawala West",
+      "slug": "attanakadawala-west-lk7218025"
+    },
+    "code": {
+      "id": "LK7218025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51100"
+    ],
+    "geo": {
+      "lat": "7.901",
+      "lon": "80.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බකමූණ",
+      "en": "Bakamoona",
+      "slug": "bakamoona-lk7218110"
+    },
+    "code": {
+      "id": "LK7218110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.776",
+      "lon": "80.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දමනයාය",
+      "en": "Damanayaya",
+      "slug": "damanayaya-lk7218095"
+    },
+    "code": {
+      "id": "LK7218095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.797",
+      "lon": "80.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියබෙදුම",
+      "en": "Diyabeduma",
+      "slug": "diyabeduma-lk7218015"
+    },
+    "code": {
+      "id": "LK7218015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.905",
+      "lon": "80.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇළහැර",
+      "en": "Elahera",
+      "slug": "elahera-lk7218100"
+    },
+    "code": {
+      "id": "LK7218100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51256"
+    ],
+    "geo": {
+      "lat": "7.755",
+      "lon": "80.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ග‍ඟේයාය",
+      "en": "Gangeyaya",
+      "slug": "gangeyaya-lk7218085"
+    },
+    "code": {
+      "id": "LK7218085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51244"
+    ],
+    "geo": {
+      "lat": "7.792",
+      "lon": "80.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හීරටිය",
+      "en": "Heeratiya",
+      "slug": "heeratiya-lk7218105"
+    },
+    "code": {
+      "id": "LK7218105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.767",
+      "lon": "80.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහකුළුවැව",
+      "en": "Ihakuluwewa",
+      "slug": "ihakuluwewa-lk7218005"
+    },
+    "code": {
+      "id": "LK7218005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.954",
+      "lon": "80.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉකිරිවැව",
+      "en": "Ikiriwewa",
+      "slug": "ikiriwewa-lk7218050"
+    },
+    "code": {
+      "id": "LK7218050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51235"
+    ],
+    "geo": {
+      "lat": "7.851",
+      "lon": "80.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහටගහපිටිය",
+      "en": "Kahatagahapitiya",
+      "slug": "kahatagahapitiya-lk7218055"
+    },
+    "code": {
+      "id": "LK7218055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.863",
+      "lon": "80.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකැලියාව",
+      "en": "Katukeliyawa",
+      "slug": "katukeliyawa-lk7218010"
+    },
+    "code": {
+      "id": "LK7218010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51026"
+    ],
+    "geo": {
+      "lat": "7.954",
+      "lon": "80.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිඔය",
+      "en": "Kirioya",
+      "slug": "kirioya-lk7218140"
+    },
+    "code": {
+      "id": "LK7218140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51258"
+    ],
+    "geo": {
+      "lat": "7.704",
+      "lon": "80.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝඳුරුවාව",
+      "en": "Konduruwawa",
+      "slug": "konduruwawa-lk7218020"
+    },
+    "code": {
+      "id": "LK7218020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.913",
+      "lon": "80.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝට්ටපිටිය උතුර",
+      "en": "Kottapitiya North",
+      "slug": "kottapitiya-north-lk7218090"
+    },
+    "code": {
+      "id": "LK7218090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51244"
+    ],
+    "geo": {
+      "lat": "7.795",
+      "lon": "80.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝට්ටපිටිය දකුණ",
+      "en": "Kottapitiya South",
+      "slug": "kottapitiya-south-lk7218075"
+    },
+    "code": {
+      "id": "LK7218075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.803",
+      "lon": "80.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමාරඇල්ල",
+      "en": "Kumaraella",
+      "slug": "kumaraella-lk7218135"
+    },
+    "code": {
+      "id": "LK7218135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51256"
+    ],
+    "geo": {
+      "lat": "7.742",
+      "lon": "80.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩුදමන",
+      "en": "Madudamana",
+      "slug": "madudamana-lk7218035"
+    },
+    "code": {
+      "id": "LK7218035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.871",
+      "lon": "80.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මළුවේයාය",
+      "en": "Maluweyaya",
+      "slug": "maluweyaya-lk7218125"
+    },
+    "code": {
+      "id": "LK7218125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.756",
+      "lon": "80.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිකපිටිය",
+      "en": "Nikapitiya",
+      "slug": "nikapitiya-lk7218060"
+    },
+    "code": {
+      "id": "LK7218060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51235"
+    ],
+    "geo": {
+      "lat": "7.819",
+      "lon": "80.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔරුබැඳිසියඹලාව",
+      "en": "Orubendi Siyambalawa",
+      "slug": "orubendi-siyambalawa-lk7218130"
+    },
+    "code": {
+      "id": "LK7218130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51256"
+    ],
+    "geo": {
+      "lat": "7.753",
+      "lon": "80.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රඳවිගෙඔය",
+      "en": "Radavigeoya",
+      "slug": "radavigeoya-lk7218030"
+    },
+    "code": {
+      "id": "LK7218030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.894",
+      "lon": "80.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සරුබිම",
+      "en": "Sarubima",
+      "slug": "sarubima-lk7218065"
+    },
+    "code": {
+      "id": "LK7218065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51235"
+    ],
+    "geo": {
+      "lat": "7.834",
+      "lon": "80.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෑගල",
+      "en": "Segala",
+      "slug": "segala-lk7218070"
+    },
+    "code": {
+      "id": "LK7218070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51244"
+    ],
+    "geo": {
+      "lat": "7.831",
+      "lon": "80.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිකඳුයාය",
+      "en": "Sirikaduyaya",
+      "slug": "sirikaduyaya-lk7218115"
+    },
+    "code": {
+      "id": "LK7218115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51250"
+    ],
+    "geo": {
+      "lat": "7.781",
+      "lon": "80.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෝමිල්ස්",
+      "en": "Somils",
+      "slug": "somils-lk7218080"
+    },
+    "code": {
+      "id": "LK7218080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7218",
+      "level": 3,
+      "name": {
+        "local": "ඇලහැර",
+        "en": "Elahera",
+        "slug": "elahera-lk7218"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7218",
+        "level": 3,
+        "name": {
+          "local": "ඇලහැර",
+          "en": "Elahera",
+          "slug": "elahera-lk7218"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51244"
+    ],
+    "geo": {
+      "lat": "7.811",
+      "lon": "80.839"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

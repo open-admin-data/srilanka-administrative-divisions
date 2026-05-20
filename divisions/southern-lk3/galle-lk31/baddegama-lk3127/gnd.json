@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "LK3127255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඳුරත්විල",
+      "en": "Adurathvila",
+      "slug": "adurathvila-lk3127255"
+    },
+    "code": {
+      "id": "LK3127255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.121",
+      "lon": "80.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බද්දේගම නැගෙනහිර",
+      "en": "Baddegama East",
+      "slug": "baddegama-east-lk3127050"
+    },
+    "code": {
+      "id": "LK3127050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.167",
+      "lon": "80.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බද්දේගම උතුර",
+      "en": "Baddegama North",
+      "slug": "baddegama-north-lk3127025"
+    },
+    "code": {
+      "id": "LK3127025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.174",
+      "lon": "80.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බද්දේගම දකුණ",
+      "en": "Baddegama South",
+      "slug": "baddegama-south-lk3127060"
+    },
+    "code": {
+      "id": "LK3127060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බද්දේගම නගරය",
+      "en": "Baddegama Town",
+      "slug": "baddegama-town-lk3127020"
+    },
+    "code": {
+      "id": "LK3127020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.172",
+      "lon": "80.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගොඩ",
+      "en": "Balagoda",
+      "slug": "balagoda-lk3127265"
+    },
+    "code": {
+      "id": "LK3127265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.114",
+      "lon": "80.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටකැටිය",
+      "en": "Bataketiya",
+      "slug": "bataketiya-lk3127090"
+    },
+    "code": {
+      "id": "LK3127090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.151",
+      "lon": "80.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරළුකඩ",
+      "en": "Boralukada",
+      "slug": "boralukada-lk3127105"
+    },
+    "code": {
+      "id": "LK3127105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.152",
+      "lon": "80.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්ගොඩ",
+      "en": "Dodangoda",
+      "slug": "dodangoda-lk3127175"
+    },
+    "code": {
+      "id": "LK3127175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.132",
+      "lon": "80.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලකන්ද වතුරාව",
+      "en": "Ellakanda Wathurawa",
+      "slug": "ellakanda-wathurawa-lk3127045"
+    },
+    "code": {
+      "id": "LK3127045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80212"
+    ],
+    "geo": {
+      "lat": "6.169",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම නැගෙනහිර",
+      "en": "Ganegama East",
+      "slug": "ganegama-east-lk3127145"
+    },
+    "code": {
+      "id": "LK3127145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.145",
+      "lon": "80.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම උතුර",
+      "en": "Ganegama North",
+      "slug": "ganegama-north-lk3127095"
+    },
+    "code": {
+      "id": "LK3127095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම දකුණ",
+      "en": "Ganegama South",
+      "slug": "ganegama-south-lk3127150"
+    },
+    "code": {
+      "id": "LK3127150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.145",
+      "lon": "80.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම බටහිර",
+      "en": "Ganegama West",
+      "slug": "ganegama-west-lk3127155"
+    },
+    "code": {
+      "id": "LK3127155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.138",
+      "lon": "80.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිනිමැල්ලගහ නැගෙන",
+      "en": "Ginimellagaha East",
+      "slug": "ginimellagaha-east-lk3127170"
+    },
+    "code": {
+      "id": "LK3127170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.129",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිනිමැල්ලගහ දකුණ",
+      "en": "Ginimellagaha South",
+      "slug": "ginimellagaha-south-lk3127270"
+    },
+    "code": {
+      "id": "LK3127270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.129",
+      "lon": "80.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිනිමැල්ලගහ බටහිර",
+      "en": "Ginimellagaha West",
+      "slug": "ginimellagaha-west-lk3127165"
+    },
+    "code": {
+      "id": "LK3127165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.134",
+      "lon": "80.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනපුර",
+      "en": "Gonapura",
+      "slug": "gonapura-lk3127290"
+    },
+    "code": {
+      "id": "LK3127290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80042"
+    ],
+    "geo": {
+      "lat": "6.106",
+      "lon": "80.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොතටුව",
+      "en": "Gothatuwa",
+      "slug": "gothatuwa-lk3127065"
+    },
+    "code": {
+      "id": "LK3127065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පාතොට",
+      "en": "Halpathota",
+      "slug": "halpathota-lk3127015"
+    },
+    "code": {
+      "id": "LK3127015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.174",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පාතොට මධ්‍යම",
+      "en": "Halpathota Central",
+      "slug": "halpathota-central-lk3127010"
+    },
+    "code": {
+      "id": "LK3127010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80332"
+    ],
+    "geo": {
+      "lat": "6.17",
+      "lon": "80.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැම්මෑලිය",
+      "en": "Hemmeliya",
+      "slug": "hemmeliya-lk3127040"
+    },
+    "code": {
+      "id": "LK3127040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80212"
+    ],
+    "geo": {
+      "lat": "6.18",
+      "lon": "80.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගම්පිට",
+      "en": "Horagampita",
+      "slug": "horagampita-lk3127295"
+    },
+    "code": {
+      "id": "LK3127295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80042"
+    ],
+    "geo": {
+      "lat": "6.096",
+      "lon": "80.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගම්පිට මධ්‍යම",
+      "en": "Horagampita Central",
+      "slug": "horagampita-central-lk3127285"
+    },
+    "code": {
+      "id": "LK3127285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80042"
+    ],
+    "geo": {
+      "lat": "6.107",
+      "lon": "80.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාසිදෙණිය",
+      "en": "Kasideniya",
+      "slug": "kasideniya-lk3127200"
+    },
+    "code": {
+      "id": "LK3127200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.13",
+      "lon": "80.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කීඹිඇල",
+      "en": "Keembiela",
+      "slug": "keembiela-lk3127190"
+    },
+    "code": {
+      "id": "LK3127190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.134",
+      "lon": "80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙරදේවල",
+      "en": "Keradewala",
+      "slug": "keradewala-lk3127080"
+    },
+    "code": {
+      "id": "LK3127080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.143",
+      "lon": "80.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහොඹනාදෙණිය",
+      "en": "Kohombanadeniya",
+      "slug": "kohombanadeniya-lk3127195"
+    },
+    "code": {
+      "id": "LK3127195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.115",
+      "lon": "80.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටගොඩ",
+      "en": "Kotagoda",
+      "slug": "kotagoda-lk3127035"
+    },
+    "code": {
+      "id": "LK3127035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80212"
+    ],
+    "geo": {
+      "lat": "6.18",
+      "lon": "80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේල්කඩ",
+      "en": "Lelkada",
+      "slug": "lelkada-lk3127160"
+    },
+    "code": {
+      "id": "LK3127160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.138",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩොල්දූව",
+      "en": "Madoldoowa",
+      "slug": "madoldoowa-lk3127085"
+    },
+    "code": {
+      "id": "LK3127085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.144",
+      "lon": "80.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහහේන්ගොඩ",
+      "en": "Mahahengoda",
+      "slug": "mahahengoda-lk3127110"
+    },
+    "code": {
+      "id": "LK3127110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.162",
+      "lon": "80.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහලපිටිය",
+      "en": "Mahalapitiya",
+      "slug": "mahalapitiya-lk3127120"
+    },
+    "code": {
+      "id": "LK3127120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80212"
+    ],
+    "geo": {
+      "lat": "6.169",
+      "lon": "80.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාජුවාන",
+      "en": "Majuwana",
+      "slug": "majuwana-lk3127070"
+    },
+    "code": {
+      "id": "LK3127070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.149",
+      "lon": "80.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයාපාමුල",
+      "en": "Nayapamula",
+      "slug": "nayapamula-lk3127030"
+    },
+    "code": {
+      "id": "LK3127030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.176",
+      "lon": "80.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කීඹිය",
+      "en": "Pahala Keembiya",
+      "slug": "pahala-keembiya-lk3127245"
+    },
+    "code": {
+      "id": "LK3127245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.124",
+      "lon": "80.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලගොඩ",
+      "en": "Pilagoda",
+      "slug": "pilagoda-lk3127140"
+    },
+    "code": {
+      "id": "LK3127140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.145",
+      "lon": "80.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටුවල්ගොඩ",
+      "en": "Pituwalgoda",
+      "slug": "pituwalgoda-lk3127275"
+    },
+    "code": {
+      "id": "LK3127275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.123",
+      "lon": "80.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සන්දරවල",
+      "en": "Sandarawala",
+      "slug": "sandarawala-lk3127100"
+    },
+    "code": {
+      "id": "LK3127100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.154",
+      "lon": "80.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලිකඩ",
+      "en": "Thelikada",
+      "slug": "thelikada-lk3127180"
+    },
+    "code": {
+      "id": "LK3127180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.123",
+      "lon": "80.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලිකඩ නගරය",
+      "en": "Thelikada Nagaraya",
+      "slug": "thelikada-nagaraya-lk3127280"
+    },
+    "code": {
+      "id": "LK3127280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.116",
+      "lon": "80.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිලකඋදාගම",
+      "en": "Thilaka Udagama",
+      "slug": "thilaka-udagama-lk3127135"
+    },
+    "code": {
+      "id": "LK3127135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.142",
+      "lon": "80.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පිට උතුර",
+      "en": "Walpita North",
+      "slug": "walpita-north-lk3127185"
+    },
+    "code": {
+      "id": "LK3127185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.121",
+      "lon": "80.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පිට දකුණ",
+      "en": "Walpita South",
+      "slug": "walpita-south-lk3127260"
+    },
+    "code": {
+      "id": "LK3127260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.11",
+      "lon": "80.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරකපිටිකන්ද",
+      "en": "Warakapitikanda",
+      "slug": "warakapitikanda-lk3127250"
+    },
+    "code": {
+      "id": "LK3127250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80170"
+    ],
+    "geo": {
+      "lat": "6.133",
+      "lon": "80.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වවුලගල",
+      "en": "Wavulagala",
+      "slug": "wavulagala-lk3127005"
+    },
+    "code": {
+      "id": "LK3127005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80332"
+    ],
+    "geo": {
+      "lat": "6.165",
+      "lon": "80.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේවැල්දෙණිය",
+      "en": "Weweldeniya",
+      "slug": "weweldeniya-lk3127075"
+    },
+    "code": {
+      "id": "LK3127075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80220"
+    ],
+    "geo": {
+      "lat": "6.154",
+      "lon": "80.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලදූව",
+      "en": "Yahaladoowa",
+      "slug": "yahaladoowa-lk3127055"
+    },
+    "code": {
+      "id": "LK3127055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3127",
+      "level": 3,
+      "name": {
+        "local": "බද්දේගම",
+        "en": "Baddegama",
+        "slug": "baddegama-lk3127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3127",
+        "level": 3,
+        "name": {
+          "local": "බද්දේගම",
+          "en": "Baddegama",
+          "slug": "baddegama-lk3127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.193"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

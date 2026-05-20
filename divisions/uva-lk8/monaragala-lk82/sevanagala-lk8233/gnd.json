@@ -1,0 +1,912 @@
+[
+  {
+    "id": "LK8233045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බහිරාව",
+      "en": "Bahirawa",
+      "slug": "bahirawa-lk8233045"
+    },
+    "code": {
+      "id": "LK8233045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.347",
+      "lon": "80.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරළුවැව",
+      "en": "Habaraluwewa",
+      "slug": "habaraluwewa-lk8233010"
+    },
+    "code": {
+      "id": "LK8233010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70200"
+    ],
+    "geo": {
+      "lat": "6.4",
+      "lon": "80.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරත්තාවෙල",
+      "en": "Habarattawela",
+      "slug": "habarattawela-lk8233070"
+    },
+    "code": {
+      "id": "LK8233070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.33",
+      "lon": "80.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබුරුගල",
+      "en": "Habarugala",
+      "slug": "habarugala-lk8233055"
+    },
+    "code": {
+      "id": "LK8233055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.345",
+      "lon": "80.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිකොලපැලැස්ස",
+      "en": "Indikolapelessa",
+      "slug": "indikolapelessa-lk8233050"
+    },
+    "code": {
+      "id": "LK8233050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.357",
+      "lon": "80.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුපිලගම",
+      "en": "Katupilagama",
+      "slug": "katupilagama-lk8233005"
+    },
+    "code": {
+      "id": "LK8233005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70200"
+    ],
+    "geo": {
+      "lat": "6.406",
+      "lon": "80.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිඉබ්බන්වැව",
+      "en": "Kiri Ibbanwewa",
+      "slug": "kiri-ibbanwewa-lk8233030"
+    },
+    "code": {
+      "id": "LK8233030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.383",
+      "lon": "80.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගම",
+      "en": "Mahagama",
+      "slug": "mahagama-lk8233065"
+    },
+    "code": {
+      "id": "LK8233065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.31",
+      "lon": "80.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුතුමිණිගම",
+      "en": "Muthuminigama",
+      "slug": "muthuminigama-lk8233040"
+    },
+    "code": {
+      "id": "LK8233040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70200"
+    ],
+    "geo": {
+      "lat": "6.376",
+      "lon": "80.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුගේගලයාය",
+      "en": "Nugegalayaya",
+      "slug": "nugegalayaya-lk8233060"
+    },
+    "code": {
+      "id": "LK8233060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91302"
+    ],
+    "geo": {
+      "lat": "6.359",
+      "lon": "80.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුංචිවැව",
+      "en": "Punchiwewa",
+      "slug": "punchiwewa-lk8233025"
+    },
+    "code": {
+      "id": "LK8233025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.387",
+      "lon": "80.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමඟිපුර",
+      "en": "Samagipura",
+      "slug": "samagipura-lk8233015"
+    },
+    "code": {
+      "id": "LK8233015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.394",
+      "lon": "80.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙවනගල",
+      "en": "Sevanagala",
+      "slug": "sevanagala-lk8233035"
+    },
+    "code": {
+      "id": "LK8233035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70200"
+    ],
+    "geo": {
+      "lat": "6.388",
+      "lon": "80.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිආර",
+      "en": "Weliara",
+      "slug": "weliara-lk8233020"
+    },
+    "code": {
+      "id": "LK8233020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8233",
+      "level": 3,
+      "name": {
+        "local": "සෙවනගල",
+        "en": "Sevanagala",
+        "slug": "sevanagala-lk8233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8233",
+        "level": 3,
+        "name": {
+          "local": "සෙවනගල",
+          "en": "Sevanagala",
+          "slug": "sevanagala-lk8233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.405",
+      "lon": "80.99"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

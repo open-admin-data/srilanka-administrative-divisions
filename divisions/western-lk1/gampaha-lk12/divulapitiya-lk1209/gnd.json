@@ -1,0 +1,7997 @@
+[
+  {
+    "id": "LK1209200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අගලෙගෙදර",
+      "en": "Agalegedara",
+      "slug": "agalegedara-lk1209200"
+    },
+    "code": {
+      "id": "LK1209200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.275",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකරගම නැගෙනහිර",
+      "en": "Akaragama East",
+      "slug": "akaragama-east-lk1209105"
+    },
+    "code": {
+      "id": "LK1209105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකරගම උතුර",
+      "en": "Akaragama North",
+      "slug": "akaragama-north-lk1209115"
+    },
+    "code": {
+      "id": "LK1209115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11532"
+    ],
+    "geo": {
+      "lat": "7.269",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකරගම බටහිර",
+      "en": "Akaragama West",
+      "slug": "akaragama-west-lk1209110"
+    },
+    "code": {
+      "id": "LK1209110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.264",
+      "lon": "79.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකරන්ගහ",
+      "en": "Akarangaha",
+      "slug": "akarangaha-lk1209090"
+    },
+    "code": {
+      "id": "LK1209090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුගොල්ල",
+      "en": "Alugolla",
+      "slug": "alugolla-lk1209060"
+    },
+    "code": {
+      "id": "LK1209060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60170"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209615",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුතැපොල නැගෙනහිර",
+      "en": "Aluthepola East",
+      "slug": "aluthepola-east-lk1209615"
+    },
+    "code": {
+      "id": "LK1209615",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.199",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209515",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුතැපොල බටහිර",
+      "en": "Aluthepola West",
+      "slug": "aluthepola-west-lk1209515"
+    },
+    "code": {
+      "id": "LK1209515",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.209",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලයාය",
+      "en": "Ambalayaya",
+      "slug": "ambalayaya-lk1209010"
+    },
+    "code": {
+      "id": "LK1209010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61144"
+    ],
+    "geo": {
+      "lat": "7.271",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආඬිමුල්ල",
+      "en": "Andimulla",
+      "slug": "andimulla-lk1209005"
+    },
+    "code": {
+      "id": "LK1209005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11534"
+    ],
+    "geo": {
+      "lat": "7.263",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209595",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්සැන්නවත්ත නැගෙ",
+      "en": "Assennawatta East",
+      "slug": "assennawatta-east-lk1209595"
+    },
+    "code": {
+      "id": "LK1209595",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.203",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209605",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්සැන්නවත්ත බටහි",
+      "en": "Assennawatta West",
+      "slug": "assennawatta-west-lk1209605"
+    },
+    "code": {
+      "id": "LK1209605",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.207",
+      "lon": "79.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඩල්ගම",
+      "en": "Badalgama",
+      "slug": "badalgama-lk1209040"
+    },
+    "code": {
+      "id": "LK1209040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11538"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "79.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209570",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගල්ල නැගෙනහිර",
+      "en": "Balagalla East",
+      "slug": "balagalla-east-lk1209570"
+    },
+    "code": {
+      "id": "LK1209570",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209475",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගල්ල බටහිර",
+      "en": "Balagalla West",
+      "slug": "balagalla-west-lk1209475"
+    },
+    "code": {
+      "id": "LK1209475",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.239",
+      "lon": "80.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලවල",
+      "en": "Balawala",
+      "slug": "balawala-lk1209035"
+    },
+    "code": {
+      "id": "LK1209035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බරවාවිල",
+      "en": "Barawavila",
+      "slug": "barawavila-lk1209380"
+    },
+    "code": {
+      "id": "LK1209380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.246",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටේපොල",
+      "en": "Batepola",
+      "slug": "batepola-lk1209350"
+    },
+    "code": {
+      "id": "LK1209350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.227",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලගල",
+      "en": "Bolagala",
+      "slug": "bolagala-lk1209015"
+    },
+    "code": {
+      "id": "LK1209015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11532"
+    ],
+    "geo": {
+      "lat": "7.275",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209550",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝමුගම්මන උතුර",
+      "en": "Bomugammana North",
+      "slug": "bomugammana-north-lk1209550"
+    },
+    "code": {
+      "id": "LK1209550",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.22",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209555",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝමුගම්මන දකුණ",
+      "en": "Bomugammana South",
+      "slug": "bomugammana-south-lk1209555"
+    },
+    "code": {
+      "id": "LK1209555",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාගොන්න නැගෙනහිර",
+      "en": "Dagonna East",
+      "slug": "dagonna-east-lk1209330"
+    },
+    "code": {
+      "id": "LK1209330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11524"
+    ],
+    "geo": {
+      "lat": "7.222",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාගොන්න උතුර",
+      "en": "Dagonna North",
+      "slug": "dagonna-north-lk1209325"
+    },
+    "code": {
+      "id": "LK1209325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11524"
+    ],
+    "geo": {
+      "lat": "7.219",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209535",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාගොන්න දකුණ",
+      "en": "Dagonna South",
+      "slug": "dagonna-south-lk1209535"
+    },
+    "code": {
+      "id": "LK1209535",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11524"
+    ],
+    "geo": {
+      "lat": "7.207",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්පකඩවර",
+      "en": "Delpakadawara",
+      "slug": "delpakadawara-lk1209045"
+    },
+    "code": {
+      "id": "LK1209045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11538"
+    ],
+    "geo": {
+      "lat": "7.294",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්වගුර",
+      "en": "Delwagura",
+      "slug": "delwagura-lk1209185"
+    },
+    "code": {
+      "id": "LK1209185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.267",
+      "lon": "80.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්ලන්ද",
+      "en": "Diklanda",
+      "slug": "diklanda-lk1209080"
+    },
+    "code": {
+      "id": "LK1209080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.284",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්දෙණිය",
+      "en": "Dimbuldeniya",
+      "slug": "dimbuldeniya-lk1209230"
+    },
+    "code": {
+      "id": "LK1209230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11208"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209565",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුලපිටිය",
+      "en": "Divulapitiya",
+      "slug": "divulapitiya-lk1209565"
+    },
+    "code": {
+      "id": "LK1209565",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියගම්පල",
+      "en": "Diyagampala",
+      "slug": "diyagampala-lk1209220"
+    },
+    "code": {
+      "id": "LK1209220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21016"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දූනගහ",
+      "en": "Doonagaha",
+      "slug": "doonagaha-lk1209360"
+    },
+    "code": {
+      "id": "LK1209360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11260"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "79.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දූනගහ දකුණ",
+      "en": "Doonagaha South",
+      "slug": "doonagaha-south-lk1209355"
+    },
+    "code": {
+      "id": "LK1209355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.224",
+      "lon": "79.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරබද්ද",
+      "en": "Erabadda",
+      "slug": "erabadda-lk1209215"
+    },
+    "code": {
+      "id": "LK1209215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "80.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩිගමුව නැගෙනහිර",
+      "en": "Godigamuwa East",
+      "slug": "godigamuwa-east-lk1209030"
+    },
+    "code": {
+      "id": "LK1209030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩිගමුව බටහිර",
+      "en": "Godigamuwa West",
+      "slug": "godigamuwa-west-lk1209025"
+    },
+    "code": {
+      "id": "LK1209025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11532"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209430",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුරුල්ලගම",
+      "en": "Gurullagama",
+      "slug": "gurullagama-lk1209430"
+    },
+    "code": {
+      "id": "LK1209430",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11200"
+    ],
+    "geo": {
+      "lat": "7.244",
+      "lon": "80.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ගහවෙලවත්ත",
+      "en": "Halgahawelawatta",
+      "slug": "halgahawelawatta-lk1209335"
+    },
+    "code": {
+      "id": "LK1209335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.227",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ලොලුව",
+      "en": "Haloluwa",
+      "slug": "haloluwa-lk1209260"
+    },
+    "code": {
+      "id": "LK1209260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.275",
+      "lon": "80.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පේ",
+      "en": "Halpe 1",
+      "slug": "halpe-1-lk1209125"
+    },
+    "code": {
+      "id": "LK1209125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11532"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පේ",
+      "en": "Halpe 2",
+      "slug": "halpe-2-lk1209415"
+    },
+    "code": {
+      "id": "LK1209415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209465",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඟවත්ත",
+      "en": "Hangawatta",
+      "slug": "hangawatta-lk1209465"
+    },
+    "code": {
+      "id": "LK1209465",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.238",
+      "lon": "80.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගහගම",
+      "en": "Hapugahagama",
+      "slug": "hapugahagama-lk1209375"
+    },
+    "code": {
+      "id": "LK1209375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11262"
+    ],
+    "geo": {
+      "lat": "7.244",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209545",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුවලාන",
+      "en": "Hapuwalana",
+      "slug": "hapuwalana-lk1209545"
+    },
+    "code": {
+      "id": "LK1209545",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.217",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209600",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුවලාන උතුර",
+      "en": "Hapuwalana North",
+      "slug": "hapuwalana-north-lk1209600"
+    },
+    "code": {
+      "id": "LK1209600",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.212",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209540",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුවලාන දකුණ",
+      "en": "Hapuwalana South",
+      "slug": "hapuwalana-south-lk1209540"
+    },
+    "code": {
+      "id": "LK1209540",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.218",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හීරළුගෙදර",
+      "en": "Heeralugedara",
+      "slug": "heeralugedara-lk1209270"
+    },
+    "code": {
+      "id": "LK1209270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.266",
+      "lon": "80.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209510",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේන්පිටගෙදර",
+      "en": "Henpitagedara",
+      "slug": "henpitagedara-lk1209510"
+    },
+    "code": {
+      "id": "LK1209510",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11264"
+    ],
+    "geo": {
+      "lat": "7.22",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙට්ටිමුල්ල",
+      "en": "Hettimulla",
+      "slug": "hettimulla-lk1209255"
+    },
+    "code": {
+      "id": "LK1209255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.269",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209590",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගස්මුල්ල",
+      "en": "Horagasmulla",
+      "slug": "horagasmulla-lk1209590"
+    },
+    "code": {
+      "id": "LK1209590",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.213",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුමුල්ල",
+      "en": "Hunumulla",
+      "slug": "hunumulla-lk1209370"
+    },
+    "code": {
+      "id": "LK1209370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11262"
+    ],
+    "geo": {
+      "lat": "7.246",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මඩම්පැල්ල නැගෙ",
+      "en": "Ihala Madampella East",
+      "slug": "ihala-madampella-east-lk1209165"
+    },
+    "code": {
+      "id": "LK1209165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.251",
+      "lon": "79.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මඩම්පැල්ල උතුර",
+      "en": "Ihala Madampella North",
+      "slug": "ihala-madampella-north-lk1209155"
+    },
+    "code": {
+      "id": "LK1209155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.251",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මඩම්පැල්ල බටහි",
+      "en": "Ihala Madampella West",
+      "slug": "ihala-madampella-west-lk1209160"
+    },
+    "code": {
+      "id": "LK1209160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.245",
+      "lon": "79.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මඩිතියවල",
+      "en": "Ihala Madithiyawala",
+      "slug": "ihala-madithiyawala-lk1209460"
+    },
+    "code": {
+      "id": "LK1209460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.242",
+      "lon": "80.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළගම",
+      "en": "Ihalagama",
+      "slug": "ihalagama-lk1209170"
+    },
+    "code": {
+      "id": "LK1209170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "79.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳුරාගාර උතුර",
+      "en": "Induragara North",
+      "slug": "induragara-north-lk1209295"
+    },
+    "code": {
+      "id": "LK1209295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11260"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳුරාගාර දකුණ",
+      "en": "Induragara South",
+      "slug": "induragara-south-lk1209300"
+    },
+    "code": {
+      "id": "LK1209300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.241",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවල",
+      "en": "Kadawala",
+      "slug": "kadawala-lk1209310"
+    },
+    "code": {
+      "id": "LK1209310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.236",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවල උතුර",
+      "en": "Kadawala North",
+      "slug": "kadawala-north-lk1209305"
+    },
+    "code": {
+      "id": "LK1209305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.239",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවල දකුණ",
+      "en": "Kadawala South",
+      "slug": "kadawala-south-lk1209345"
+    },
+    "code": {
+      "id": "LK1209345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුඅග්ගල",
+      "en": "Kaluaggala",
+      "slug": "kaluaggala-lk1209395"
+    },
+    "code": {
+      "id": "LK1209395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.252",
+      "lon": "80.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුඅග්ගල පහළගම",
+      "en": "Kaluaggala Pahalagama",
+      "slug": "kaluaggala-pahalagama-lk1209450"
+    },
+    "code": {
+      "id": "LK1209450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.242",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඵමඩ",
+      "en": "Kalumada",
+      "slug": "kalumada-lk1209195"
+    },
+    "code": {
+      "id": "LK1209195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "80.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර කලුවාරිප",
+      "en": "Kaluwarippuwa East - Dakuna",
+      "slug": "kaluwarippuwa-east-dakuna-lk1209315"
+    },
+    "code": {
+      "id": "LK1209315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11524"
+    ],
+    "geo": {
+      "lat": "7.239",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර කලුවාරිප",
+      "en": "Kaluwarippuwa East - Uthura",
+      "slug": "kaluwarippuwa-east-uthura-lk1209130"
+    },
+    "code": {
+      "id": "LK1209130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11534"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "79.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකෙන්ද",
+      "en": "Katukenda",
+      "slug": "katukenda-lk1209085"
+    },
+    "code": {
+      "id": "LK1209085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.276",
+      "lon": "80.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවැල්ලේගම උතුර",
+      "en": "Katuwellegama North",
+      "slug": "katuwellegama-north-lk1209340"
+    },
+    "code": {
+      "id": "LK1209340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.222",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209525",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවැල්ලේගම දකුණ",
+      "en": "Katuwellegama South",
+      "slug": "katuwellegama-south-lk1209525"
+    },
+    "code": {
+      "id": "LK1209525",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.21",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්ඇල්ල උතුර",
+      "en": "Kehelella North",
+      "slug": "kehelella-north-lk1209180"
+    },
+    "code": {
+      "id": "LK1209180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.266",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්ඇල්ල දකුණ",
+      "en": "Kehelella South",
+      "slug": "kehelella-south-lk1209175"
+    },
+    "code": {
+      "id": "LK1209175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "79.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්ඇල්ල බටහිර",
+      "en": "Kehelella West",
+      "slug": "kehelella-west-lk1209095"
+    },
+    "code": {
+      "id": "LK1209095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.271",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලෑගෙදර",
+      "en": "Kelegedara",
+      "slug": "kelegedara-lk1209265"
+    },
+    "code": {
+      "id": "LK1209265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.266",
+      "lon": "80.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209500",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලෑපිටිමුල්ල",
+      "en": "Kelepitimulla",
+      "slug": "kelepitimulla-lk1209500"
+    },
+    "code": {
+      "id": "LK1209500",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11262"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209435",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කිතුල්වල",
+      "en": "Kithulwala Ihala",
+      "slug": "kithulwala-ihala-lk1209435"
+    },
+    "code": {
+      "id": "LK1209435",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.244",
+      "lon": "80.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතුල්වල උතුර",
+      "en": "Kithulwala North",
+      "slug": "kithulwala-north-lk1209445"
+    },
+    "code": {
+      "id": "LK1209445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.238",
+      "lon": "80.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209440",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කිතුල්වල",
+      "en": "Kithulwala Pahala",
+      "slug": "kithulwala-pahala-lk1209440"
+    },
+    "code": {
+      "id": "LK1209440",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11200"
+    ],
+    "geo": {
+      "lat": "7.234",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගොඩමුල්ල නැගෙ",
+      "en": "Kongodamulla East",
+      "slug": "kongodamulla-east-lk1209150"
+    },
+    "code": {
+      "id": "LK1209150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.249",
+      "lon": "79.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගොඩමුල්ල උතුර",
+      "en": "Kongodamulla North",
+      "slug": "kongodamulla-north-lk1209135"
+    },
+    "code": {
+      "id": "LK1209135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11534"
+    ],
+    "geo": {
+      "lat": "7.254",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගොඩමුල්ල දකුණ",
+      "en": "Kongodamulla South",
+      "slug": "kongodamulla-south-lk1209145"
+    },
+    "code": {
+      "id": "LK1209145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.247",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගොඩමුල්ල බටහි",
+      "en": "Kongodamulla West",
+      "slug": "kongodamulla-west-lk1209140"
+    },
+    "code": {
+      "id": "LK1209140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.251",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරදමින්න",
+      "en": "Koradaminna",
+      "slug": "koradaminna-lk1209225"
+    },
+    "code": {
+      "id": "LK1209225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21016"
+    ],
+    "geo": {
+      "lat": "7.302",
+      "lon": "80.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටදෙනියාව",
+      "en": "Kotadeniyawa",
+      "slug": "kotadeniyawa-lk1209210"
+    },
+    "code": {
+      "id": "LK1209210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "80.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩගම්මන",
+      "en": "Kudagammana",
+      "slug": "kudagammana-lk1209385"
+    },
+    "code": {
+      "id": "LK1209385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.249",
+      "lon": "80.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුලීගෙදර",
+      "en": "Kuleegedara",
+      "slug": "kuleegedara-lk1209400"
+    },
+    "code": {
+      "id": "LK1209400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.26",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලිහිණියාගම්මන",
+      "en": "Lihiniyagammana",
+      "slug": "lihiniyagammana-lk1209100"
+    },
+    "code": {
+      "id": "LK1209100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11536"
+    ],
+    "geo": {
+      "lat": "7.273",
+      "lon": "79.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැල්ලවගෙදර",
+      "en": "Mellawagedara",
+      "slug": "mellawagedara-lk1209075"
+    },
+    "code": {
+      "id": "LK1209075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිස්වත්ත",
+      "en": "Miriswatta",
+      "slug": "miriswatta-lk1209320"
+    },
+    "code": {
+      "id": "LK1209320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11270"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගල්කන්ද",
+      "en": "Moragalkanda",
+      "slug": "moragalkanda-lk1209245"
+    },
+    "code": {
+      "id": "LK1209245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නරියමුල්ල",
+      "en": "Nariyamulla",
+      "slug": "nariyamulla-lk1209410"
+    },
+    "code": {
+      "id": "LK1209410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.254",
+      "lon": "80.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාවාන නැගෙනහිර",
+      "en": "Nawana East",
+      "slug": "nawana-east-lk1209405"
+    },
+    "code": {
+      "id": "LK1209405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.266",
+      "lon": "80.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාවාන බටහිර",
+      "en": "Nawana West",
+      "slug": "nawana-west-lk1209250"
+    },
+    "code": {
+      "id": "LK1209250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11222"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕතරවාඩිය",
+      "en": "Otharawadiya",
+      "slug": "otharawadiya-lk1209020"
+    },
+    "code": {
+      "id": "LK1209020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11532"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මඩම්පැල්ල",
+      "en": "Pahala Madampella",
+      "slug": "pahala-madampella-lk1209120"
+    },
+    "code": {
+      "id": "LK1209120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11265"
+    ],
+    "geo": {
+      "lat": "7.257",
+      "lon": "79.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මඩිතියවල",
+      "en": "Pahala Madithiyawala",
+      "slug": "pahala-madithiyawala-lk1209390"
+    },
+    "code": {
+      "id": "LK1209390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.256",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලියපිටිය නැගෙන",
+      "en": "Palliyapitiya East",
+      "slug": "palliyapitiya-east-lk1209365"
+    },
+    "code": {
+      "id": "LK1209365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11260"
+    ],
+    "geo": {
+      "lat": "7.241",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලියපිටිය බටහිර",
+      "en": "Palliyapitiya West",
+      "slug": "palliyapitiya-west-lk1209290"
+    },
+    "code": {
+      "id": "LK1209290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11260"
+    ],
+    "geo": {
+      "lat": "7.247",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209530",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගහවෙල",
+      "en": "Palugahawela",
+      "slug": "palugahawela-lk1209530"
+    },
+    "code": {
+      "id": "LK1209530",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.206",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරගොඩ උතුර",
+      "en": "Paragoda North",
+      "slug": "paragoda-north-lk1209235"
+    },
+    "code": {
+      "id": "LK1209235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11206"
+    ],
+    "geo": {
+      "lat": "7.294",
+      "lon": "80.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරගොඩ දකුණ",
+      "en": "Paragoda South",
+      "slug": "paragoda-south-lk1209240"
+    },
+    "code": {
+      "id": "LK1209240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11206"
+    ],
+    "geo": {
+      "lat": "7.286",
+      "lon": "80.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209425",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණ හල්පේ නැගෙනහිර",
+      "en": "Parana Halpe East",
+      "slug": "parana-halpe-east-lk1209425"
+    },
+    "code": {
+      "id": "LK1209425",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11200"
+    ],
+    "geo": {
+      "lat": "7.243",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණ හල්පේ බටහිර",
+      "en": "Parana Halpe West",
+      "slug": "parana-halpe-west-lk1209420"
+    },
+    "code": {
+      "id": "LK1209420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11200"
+    ],
+    "geo": {
+      "lat": "7.248",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209480",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණ හන්දිය",
+      "en": "Parana Handiya",
+      "slug": "parana-handiya-lk1209480"
+    },
+    "code": {
+      "id": "LK1209480",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "80.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැතිගොඩ",
+      "en": "Pethigoda",
+      "slug": "pethigoda-lk1209055"
+    },
+    "code": {
+      "id": "LK1209055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60170"
+    ],
+    "geo": {
+      "lat": "7.304",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209485",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නකැලේ",
+      "en": "Pinnakele",
+      "slug": "pinnakele-lk1209485"
+    },
+    "code": {
+      "id": "LK1209485",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.234",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209490",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නකැලේ දකුණ",
+      "en": "Pinnakele South",
+      "slug": "pinnakele-south-lk1209490"
+    },
+    "code": {
+      "id": "LK1209490",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209560",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නලන්ද",
+      "en": "Pinnalanda",
+      "slug": "pinnalanda-lk1209560"
+    },
+    "code": {
+      "id": "LK1209560",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.229",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්හේන",
+      "en": "Polhena",
+      "slug": "polhena-lk1209070"
+    },
+    "code": {
+      "id": "LK1209070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60156"
+    ],
+    "geo": {
+      "lat": "7.295",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත",
+      "en": "Polwatta",
+      "slug": "polwatta-lk1209065"
+    },
+    "code": {
+      "id": "LK1209065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60156"
+    ],
+    "geo": {
+      "lat": "7.304",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209470",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රස්සපාන",
+      "en": "Rassapana",
+      "slug": "rassapana-lk1209470"
+    },
+    "code": {
+      "id": "LK1209470",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.237",
+      "lon": "80.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209505",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සායක්කාරමුල්ල",
+      "en": "Sayakkaramulla",
+      "slug": "sayakkaramulla-lk1209505"
+    },
+    "code": {
+      "id": "LK1209505",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11260"
+    ],
+    "geo": {
+      "lat": "7.235",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිඟපාතවත්ත",
+      "en": "Siringapathawatta",
+      "slug": "siringapathawatta-lk1209050"
+    },
+    "code": {
+      "id": "LK1209050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11538"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මිට",
+      "en": "Thammita",
+      "slug": "thammita-lk1209285"
+    },
+    "code": {
+      "id": "LK1209285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11262"
+    ],
+    "geo": {
+      "lat": "7.256",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209520",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොටිල්ලගහවත්ත",
+      "en": "Thotillagahawatta",
+      "slug": "thotillagahawatta-lk1209520"
+    },
+    "code": {
+      "id": "LK1209520",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.216",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209575",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලලපොල නැගෙනහිර",
+      "en": "Ullalapola East",
+      "slug": "ullalapola-east-lk1209575"
+    },
+    "code": {
+      "id": "LK1209575",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.218",
+      "lon": "80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209580",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලලපොල බටහිර",
+      "en": "Ullalapola West",
+      "slug": "ullalapola-west-lk1209580"
+    },
+    "code": {
+      "id": "LK1209580",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11112"
+    ],
+    "geo": {
+      "lat": "7.215",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209495",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරපාන",
+      "en": "Urapana",
+      "slug": "urapana-lk1209495"
+    },
+    "code": {
+      "id": "LK1209495",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.236",
+      "lon": "80.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පිට",
+      "en": "Walpita",
+      "slug": "walpita-lk1209275"
+    },
+    "code": {
+      "id": "LK1209275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.26",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාදල",
+      "en": "Waradala",
+      "slug": "waradala-lk1209205"
+    },
+    "code": {
+      "id": "LK1209205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11232"
+    ],
+    "geo": {
+      "lat": "7.283",
+      "lon": "80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තෙමුල්ල",
+      "en": "Wattemulla",
+      "slug": "wattemulla-lk1209455"
+    },
+    "code": {
+      "id": "LK1209455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11244"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑකඩ",
+      "en": "Wekada",
+      "slug": "wekada-lk1209190"
+    },
+    "code": {
+      "id": "LK1209190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11228"
+    ],
+    "geo": {
+      "lat": "7.273",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙළගාන",
+      "en": "Welagana",
+      "slug": "welagana-lk1209280"
+    },
+    "code": {
+      "id": "LK1209280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11226"
+    ],
+    "geo": {
+      "lat": "7.258",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209610",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරගොඩමුල්ල",
+      "en": "Weragodamulla",
+      "slug": "weragodamulla-lk1209610"
+    },
+    "code": {
+      "id": "LK1209610",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.2",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209585",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවගෙදර",
+      "en": "Wewagedara",
+      "slug": "wewagedara-lk1209585"
+    },
+    "code": {
+      "id": "LK1209585",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1209",
+      "level": 3,
+      "name": {
+        "local": "දිවුලපිටිය",
+        "en": "Divulapitiya",
+        "slug": "divulapitiya-lk1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1209",
+        "level": 3,
+        "name": {
+          "local": "දිවුලපිටිය",
+          "en": "Divulapitiya",
+          "slug": "divulapitiya-lk1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11250"
+    ],
+    "geo": {
+      "lat": "7.218",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "LK3227170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුගොඩ",
+      "en": "Akurugoda",
+      "slug": "akurugoda-lk3227170"
+    },
+    "code": {
+      "id": "LK3227170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.045",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැරගම්මුල්ල",
+      "en": "Beragammulla",
+      "slug": "beragammulla-lk3227020"
+    },
+    "code": {
+      "id": "LK3227020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.096",
+      "lon": "80.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිබුලෙවෙල",
+      "en": "Bibulewela",
+      "slug": "bibulewela-lk3227065"
+    },
+    "code": {
+      "id": "LK3227065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.07",
+      "lon": "80.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඊරියතොට",
+      "en": "Eriyathota",
+      "slug": "eriyathota-lk3227025"
+    },
+    "code": {
+      "id": "LK3227025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81108"
+    ],
+    "geo": {
+      "lat": "6.097",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම",
+      "en": "Ganegama",
+      "slug": "ganegama-lk3227030"
+    },
+    "code": {
+      "id": "LK3227030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81108"
+    ],
+    "geo": {
+      "lat": "6.091",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගතාර නැගෙනහිර",
+      "en": "Gathara East",
+      "slug": "gathara-east-lk3227015"
+    },
+    "code": {
+      "id": "LK3227015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.089",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගතාර උතුර",
+      "en": "Gathara North",
+      "slug": "gathara-north-lk3227010"
+    },
+    "code": {
+      "id": "LK3227010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.092",
+      "lon": "80.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගතාර බටහිර",
+      "en": "Gathara West",
+      "slug": "gathara-west-lk3227005"
+    },
+    "code": {
+      "id": "LK3227005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.092",
+      "lon": "80.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝදාව",
+      "en": "Godawa",
+      "slug": "godawa-lk3227070"
+    },
+    "code": {
+      "id": "LK3227070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.07",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ විටියල නැගෙනහි",
+      "en": "Ihala Vitiyala East",
+      "slug": "ihala-vitiyala-east-lk3227165"
+    },
+    "code": {
+      "id": "LK3227165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.048",
+      "lon": "80.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ විටියල උතුර",
+      "en": "Ihala Vitiyala North",
+      "slug": "ihala-vitiyala-north-lk3227130"
+    },
+    "code": {
+      "id": "LK3227130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.056",
+      "lon": "80.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ විටියල දකුණ",
+      "en": "Ihala Vitiyala South",
+      "slug": "ihala-vitiyala-south-lk3227160"
+    },
+    "code": {
+      "id": "LK3227160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.045",
+      "lon": "80.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ විටියල බටහිර",
+      "en": "Ihala Vitiyala West",
+      "slug": "ihala-vitiyala-west-lk3227155"
+    },
+    "code": {
+      "id": "LK3227155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.044",
+      "lon": "80.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහගල",
+      "en": "Kahagala",
+      "slug": "kahagala-lk3227175"
+    },
+    "code": {
+      "id": "LK3227175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81180"
+    ],
+    "geo": {
+      "lat": "6.049",
+      "lon": "80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහගල දකුණ",
+      "en": "Kahagala South",
+      "slug": "kahagala-south-lk3227180"
+    },
+    "code": {
+      "id": "LK3227180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.041",
+      "lon": "80.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඹුරුපිටිය",
+      "en": "Kamburupitiya",
+      "slug": "kamburupitiya-lk3227080"
+    },
+    "code": {
+      "id": "LK3227080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.071",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගොඩ උයන්ගොඩ 1 අත න",
+      "en": "Karagoda Uyangoda 1 Atha East",
+      "slug": "karagoda-uyangoda-1-atha-east-lk3227135"
+    },
+    "code": {
+      "id": "LK3227135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.06",
+      "lon": "80.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගොඩ උයන්ගොඩ 1 අත",
+      "en": "Karagoda Uyangoda 1 Atha West",
+      "slug": "karagoda-uyangoda-1-atha-west-lk3227140"
+    },
+    "code": {
+      "id": "LK3227140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.057",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගොඩ උයන්ගොඩ 2 අත න",
+      "en": "Karagoda Uyangoda 2 East",
+      "slug": "karagoda-uyangoda-2-east-lk3227150"
+    },
+    "code": {
+      "id": "LK3227150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.043",
+      "lon": "80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගොඩ උයන්ගොඩ 2 අත",
+      "en": "Karagoda Uyangoda 2 West",
+      "slug": "karagoda-uyangoda-2-west-lk3227145"
+    },
+    "code": {
+      "id": "LK3227145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.04",
+      "lon": "80.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරපුටුගල උතුර",
+      "en": "Karaputugala North",
+      "slug": "karaputugala-north-lk3227095"
+    },
+    "code": {
+      "id": "LK3227095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.081",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරපුටුගල දකුණ",
+      "en": "Karaputugala South",
+      "slug": "karaputugala-south-lk3227100"
+    },
+    "code": {
+      "id": "LK3227100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.074",
+      "lon": "80.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේනබටුව",
+      "en": "Lenabatuwa",
+      "slug": "lenabatuwa-lk3227060"
+    },
+    "code": {
+      "id": "LK3227060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.077",
+      "lon": "80.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මගමුරේ",
+      "en": "Magamure",
+      "slug": "magamure-lk3227050"
+    },
+    "code": {
+      "id": "LK3227050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.079",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලාන",
+      "en": "Malana",
+      "slug": "malana-lk3227045"
+    },
+    "code": {
+      "id": "LK3227045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.08",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාපලාන මගින් ඉහළ",
+      "en": "Mapalana Mangin Ihala",
+      "slug": "mapalana-mangin-ihala-lk3227115"
+    },
+    "code": {
+      "id": "LK3227115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.053",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාපලාන මගින් පහළ",
+      "en": "Mapalana Mangin Pahala",
+      "slug": "mapalana-mangin-pahala-lk3227120"
+    },
+    "code": {
+      "id": "LK3227120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.057",
+      "lon": "80.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංදෙනිය නැගෙනහි",
+      "en": "Narandeniya East",
+      "slug": "narandeniya-east-lk3227035"
+    },
+    "code": {
+      "id": "LK3227035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.089",
+      "lon": "80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංදෙනිය බටහිර",
+      "en": "Narandeniya West",
+      "slug": "narandeniya-west-lk3227040"
+    },
+    "code": {
+      "id": "LK3227040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.087",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලොල්පිටිය",
+      "en": "Palolpitiya",
+      "slug": "palolpitiya-lk3227190"
+    },
+    "code": {
+      "id": "LK3227190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.034",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටකටුවන",
+      "en": "Pitakatuwana",
+      "slug": "pitakatuwana-lk3227075"
+    },
+    "code": {
+      "id": "LK3227075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.064",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුගොඩ",
+      "en": "Sapugoda",
+      "slug": "sapugoda-lk3227055"
+    },
+    "code": {
+      "id": "LK3227055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.082",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීවැල්ගම",
+      "en": "Seewelgama",
+      "slug": "seewelgama-lk3227125"
+    },
+    "code": {
+      "id": "LK3227125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.06",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඹේ",
+      "en": "Thumbe",
+      "slug": "thumbe-lk3227090"
+    },
+    "code": {
+      "id": "LK3227090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.076",
+      "lon": "80.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලල නැගෙනහිර",
+      "en": "Ullala East",
+      "slug": "ullala-east-lk3227085"
+    },
+    "code": {
+      "id": "LK3227085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.069",
+      "lon": "80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලල මාස්මුල්ල",
+      "en": "Ullala Masmulla",
+      "slug": "ullala-masmulla-lk3227105"
+    },
+    "code": {
+      "id": "LK3227105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.063",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලල බටහිර",
+      "en": "Ullala West",
+      "slug": "ullala-west-lk3227110"
+    },
+    "code": {
+      "id": "LK3227110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.06",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරපොල නැගෙනහිර",
+      "en": "Urapola East",
+      "slug": "urapola-east-lk3227185"
+    },
+    "code": {
+      "id": "LK3227185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.033",
+      "lon": "80.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරපොල බටහිර",
+      "en": "Urapola West",
+      "slug": "urapola-west-lk3227195"
+    },
+    "code": {
+      "id": "LK3227195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3227",
+      "level": 3,
+      "name": {
+        "local": "කඹුරුපිටිය",
+        "en": "Kaburupitiya",
+        "slug": "kaburupitiya-lk3227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3227",
+        "level": 3,
+        "name": {
+          "local": "කඹුරුපිටිය",
+          "en": "Kaburupitiya",
+          "slug": "kaburupitiya-lk3227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.038",
+      "lon": "80.552"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

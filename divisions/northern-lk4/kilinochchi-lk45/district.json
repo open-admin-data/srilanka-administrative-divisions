@@ -1,0 +1,50 @@
+{
+  "id": "LK45",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "කිලිනොච්චි දිස්ත්",
+    "en": "Kilinochchi",
+    "slug": "kilinochchi-lk45"
+  },
+  "code": {
+    "id": "LK45",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK4",
+    "level": 1,
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 4,
+    "gnd": 95
+  },
+  "zip_codes": [
+    "42000"
+  ],
+  "geo": {
+    "lat": "9.448",
+    "lon": "80.386"
+  },
+  "metadata": {},
+  "source": {}
+}

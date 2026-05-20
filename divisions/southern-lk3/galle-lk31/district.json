@@ -1,0 +1,50 @@
+{
+  "id": "LK31",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "ගාල්ල දිස්ත්‍රික්",
+    "en": "Galle",
+    "slug": "galle-lk31"
+  },
+  "code": {
+    "id": "LK31",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK3",
+    "level": 1,
+    "name": {
+      "local": "දකුණු පළාත",
+      "en": "Southern",
+      "slug": "southern-lk3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 22,
+    "gnd": 895
+  },
+  "zip_codes": [
+    "80460"
+  ],
+  "geo": {
+    "lat": "6.204",
+    "lon": "80.231"
+  },
+  "metadata": {},
+  "source": {}
+}

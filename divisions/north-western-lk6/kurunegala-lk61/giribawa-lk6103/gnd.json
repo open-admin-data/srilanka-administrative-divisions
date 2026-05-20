@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "LK6103090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අභයපුර",
+      "en": "Abhayapura",
+      "slug": "abhayapura-lk6103090"
+    },
+    "code": {
+      "id": "LK6103090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.139",
+      "lon": "80.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලියාවැටුණුවැව",
+      "en": "Aliyawetunuwewa",
+      "slug": "aliyawetunuwewa-lk6103145"
+    },
+    "code": {
+      "id": "LK6103145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.077",
+      "lon": "80.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරේ",
+      "en": "Bambare",
+      "slug": "bambare-lk6103010"
+    },
+    "code": {
+      "id": "LK6103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.171",
+      "lon": "80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දම්සෝපුර",
+      "en": "Damsopura",
+      "slug": "damsopura-lk6103075"
+    },
+    "code": {
+      "id": "LK6103075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.141",
+      "lon": "80.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පොල",
+      "en": "Gampola",
+      "slug": "gampola-lk6103140"
+    },
+    "code": {
+      "id": "LK6103140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.062",
+      "lon": "80.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුරුලුපිටිගම",
+      "en": "Gurulupitigama",
+      "slug": "gurulupitigama-lk6103100"
+    },
+    "code": {
+      "id": "LK6103100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.126",
+      "lon": "80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්මිල්ලගල",
+      "en": "Halmillagala",
+      "slug": "halmillagala-lk6103030"
+    },
+    "code": {
+      "id": "LK6103030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.151",
+      "lon": "80.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හස්ථිරාජපුර",
+      "en": "Hasthirajapura",
+      "slug": "hasthirajapura-lk6103065"
+    },
+    "code": {
+      "id": "LK6103065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.145",
+      "lon": "80.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙට්ටිආරච්චිගම",
+      "en": "Hettiarachchigama",
+      "slug": "hettiarachchigama-lk6103135"
+    },
+    "code": {
+      "id": "LK6103135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.086",
+      "lon": "80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ගිරිබාව",
+      "en": "Ihala Giribawa",
+      "slug": "ihala-giribawa-lk6103120"
+    },
+    "code": {
+      "id": "LK6103120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.106",
+      "lon": "80.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මරදන්කඩවල",
+      "en": "Ihala Maradankadawala",
+      "slug": "ihala-maradankadawala-lk6103130"
+    },
+    "code": {
+      "id": "LK6103130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.086",
+      "lon": "80.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයන්තිපුර",
+      "en": "Jayanthipura",
+      "slug": "jayanthipura-lk6103005"
+    },
+    "code": {
+      "id": "LK6103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.175",
+      "lon": "80.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොක්මඩුව",
+      "en": "Kokmaduwa",
+      "slug": "kokmaduwa-lk6103045"
+    },
+    "code": {
+      "id": "LK6103045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.121",
+      "lon": "80.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩිගේ",
+      "en": "Madige",
+      "slug": "madige-lk6103165"
+    },
+    "code": {
+      "id": "LK6103165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50246"
+    ],
+    "geo": {
+      "lat": "8.062",
+      "lon": "80.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහසෙන්පුර",
+      "en": "Mahasenpura",
+      "slug": "mahasenpura-lk6103055"
+    },
+    "code": {
+      "id": "LK6103055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.131",
+      "lon": "80.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මයිලෑව",
+      "en": "Mailewa",
+      "slug": "mailewa-lk6103160"
+    },
+    "code": {
+      "id": "LK6103160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50246"
+    ],
+    "geo": {
+      "lat": "8.084",
+      "lon": "80.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔරුගල",
+      "en": "Orugala",
+      "slug": "orugala-lk6103050"
+    },
+    "code": {
+      "id": "LK6103050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.128",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ගිරිබාව",
+      "en": "Pahala Giribawa",
+      "slug": "pahala-giribawa-lk6103115"
+    },
+    "code": {
+      "id": "LK6103115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.118",
+      "lon": "80.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පතනේවැව",
+      "en": "Pathane Wewa",
+      "slug": "pathane-wewa-lk6103085"
+    },
+    "code": {
+      "id": "LK6103085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.15",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරකුම්පුර",
+      "en": "Perakumpura",
+      "slug": "perakumpura-lk6103020"
+    },
+    "code": {
+      "id": "LK6103020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.162",
+      "lon": "80.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොතාන",
+      "en": "Pothana",
+      "slug": "pothana-lk6103110"
+    },
+    "code": {
+      "id": "LK6103110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.113",
+      "lon": "80.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සඳගල",
+      "en": "Sandagala Palatha",
+      "slug": "sandagala-palatha-lk6103015"
+    },
+    "code": {
+      "id": "LK6103015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.169",
+      "lon": "80.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සඟබෝපුර",
+      "en": "Sangabopura",
+      "slug": "sangabopura-lk6103095"
+    },
+    "code": {
+      "id": "LK6103095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.135",
+      "lon": "80.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සංගප්පාලය",
+      "en": "Sangappalaya",
+      "slug": "sangappalaya-lk6103175"
+    },
+    "code": {
+      "id": "LK6103175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60734"
+    ],
+    "geo": {
+      "lat": "8.039",
+      "lon": "80.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සැරසුම්ගල",
+      "en": "Serasumgala",
+      "slug": "serasumgala-lk6103040"
+    },
+    "code": {
+      "id": "LK6103040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50248"
+    ],
+    "geo": {
+      "lat": "8.142",
+      "lon": "80.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෝලේපුර",
+      "en": "Solepura",
+      "slug": "solepura-lk6103025"
+    },
+    "code": {
+      "id": "LK6103025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.148",
+      "lon": "80.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෝලේවැව",
+      "en": "Solewewa",
+      "slug": "solewewa-lk6103080"
+    },
+    "code": {
+      "id": "LK6103080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.143",
+      "lon": "80.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹුත්ත",
+      "en": "Thambutta",
+      "slug": "thambutta-lk6103150"
+    },
+    "code": {
+      "id": "LK6103150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.091",
+      "lon": "80.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මැන්නාව",
+      "en": "Thammennawa",
+      "slug": "thammennawa-lk6103155"
+    },
+    "code": {
+      "id": "LK6103155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60734"
+    ],
+    "geo": {
+      "lat": "8.096",
+      "lon": "80.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මිටගම",
+      "en": "Thammitagama",
+      "slug": "thammitagama-lk6103070"
+    },
+    "code": {
+      "id": "LK6103070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.137",
+      "lon": "80.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිඹිරිපොකුණ",
+      "en": "Thimbiripokuna",
+      "slug": "thimbiripokuna-lk6103035"
+    },
+    "code": {
+      "id": "LK6103035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50248"
+    ],
+    "geo": {
+      "lat": "8.15",
+      "lon": "80.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නිකුඩාවැව",
+      "en": "Wannikudawewa",
+      "slug": "wannikudawewa-lk6103170"
+    },
+    "code": {
+      "id": "LK6103170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50246"
+    ],
+    "geo": {
+      "lat": "8.04",
+      "lon": "80.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාවැව",
+      "en": "Warawewa",
+      "slug": "warawewa-lk6103105"
+    },
+    "code": {
+      "id": "LK6103105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.122",
+      "lon": "80.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපොකුණ",
+      "en": "Weerapokuna",
+      "slug": "weerapokuna-lk6103060"
+    },
+    "code": {
+      "id": "LK6103060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.128",
+      "lon": "80.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරගල",
+      "en": "Weragala",
+      "slug": "weragala-lk6103125"
+    },
+    "code": {
+      "id": "LK6103125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6103",
+      "level": 3,
+      "name": {
+        "local": "ගිරිබාව",
+        "en": "Giribawa",
+        "slug": "giribawa-lk6103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6103",
+        "level": 3,
+        "name": {
+          "local": "ගිරිබාව",
+          "en": "Giribawa",
+          "slug": "giribawa-lk6103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60732"
+    ],
+    "geo": {
+      "lat": "8.096",
+      "lon": "80.195"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

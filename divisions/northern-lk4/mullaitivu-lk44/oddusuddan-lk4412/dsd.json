@@ -1,0 +1,58 @@
+{
+  "id": "LK4412",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ඔඩ්ඩුසුඩාන්",
+    "en": "Oddusuddan",
+    "slug": "oddusuddan-lk4412"
+  },
+  "code": {
+    "id": "LK4412",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK44",
+    "level": 2,
+    "name": {
+      "local": "මුලතිවු දිස්ත්‍රි",
+      "en": "Mullaitivu",
+      "slug": "mullaitivu-lk44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK44",
+      "level": 2,
+      "name": {
+        "local": "මුලතිවු දිස්ත්‍රි",
+        "en": "Mullaitivu",
+        "slug": "mullaitivu-lk44"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 27
+  },
+  "zip_codes": [
+    "42000"
+  ],
+  "geo": {
+    "lat": "9.188",
+    "lon": "80.545"
+  },
+  "metadata": {},
+  "source": {}
+}

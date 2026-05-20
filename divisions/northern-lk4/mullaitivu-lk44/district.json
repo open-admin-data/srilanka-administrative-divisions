@@ -1,0 +1,50 @@
+{
+  "id": "LK44",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මුලතිවු දිස්ත්‍රි",
+    "en": "Mullaitivu",
+    "slug": "mullaitivu-lk44"
+  },
+  "code": {
+    "id": "LK44",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK4",
+    "level": 1,
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 6,
+    "gnd": 135
+  },
+  "zip_codes": [
+    "42000"
+  ],
+  "geo": {
+    "lat": "9.181",
+    "lon": "80.526"
+  },
+  "metadata": {},
+  "source": {}
+}

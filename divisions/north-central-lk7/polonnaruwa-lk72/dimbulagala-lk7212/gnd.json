@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "LK7212235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලවාකුඹුර",
+      "en": "Alawakumbura",
+      "slug": "alawakumbura-lk7212235"
+    },
+    "code": {
+      "id": "LK7212235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32101"
+    ],
+    "geo": {
+      "lat": "7.694",
+      "lon": "81.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුත්ඔය",
+      "en": "Aluthoya",
+      "slug": "aluthoya-lk7212200"
+    },
+    "code": {
+      "id": "LK7212200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.758",
+      "lon": "81.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරලගංවිල බටහිර",
+      "en": "Aralaganvila West",
+      "slug": "aralaganvila-west-lk7212120"
+    },
+    "code": {
+      "id": "LK7212120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.789",
+      "lon": "81.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරලගංවිල නැගෙනහිර",
+      "en": "Aralaganwila East",
+      "slug": "aralaganwila-east-lk7212115"
+    },
+    "code": {
+      "id": "LK7212115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.791",
+      "lon": "81.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරුණපුර",
+      "en": "Arunapura",
+      "slug": "arunapura-lk7212110"
+    },
+    "code": {
+      "id": "LK7212110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.797",
+      "lon": "81.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඳනාගල",
+      "en": "Bandanagala",
+      "slug": "bandanagala-lk7212155"
+    },
+    "code": {
+      "id": "LK7212155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.756",
+      "lon": "81.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිම්පොකුණ",
+      "en": "Bimpokuna",
+      "slug": "bimpokuna-lk7212130"
+    },
+    "code": {
+      "id": "LK7212130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.801",
+      "lon": "81.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගස්වැව",
+      "en": "Bogaswewa",
+      "slug": "bogaswewa-lk7212090"
+    },
+    "code": {
+      "id": "LK7212090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.82",
+      "lon": "81.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුකාන",
+      "en": "Dalukana",
+      "slug": "dalukana-lk7212015"
+    },
+    "code": {
+      "id": "LK7212015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.88",
+      "lon": "81.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දමනේවැව",
+      "en": "Damanewewa",
+      "slug": "damanewewa-lk7212060"
+    },
+    "code": {
+      "id": "LK7212060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.811",
+      "lon": "80.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිඹුලාගල",
+      "en": "Dimbulagala",
+      "slug": "dimbulagala-lk7212050"
+    },
+    "code": {
+      "id": "LK7212050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.864",
+      "lon": "81.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්දමන",
+      "en": "Divuldamana",
+      "slug": "divuldamana-lk7212180"
+    },
+    "code": {
+      "id": "LK7212180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.776",
+      "lon": "81.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලේවැව",
+      "en": "Ellewewa",
+      "slug": "ellewewa-lk7212160"
+    },
+    "code": {
+      "id": "LK7212160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.784",
+      "lon": "81.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්එළිය",
+      "en": "Gal Eliya",
+      "slug": "gal-eliya-lk7212215"
+    },
+    "code": {
+      "id": "LK7212215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.752",
+      "lon": "81.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝමතියාය",
+      "en": "Gomathiyaya",
+      "slug": "gomathiyaya-lk7212105"
+    },
+    "code": {
+      "id": "LK7212105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.848",
+      "lon": "81.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ඇල්ලේවැව",
+      "en": "Ihala Ellewewa",
+      "slug": "ihala-ellewewa-lk7212165"
+    },
+    "code": {
+      "id": "LK7212165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.761",
+      "lon": "81.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළවැව",
+      "en": "Ihalawewa",
+      "slug": "ihalawewa-lk7212190"
+    },
+    "code": {
+      "id": "LK7212190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.76",
+      "lon": "81.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයපුර",
+      "en": "Jayapura",
+      "slug": "jayapura-lk7212030"
+    },
+    "code": {
+      "id": "LK7212030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.859",
+      "lon": "81.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුකැලේ",
+      "en": "Kalukele",
+      "slug": "kalukele-lk7212140"
+    },
+    "code": {
+      "id": "LK7212140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.788",
+      "lon": "81.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දේගම",
+      "en": "Kandegama",
+      "slug": "kandegama-lk7212240"
+    },
+    "code": {
+      "id": "LK7212240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32101"
+    ],
+    "geo": {
+      "lat": "7.69",
+      "lon": "81.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කනිච්චාගල",
+      "en": "Kanichchagala",
+      "slug": "kanichchagala-lk7212245"
+    },
+    "code": {
+      "id": "LK7212245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.686",
+      "lon": "81.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකුළුවෙල",
+      "en": "Kekuluwela",
+      "slug": "kekuluwela-lk7212250"
+    },
+    "code": {
+      "id": "LK7212250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.667",
+      "lon": "81.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාවැව",
+      "en": "Kudawewa",
+      "slug": "kudawewa-lk7212020"
+    },
+    "code": {
+      "id": "LK7212020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.868",
+      "lon": "81.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඟුල්දමන",
+      "en": "Maguldamana",
+      "slug": "maguldamana-lk7212075"
+    },
+    "code": {
+      "id": "LK7212075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.815",
+      "lon": "81.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහදමන",
+      "en": "Mahadamana",
+      "slug": "mahadamana-lk7212170"
+    },
+    "code": {
+      "id": "LK7212170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.782",
+      "lon": "81.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහඋල්පත",
+      "en": "Mahaulpatha",
+      "slug": "mahaulpatha-lk7212085"
+    },
+    "code": {
+      "id": "LK7212085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.818",
+      "lon": "81.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්දෙනිය",
+      "en": "Maldeniya",
+      "slug": "maldeniya-lk7212255"
+    },
+    "code": {
+      "id": "LK7212255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.661",
+      "lon": "81.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මනම්පිටිය",
+      "en": "Manampitiya",
+      "slug": "manampitiya-lk7212005"
+    },
+    "code": {
+      "id": "LK7212005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.929",
+      "lon": "81.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මනම්පිටිය නැගෙනහි",
+      "en": "Manampitiya East",
+      "slug": "manampitiya-east-lk7212010"
+    },
+    "code": {
+      "id": "LK7212010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.904",
+      "lon": "81.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම",
+      "en": "Medagama",
+      "slug": "medagama-lk7212025"
+    },
+    "code": {
+      "id": "LK7212025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.854",
+      "lon": "81.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීවත්පුර",
+      "en": "Meewathpura",
+      "slug": "meewathpura-lk7212260"
+    },
+    "code": {
+      "id": "LK7212260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51235"
+    ],
+    "geo": {
+      "lat": "7.762",
+      "lon": "81.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිල්ලාන",
+      "en": "Millana",
+      "slug": "millana-lk7212045"
+    },
+    "code": {
+      "id": "LK7212045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.844",
+      "lon": "81.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදුන්ගම",
+      "en": "Mudungama",
+      "slug": "mudungama-lk7212270"
+    },
+    "code": {
+      "id": "LK7212270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.742",
+      "lon": "81.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවගහ ඇළ",
+      "en": "Navagaha Ela",
+      "slug": "navagaha-ela-lk7212145"
+    },
+    "code": {
+      "id": "LK7212145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.787",
+      "lon": "81.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිදන්වල",
+      "en": "Nidanwala",
+      "slug": "nidanwala-lk7212185"
+    },
+    "code": {
+      "id": "LK7212185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.754",
+      "lon": "81.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුවරගල",
+      "en": "Nuwaragala",
+      "slug": "nuwaragala-lk7212150"
+    },
+    "code": {
+      "id": "LK7212150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51235"
+    ],
+    "geo": {
+      "lat": "7.786",
+      "lon": "80.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ඇල්ලේවැව",
+      "en": "Pahala Ellewewa",
+      "slug": "pahala-ellewewa-lk7212135"
+    },
+    "code": {
+      "id": "LK7212135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.796",
+      "lon": "81.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ යක්කුරේ",
+      "en": "Pahala Yakkure",
+      "slug": "pahala-yakkure-lk7212070"
+    },
+    "code": {
+      "id": "LK7212070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.802",
+      "lon": "81.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලෑටියාව",
+      "en": "Pelatiyawa",
+      "slug": "pelatiyawa-lk7212080"
+    },
+    "code": {
+      "id": "LK7212080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.837",
+      "lon": "81.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිහිටිවැව",
+      "en": "Pihitiwewa",
+      "slug": "pihitiwewa-lk7212065"
+    },
+    "code": {
+      "id": "LK7212065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.819",
+      "lon": "81.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිඹුරත්තෑව නැගෙනහ",
+      "en": "Pimburattewa East",
+      "slug": "pimburattewa-east-lk7212195"
+    },
+    "code": {
+      "id": "LK7212195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.735",
+      "lon": "81.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිඹුරත්තෑව බටහිර",
+      "en": "Pimburattewa West",
+      "slug": "pimburattewa-west-lk7212175"
+    },
+    "code": {
+      "id": "LK7212175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.77",
+      "lon": "81.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රංකෙත්ගම",
+      "en": "Rankethgama",
+      "slug": "rankethgama-lk7212265"
+    },
+    "code": {
+      "id": "LK7212265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.761",
+      "lon": "81.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්තැන්න",
+      "en": "Rathmalthenna",
+      "slug": "rathmalthenna-lk7212095"
+    },
+    "code": {
+      "id": "LK7212095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.814",
+      "lon": "81.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සඳගලතැන්න",
+      "en": "Sandagalathenna",
+      "slug": "sandagalathenna-lk7212225"
+    },
+    "code": {
+      "id": "LK7212225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.731",
+      "lon": "81.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සැලසුම්ගම",
+      "en": "Selasumgama",
+      "slug": "selasumgama-lk7212280"
+    },
+    "code": {
+      "id": "LK7212280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.721",
+      "lon": "81.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිපුර",
+      "en": "Siripura",
+      "slug": "siripura-lk7212275"
+    },
+    "code": {
+      "id": "LK7212275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.731",
+      "lon": "81.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාය 5 අරලගංවිල",
+      "en": "Track 05 Aralaganvila",
+      "slug": "track-05-aralaganvila-lk7212100"
+    },
+    "code": {
+      "id": "LK7212100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.812",
+      "lon": "81.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්පත්වැව",
+      "en": "Ulpathwewa",
+      "slug": "ulpathwewa-lk7212230"
+    },
+    "code": {
+      "id": "LK7212230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.709",
+      "lon": "81.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙහෙරගල",
+      "en": "Veheragala",
+      "slug": "veheragala-lk7212205"
+    },
+    "code": {
+      "id": "LK7212205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.743",
+      "lon": "81.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙහෙරගම",
+      "en": "Veheragama",
+      "slug": "veheragama-lk7212040"
+    },
+    "code": {
+      "id": "LK7212040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.831",
+      "lon": "81.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාපිටිය",
+      "en": "Warapitiya",
+      "slug": "warapitiya-lk7212210"
+    },
+    "code": {
+      "id": "LK7212210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.716",
+      "lon": "81.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරලන්ද",
+      "en": "Weeralanda",
+      "slug": "weeralanda-lk7212220"
+    },
+    "code": {
+      "id": "LK7212220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.739",
+      "lon": "81.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරාණ",
+      "en": "Weerana",
+      "slug": "weerana-lk7212125"
+    },
+    "code": {
+      "id": "LK7212125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51062"
+    ],
+    "geo": {
+      "lat": "7.791",
+      "lon": "81.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විජයබාපුර",
+      "en": "Wijayabapura",
+      "slug": "wijayabapura-lk7212035"
+    },
+    "code": {
+      "id": "LK7212035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "7.839",
+      "lon": "81.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7212055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කුරේ",
+      "en": "Yakkure",
+      "slug": "yakkure-lk7212055"
+    },
+    "code": {
+      "id": "LK7212055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7212",
+      "level": 3,
+      "name": {
+        "local": "දිඹුලාගල",
+        "en": "Dimbulagala",
+        "slug": "dimbulagala-lk7212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7212",
+        "level": 3,
+        "name": {
+          "local": "දිඹුලාගල",
+          "en": "Dimbulagala",
+          "slug": "dimbulagala-lk7212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.849",
+      "lon": "81.065"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,72 @@
+# Sri Lanka Administrative Divisions
+
+> Open dataset of Sri Lanka's administrative hierarchy:
+> 9 provinces, 25 districts, 339 divisional secretariats, 14,043 gn divisions.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 9
+- Total districts: 25
+- Total divisional secretariats: 339
+- Total gn divisions: 14,043
+- Coordinates: included (all levels)
+- Last updated: 2026-05-20
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/all-district.json)
+- [All divisional secretariats (JSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/all-dsd.json)
+- [All gn divisions (JSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/all-gnd.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Central](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/central-lk2/) — 3 districts, 41 divisional secretariats, 2223 gn divisions
+- [Eastern](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/eastern-lk5/) — 3 districts, 44 divisional secretariats, 1101 gn divisions
+- [North Central](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/north-central-lk7/) — 2 districts, 29 divisional secretariats, 989 gn divisions
+- [North Western](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/north-western-lk6/) — 2 districts, 46 divisional secretariats, 2158 gn divisions
+- [Northern](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/northern-lk4/) — 5 districts, 34 divisional secretariats, 921 gn divisions
+- [Sabaragamuwa](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/sabaragamuwa-lk9/) — 2 districts, 29 divisional secretariats, 1148 gn divisions
+- [Southern](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/southern-lk3/) — 3 districts, 50 divisional secretariats, 2121 gn divisions
+- [Uva](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/uva-lk8/) — 2 districts, 26 divisional secretariats, 886 gn divisions
+- [Western](https://github.com/open-admin-data/sri-lanka-administrative-divisions/tree/main/divisions/western-lk1/) — 3 districts, 40 divisional secretariats, 2496 gn divisions
+
+## Per-Province Full Data
+
+- [Central](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/central-lk2.txt)
+- [Eastern](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/eastern-lk5.txt)
+- [North Central](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/north-central-lk7.txt)
+- [North Western](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/north-western-lk6.txt)
+- [Northern](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/northern-lk4.txt)
+- [Sabaragamuwa](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/sabaragamuwa-lk9.txt)
+- [Southern](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/southern-lk3.txt)
+- [Uva](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/uva-lk8.txt)
+- [Western](https://raw.githubusercontent.com/open-admin-data/sri-lanka-administrative-divisions/main/docs/llms-full/western-lk1.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (district), 3 (divisional secretariat), 4 (gn division)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Sri Lanka Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/sri-lanka-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

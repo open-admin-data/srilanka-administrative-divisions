@@ -1,0 +1,31 @@
+{
+  "id": "LK2",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "මධ්‍යම පළාත",
+    "en": "Central",
+    "slug": "central-lk2"
+  },
+  "code": {
+    "id": "LK2",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "gnd": 2223,
+    "dsd": 41
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.382",
+    "lon": "80.723"
+  },
+  "metadata": {},
+  "source": {}
+}

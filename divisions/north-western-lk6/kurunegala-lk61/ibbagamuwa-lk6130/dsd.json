@@ -1,0 +1,58 @@
+{
+  "id": "LK6130",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ඉබ්බාගමුව",
+    "en": "Ibbagamuwa",
+    "slug": "ibbagamuwa-lk6130"
+  },
+  "code": {
+    "id": "LK6130",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 74
+  },
+  "zip_codes": [
+    "60500"
+  ],
+  "geo": {
+    "lat": "7.611",
+    "lon": "80.458"
+  },
+  "metadata": {},
+  "source": {}
+}

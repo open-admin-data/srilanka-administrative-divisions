@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LK31",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "ගාල්ල දිස්ත්‍රික්",
+      "en": "Galle",
+      "slug": "galle-lk31"
+    },
+    "code": {
+      "id": "LK31",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 22,
+      "gnd": 895
+    },
+    "zip_codes": [
+      "80460"
+    ],
+    "geo": {
+      "lat": "6.204",
+      "lon": "80.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK33",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "හම්බන්තොට දිස්ත්‍",
+      "en": "Hambantota",
+      "slug": "hambantota-lk33"
+    },
+    "code": {
+      "id": "LK33",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 12,
+      "gnd": 576
+    },
+    "zip_codes": [
+      "82632"
+    ],
+    "geo": {
+      "lat": "6.276",
+      "lon": "81.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK32",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මාතර දිස්ත්‍රික්ක",
+      "en": "Matara",
+      "slug": "matara-lk32"
+    },
+    "code": {
+      "id": "LK32",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 16,
+      "gnd": 650
+    },
+    "zip_codes": [
+      "81414"
+    ],
+    "geo": {
+      "lat": "6.158",
+      "lon": "80.519"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

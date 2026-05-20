@@ -1,0 +1,58 @@
+{
+  "id": "LK6224",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ආණමඩුව",
+    "en": "Anamaduwa",
+    "slug": "anamaduwa-lk6224"
+  },
+  "code": {
+    "id": "LK6224",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK62",
+    "level": 2,
+    "name": {
+      "local": "පුත්තලම දිස්ත්‍රි",
+      "en": "Puttalam",
+      "slug": "puttalam-lk62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 35
+  },
+  "zip_codes": [
+    "61500"
+  ],
+  "geo": {
+    "lat": "7.894",
+    "lon": "80.002"
+  },
+  "metadata": {},
+  "source": {}
+}

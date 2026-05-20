@@ -1,0 +1,58 @@
+{
+  "id": "LK5121",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාන්මුනේ බටහිර",
+    "en": "Manmunai West",
+    "slug": "manmunai-west-lk5121"
+  },
+  "code": {
+    "id": "LK5121",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK51",
+    "level": 2,
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 24
+  },
+  "zip_codes": [
+    "30400"
+  ],
+  "geo": {
+    "lat": "7.634",
+    "lon": "81.607"
+  },
+  "metadata": {},
+  "source": {}
+}

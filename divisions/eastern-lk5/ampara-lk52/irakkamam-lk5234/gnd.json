@@ -1,0 +1,782 @@
+[
+  {
+    "id": "LK5234035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 01",
+      "en": "Irakkamam 01",
+      "slug": "irakkamam-01-lk5234035"
+    },
+    "code": {
+      "id": "LK5234035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.231",
+      "lon": "81.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 02",
+      "en": "Irakkamam 02",
+      "slug": "irakkamam-02-lk5234015"
+    },
+    "code": {
+      "id": "LK5234015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32012"
+    ],
+    "geo": {
+      "lat": "7.212",
+      "lon": "81.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 03",
+      "en": "Irakkamam 03",
+      "slug": "irakkamam-03-lk5234040"
+    },
+    "code": {
+      "id": "LK5234040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.246",
+      "lon": "81.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 04",
+      "en": "Irakkamam 04",
+      "slug": "irakkamam-04-lk5234055"
+    },
+    "code": {
+      "id": "LK5234055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.243",
+      "lon": "81.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 05",
+      "en": "Irakkamam 05",
+      "slug": "irakkamam-05-lk5234050"
+    },
+    "code": {
+      "id": "LK5234050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32010"
+    ],
+    "geo": {
+      "lat": "7.227",
+      "lon": "81.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 06",
+      "en": "Irakkamam 06",
+      "slug": "irakkamam-06-lk5234030"
+    },
+    "code": {
+      "id": "LK5234030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.245",
+      "lon": "81.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 07",
+      "en": "Irakkamam 07",
+      "slug": "irakkamam-07-lk5234005"
+    },
+    "code": {
+      "id": "LK5234005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.266",
+      "lon": "81.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 08",
+      "en": "Irakkamam 08",
+      "slug": "irakkamam-08-lk5234020"
+    },
+    "code": {
+      "id": "LK5234020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "81.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කාමම් 09",
+      "en": "Irakkamam 09",
+      "slug": "irakkamam-09-lk5234025"
+    },
+    "code": {
+      "id": "LK5234025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.246",
+      "lon": "81.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරිපතන්චේන 01",
+      "en": "Varipathanchenai 01",
+      "slug": "varipathanchenai-01-lk5234010"
+    },
+    "code": {
+      "id": "LK5234010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "81.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරිපතන්චේන 02",
+      "en": "Varipathanchenai 02",
+      "slug": "varipathanchenai-02-lk5234060"
+    },
+    "code": {
+      "id": "LK5234060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.254",
+      "lon": "81.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරිපතන්චේන 03",
+      "en": "Varipathanchenai 03",
+      "slug": "varipathanchenai-03-lk5234045"
+    },
+    "code": {
+      "id": "LK5234045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5234",
+      "level": 3,
+      "name": {
+        "local": "ඉරක්කාමම්",
+        "en": "Irakkamam",
+        "slug": "irakkamam-lk5234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5234",
+        "level": 3,
+        "name": {
+          "local": "ඉරක්කාමම්",
+          "en": "Irakkamam",
+          "slug": "irakkamam-lk5234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32010"
+    ],
+    "geo": {
+      "lat": "7.244",
+      "lon": "81.692"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

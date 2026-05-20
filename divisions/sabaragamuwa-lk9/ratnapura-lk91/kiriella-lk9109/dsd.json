@@ -1,0 +1,58 @@
+{
+  "id": "LK9109",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කිරිඇල්ල",
+    "en": "Kiriella",
+    "slug": "kiriella-lk9109"
+  },
+  "code": {
+    "id": "LK9109",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK91",
+    "level": 2,
+    "name": {
+      "local": "රත්නපුර දිස්ත්‍රි",
+      "en": "Ratnapura",
+      "slug": "ratnapura-lk91"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    },
+    {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 17
+  },
+  "zip_codes": [
+    "70480"
+  ],
+  "geo": {
+    "lat": "6.76",
+    "lon": "80.267"
+  },
+  "metadata": {},
+  "source": {}
+}

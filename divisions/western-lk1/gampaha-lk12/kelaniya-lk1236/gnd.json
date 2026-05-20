@@ -1,0 +1,2407 @@
+[
+  {
+    "id": "LK1236100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුගම",
+      "en": "Dalugama",
+      "slug": "dalugama-lk1236100"
+    },
+    "code": {
+      "id": "LK1236100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.97",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුගම්ගොඩ",
+      "en": "Dalugamgoda",
+      "slug": "dalugamgoda-lk1236090"
+    },
+    "code": {
+      "id": "LK1236090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිප්පිටිගොඩ",
+      "en": "Dippitigoda",
+      "slug": "dippitigoda-lk1236070"
+    },
+    "code": {
+      "id": "LK1236070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.974",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩ ඊරියවැටිය",
+      "en": "Egoda Eriyawetiya",
+      "slug": "egoda-eriyawetiya-lk1236045"
+    },
+    "code": {
+      "id": "LK1236045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.98",
+      "lon": "79.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඊරියවැටිය",
+      "en": "Eriyawetiya",
+      "slug": "eriyawetiya-lk1236020"
+    },
+    "code": {
+      "id": "LK1236020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.982",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්බොරැල්ල",
+      "en": "Galborella",
+      "slug": "galborella-lk1236150"
+    },
+    "code": {
+      "id": "LK1236150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.958",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිඹුටුවැල්ගොඩ",
+      "en": "Himbutuwelgoda",
+      "slug": "himbutuwelgoda-lk1236105"
+    },
+    "code": {
+      "id": "LK1236105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුපිටිය නැ‍‍‍ගෙ",
+      "en": "Hunupitiya East",
+      "slug": "hunupitiya-east-lk1236050"
+    },
+    "code": {
+      "id": "LK1236050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.982",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුපිටිය උතුර",
+      "en": "Hunupitiya North",
+      "slug": "hunupitiya-north-lk1236010"
+    },
+    "code": {
+      "id": "LK1236010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.991",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුපිටිය දකුණ",
+      "en": "Hunupitiya South",
+      "slug": "hunupitiya-south-lk1236055"
+    },
+    "code": {
+      "id": "LK1236055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.981",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලණිය",
+      "en": "Kelaniya",
+      "slug": "kelaniya-lk1236160"
+    },
+    "code": {
+      "id": "LK1236160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.956",
+      "lon": "79.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දහේන",
+      "en": "Kendahena",
+      "slug": "kendahena-lk1236040"
+    },
+    "code": {
+      "id": "LK1236040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.977",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබත්ගොඩ",
+      "en": "Kiribathgoda",
+      "slug": "kiribathgoda-lk1236025"
+    },
+    "code": {
+      "id": "LK1236025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.983",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහොල්විල",
+      "en": "Koholvila",
+      "slug": "koholvila-lk1236085"
+    },
+    "code": {
+      "id": "LK1236085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.97",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහවත්ත",
+      "en": "Meegahawatta",
+      "slug": "meegahawatta-lk1236120"
+    },
+    "code": {
+      "id": "LK1236120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෑවැල්ල",
+      "en": "Mewella",
+      "slug": "mewella-lk1236180"
+    },
+    "code": {
+      "id": "LK1236180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.951",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාහේන",
+      "en": "Nahena",
+      "slug": "nahena-lk1236015"
+    },
+    "code": {
+      "id": "LK1236015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.987",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුංගමුගොඩ",
+      "en": "Nungamugoda",
+      "slug": "nungamugoda-lk1236095"
+    },
+    "code": {
+      "id": "LK1236095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "79.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය නැගෙනහිර",
+      "en": "Pattiya East",
+      "slug": "pattiya-east-lk1236110"
+    },
+    "code": {
+      "id": "LK1236110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.962",
+      "lon": "79.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය උතුර",
+      "en": "Pattiya North",
+      "slug": "pattiya-north-lk1236115"
+    },
+    "code": {
+      "id": "LK1236115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.963",
+      "lon": "79.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය බටහිර",
+      "en": "Pattiya West",
+      "slug": "pattiya-west-lk1236140"
+    },
+    "code": {
+      "id": "LK1236140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.958",
+      "lon": "79.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලියගොඩ ගඟබඩ",
+      "en": "Peliyagoda Gangabada",
+      "slug": "peliyagoda-gangabada-lk1236130"
+    },
+    "code": {
+      "id": "LK1236130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.961",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලියගොඩ ගඟබඩ නැගෙ",
+      "en": "Peliyagoda Gangabada East",
+      "slug": "peliyagoda-gangabada-east-lk1236135"
+    },
+    "code": {
+      "id": "LK1236135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.959",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලියගොඩ වත්ත",
+      "en": "Peliyagodawatta",
+      "slug": "peliyagodawatta-lk1236125"
+    },
+    "code": {
+      "id": "LK1236125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11830"
+    ],
+    "geo": {
+      "lat": "6.969",
+      "lon": "79.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙතියාගොඩ",
+      "en": "Pethiyagoda",
+      "slug": "pethiyagoda-lk1236175"
+    },
+    "code": {
+      "id": "LK1236175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.956",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලපිටිය",
+      "en": "Pilapitiya",
+      "slug": "pilapitiya-lk1236170"
+    },
+    "code": {
+      "id": "LK1236170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.953",
+      "lon": "79.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්හේන",
+      "en": "Polhena",
+      "slug": "polhena-lk1236155"
+    },
+    "code": {
+      "id": "LK1236155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.961",
+      "lon": "79.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහාරමුල්ල දකුණ",
+      "en": "Sinharamulla",
+      "slug": "sinharamulla-lk1236185"
+    },
+    "code": {
+      "id": "LK1236185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.949",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහාරමුල්ල උතුර",
+      "en": "Sinharamulla North",
+      "slug": "sinharamulla-north-lk1236165"
+    },
+    "code": {
+      "id": "LK1236165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.954",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලවතුහේන්පිට උතුර",
+      "en": "Thalawathuhenpita North",
+      "slug": "thalawathuhenpita-north-lk1236030"
+    },
+    "code": {
+      "id": "LK1236030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.987",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලවතුහේන්පිට දකුණ",
+      "en": "Thalawathuhenpita South",
+      "slug": "thalawathuhenpita-south-lk1236035"
+    },
+    "code": {
+      "id": "LK1236035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.982",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වනවාසල නැගෙනහිර",
+      "en": "Wanawasala East",
+      "slug": "wanawasala-east-lk1236065"
+    },
+    "code": {
+      "id": "LK1236065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.975",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වනවාසල බටහිර",
+      "en": "Wanawasala West",
+      "slug": "wanawasala-west-lk1236060"
+    },
+    "code": {
+      "id": "LK1236060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.976",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාකනත්ත",
+      "en": "Warakanatta",
+      "slug": "warakanatta-lk1236080"
+    },
+    "code": {
+      "id": "LK1236080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.973",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙදමුල්ල",
+      "en": "Wedamulla",
+      "slug": "wedamulla-lk1236145"
+    },
+    "code": {
+      "id": "LK1236145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.961",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "‍වෙලේගොඩ",
+      "en": "Welegoda",
+      "slug": "welegoda-lk1236005"
+    },
+    "code": {
+      "id": "LK1236005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.991",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේවැල්දුව",
+      "en": "Weweldoowa",
+      "slug": "weweldoowa-lk1236075"
+    },
+    "code": {
+      "id": "LK1236075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1236",
+      "level": 3,
+      "name": {
+        "local": "කැළණිය",
+        "en": "Kelaniya",
+        "slug": "kelaniya-lk1236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1236",
+        "level": 3,
+        "name": {
+          "local": "කැළණිය",
+          "en": "Kelaniya",
+          "slug": "kelaniya-lk1236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.977",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

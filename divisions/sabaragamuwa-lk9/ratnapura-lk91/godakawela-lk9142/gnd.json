@@ -1,0 +1,2862 @@
+[
+  {
+    "id": "LK9142080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අල්පිටිය",
+      "en": "Alpitiya",
+      "slug": "alpitiya-lk9142080"
+    },
+    "code": {
+      "id": "LK9142080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.51",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලවින්න නැගෙනහිර",
+      "en": "Balavinna East",
+      "slug": "balavinna-east-lk9142205"
+    },
+    "code": {
+      "id": "LK9142205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82454"
+    ],
+    "geo": {
+      "lat": "6.486",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලවින්න උතුර",
+      "en": "Balavinna North",
+      "slug": "balavinna-north-lk9142130"
+    },
+    "code": {
+      "id": "LK9142130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.492",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලවින්න බටහිර",
+      "en": "Balavinna West",
+      "slug": "balavinna-west-lk9142135"
+    },
+    "code": {
+      "id": "LK9142135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.497",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරගස්තැන්න",
+      "en": "Bambaragasthenna",
+      "slug": "bambaragasthenna-lk9142125"
+    },
+    "code": {
+      "id": "LK9142125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.509",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිබිලේගම නැගෙනහිර",
+      "en": "Bibilegama East",
+      "slug": "bibilegama-east-lk9142190"
+    },
+    "code": {
+      "id": "LK9142190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70346"
+    ],
+    "geo": {
+      "lat": "6.467",
+      "lon": "80.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිබිලේගම බටහිර",
+      "en": "Bibilegama West",
+      "slug": "bibilegama-west-lk9142185"
+    },
+    "code": {
+      "id": "LK9142185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70346"
+    ],
+    "geo": {
+      "lat": "6.466",
+      "lon": "80.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුළුවාන",
+      "en": "Buluwana",
+      "slug": "buluwana-lk9142025"
+    },
+    "code": {
+      "id": "LK9142025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.547",
+      "lon": "80.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹවින්න",
+      "en": "Dambavinna",
+      "slug": "dambavinna-lk9142200"
+    },
+    "code": {
+      "id": "LK9142200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.479",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිඹුල්වල",
+      "en": "Dimbulwala",
+      "slug": "dimbulwala-lk9142010"
+    },
+    "code": {
+      "id": "LK9142010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.568",
+      "lon": "80.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇමටියගොඩ",
+      "en": "Ematiyagoda",
+      "slug": "ematiyagoda-lk9142035"
+    },
+    "code": {
+      "id": "LK9142035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.53",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටිය",
+      "en": "Galahitiya",
+      "slug": "galahitiya-lk9142085"
+    },
+    "code": {
+      "id": "LK9142085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.507",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩකවෙල",
+      "en": "Godakawela",
+      "slug": "godakawela-lk9142110"
+    },
+    "code": {
+      "id": "LK9142110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.505",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුරුදෙණිය",
+      "en": "Hapurudeniya",
+      "slug": "hapurudeniya-lk9142015"
+    },
+    "code": {
+      "id": "LK9142015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.557",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරමඩගම",
+      "en": "Hiramadagama",
+      "slug": "hiramadagama-lk9142050"
+    },
+    "code": {
+      "id": "LK9142050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.534",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරමුල",
+      "en": "Horamula",
+      "slug": "horamula-lk9142070"
+    },
+    "code": {
+      "id": "LK9142070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.492",
+      "lon": "80.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුහේන්තැන්න",
+      "en": "Kapuhenthenna",
+      "slug": "kapuhenthenna-lk9142140"
+    },
+    "code": {
+      "id": "LK9142140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.489",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කවුඩුවාව",
+      "en": "Kavuduwawa",
+      "slug": "kavuduwawa-lk9142060"
+    },
+    "code": {
+      "id": "LK9142060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.526",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝම්පිටිය",
+      "en": "Kompitiya",
+      "slug": "kompitiya-lk9142090"
+    },
+    "code": {
+      "id": "LK9142090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.516",
+      "lon": "80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටකෙතන",
+      "en": "Kotakethana",
+      "slug": "kotakethana-lk9142005"
+    },
+    "code": {
+      "id": "LK9142005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.571",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොට්ටල",
+      "en": "Kottala",
+      "slug": "kottala-lk9142165"
+    },
+    "code": {
+      "id": "LK9142165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.477",
+      "lon": "80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදම්පෙ උතුර",
+      "en": "Madampe North",
+      "slug": "madampe-north-lk9142055"
+    },
+    "code": {
+      "id": "LK9142055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.512",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොට්ටල",
+      "en": "Madampe South",
+      "slug": "madampe-south-lk9142065"
+    },
+    "code": {
+      "id": "LK9142065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.512",
+      "lon": "80.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගම නැගෙනහිර",
+      "en": "Mahagama East",
+      "slug": "mahagama-east-lk9142220"
+    },
+    "code": {
+      "id": "LK9142220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70170"
+    ],
+    "geo": {
+      "lat": "6.449",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගම බටහිර",
+      "en": "Mahagama West",
+      "slug": "mahagama-west-lk9142215"
+    },
+    "code": {
+      "id": "LK9142215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82454"
+    ],
+    "geo": {
+      "lat": "6.466",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකඳුර",
+      "en": "Makandura",
+      "slug": "makandura-lk9142030"
+    },
+    "code": {
+      "id": "LK9142030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.548",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වත්ත",
+      "en": "Malwatta",
+      "slug": "malwatta-lk9142095"
+    },
+    "code": {
+      "id": "LK9142095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.504",
+      "lon": "80.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරගල",
+      "en": "Maragala",
+      "slug": "maragala-lk9142045"
+    },
+    "code": {
+      "id": "LK9142045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.524",
+      "lon": "80.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මස්ඉඹුල",
+      "en": "Masimbula",
+      "slug": "masimbula-lk9142155"
+    },
+    "code": {
+      "id": "LK9142155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.488",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතලන්ද",
+      "en": "Mawathalanda",
+      "slug": "mawathalanda-lk9142145"
+    },
+    "code": {
+      "id": "LK9142145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.49",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද්දෙගම",
+      "en": "Meddegama",
+      "slug": "meddegama-lk9142150"
+    },
+    "code": {
+      "id": "LK9142150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.494",
+      "lon": "80.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නියන්ගම",
+      "en": "Niyangama",
+      "slug": "niyangama-lk9142120"
+    },
+    "code": {
+      "id": "LK9142120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.52",
+      "lon": "80.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාවල",
+      "en": "Panawala",
+      "slug": "panawala-lk9142020"
+    },
+    "code": {
+      "id": "LK9142020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.54",
+      "lon": "80.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රක්වාන උතුර",
+      "en": "Rakwana North",
+      "slug": "rakwana-north-lk9142175"
+    },
+    "code": {
+      "id": "LK9142175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.463",
+      "lon": "80.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රක්වාන දකුණ",
+      "en": "Rakwana South",
+      "slug": "rakwana-south-lk9142170"
+    },
+    "code": {
+      "id": "LK9142170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.46",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රක්වාන නගරය",
+      "en": "Rakwana Town",
+      "slug": "rakwana-town-lk9142160"
+    },
+    "code": {
+      "id": "LK9142160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.474",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිදීවිට",
+      "en": "Ridivita",
+      "slug": "ridivita-lk9142040"
+    },
+    "code": {
+      "id": "LK9142040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70294"
+    ],
+    "geo": {
+      "lat": "6.529",
+      "lon": "80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹගමුව නැගෙනහිර",
+      "en": "Thambagamuwa East",
+      "slug": "thambagamuwa-east-lk9142210"
+    },
+    "code": {
+      "id": "LK9142210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82454"
+    ],
+    "geo": {
+      "lat": "6.47",
+      "lon": "80.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹගමුව බටහිර",
+      "en": "Thambagamuwa West",
+      "slug": "thambagamuwa-west-lk9142195"
+    },
+    "code": {
+      "id": "LK9142195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82454"
+    ],
+    "geo": {
+      "lat": "6.46",
+      "lon": "80.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරායාය",
+      "en": "Warayaya",
+      "slug": "warayaya-lk9142115"
+    },
+    "code": {
+      "id": "LK9142115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.506",
+      "lon": "80.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරහැර නැගෙනහිර",
+      "en": "Werahera East",
+      "slug": "werahera-east-lk9142105"
+    },
+    "code": {
+      "id": "LK9142105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.518",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරහැර බටහිර",
+      "en": "Werahera West",
+      "slug": "werahera-west-lk9142100"
+    },
+    "code": {
+      "id": "LK9142100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.519",
+      "lon": "80.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙරළුගහමුල",
+      "en": "Weralugahamula",
+      "slug": "weralugahamula-lk9142075"
+    },
+    "code": {
+      "id": "LK9142075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.491",
+      "lon": "80.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලවෙල",
+      "en": "Yahalawela",
+      "slug": "yahalawela-lk9142180"
+    },
+    "code": {
+      "id": "LK9142180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9142",
+      "level": 3,
+      "name": {
+        "local": "ගොඩකවෙල",
+        "en": "Godakawela",
+        "slug": "godakawela-lk9142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9142",
+        "level": 3,
+        "name": {
+          "local": "ගොඩකවෙල",
+          "en": "Godakawela",
+          "slug": "godakawela-lk9142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70300"
+    ],
+    "geo": {
+      "lat": "6.476",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

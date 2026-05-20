@@ -1,0 +1,58 @@
+{
+  "id": "LK1106",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කොලොන්නාව",
+    "en": "Kolonnawa",
+    "slug": "kolonnawa-lk1106"
+  },
+  "code": {
+    "id": "LK1106",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK11",
+    "level": 2,
+    "name": {
+      "local": "කොළඹ දිස්ත්‍රික්ක",
+      "en": "Colombo",
+      "slug": "colombo-lk11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 46
+  },
+  "zip_codes": [
+    "11600"
+  ],
+  "geo": {
+    "lat": "6.935",
+    "lon": "79.915"
+  },
+  "metadata": {},
+  "source": {}
+}

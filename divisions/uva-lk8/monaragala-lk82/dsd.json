@@ -1,0 +1,640 @@
+[
+  {
+    "id": "LK8218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බඩල්කුඹුර",
+      "en": "Badalkumbura",
+      "slug": "badalkumbura-lk8218"
+    },
+    "code": {
+      "id": "LK8218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "90506"
+    ],
+    "geo": {
+      "lat": "6.873",
+      "lon": "81.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බිබිල",
+      "en": "Bibile",
+      "slug": "bibile-lk8203"
+    },
+    "code": {
+      "id": "LK8203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "91505"
+    ],
+    "geo": {
+      "lat": "7.21",
+      "lon": "81.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8224",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බුත්තල",
+      "en": "Buttala",
+      "slug": "buttala-lk8224"
+    },
+    "code": {
+      "id": "LK8224",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "91060"
+    ],
+    "geo": {
+      "lat": "6.657",
+      "lon": "81.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කතරගම",
+      "en": "Katharagama",
+      "slug": "katharagama-lk8227"
+    },
+    "code": {
+      "id": "LK8227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 5
+    },
+    "zip_codes": [
+      "91400"
+    ],
+    "geo": {
+      "lat": "6.493",
+      "lon": "81.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මඩුල්ල",
+      "en": "Madulla",
+      "slug": "madulla-lk8206"
+    },
+    "code": {
+      "id": "LK8206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "32032"
+    ],
+    "geo": {
+      "lat": "7.181",
+      "lon": "81.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මැදගම",
+      "en": "Medagama",
+      "slug": "medagama-lk8209"
+    },
+    "code": {
+      "id": "LK8209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "91550"
+    ],
+    "geo": {
+      "lat": "7.043",
+      "lon": "81.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මොණරාගල",
+      "en": "Monaragala",
+      "slug": "monaragala-lk8215"
+    },
+    "code": {
+      "id": "LK8215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "91004"
+    ],
+    "geo": {
+      "lat": "6.844",
+      "lon": "81.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සෙවනගල",
+      "en": "Sevanagala",
+      "slug": "sevanagala-lk8233"
+    },
+    "code": {
+      "id": "LK8233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 14
+    },
+    "zip_codes": [
+      "70205"
+    ],
+    "geo": {
+      "lat": "6.365",
+      "lon": "80.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සියඹලාණ්ඩුව",
+      "en": "Siyambalanduwa",
+      "slug": "siyambalanduwa-lk8212"
+    },
+    "code": {
+      "id": "LK8212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "91030"
+    ],
+    "geo": {
+      "lat": "6.873",
+      "lon": "81.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තණමල්විල",
+      "en": "Thanamalwila",
+      "slug": "thanamalwila-lk8230"
+    },
+    "code": {
+      "id": "LK8230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 14
+    },
+    "zip_codes": [
+      "91308"
+    ],
+    "geo": {
+      "lat": "6.516",
+      "lon": "80.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැල්ලවාය",
+      "en": "Wellawaya",
+      "slug": "wellawaya-lk8221"
+    },
+    "code": {
+      "id": "LK8221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "91250"
+    ],
+    "geo": {
+      "lat": "6.64",
+      "lon": "81.122"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

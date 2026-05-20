@@ -1,0 +1,58 @@
+{
+  "id": "LK7145",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "තඹුත්තේගම",
+    "en": "Thambuththegama",
+    "slug": "thambuththegama-lk7145"
+  },
+  "code": {
+    "id": "LK7145",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK71",
+    "level": 2,
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 26
+  },
+  "zip_codes": [
+    "50240"
+  ],
+  "geo": {
+    "lat": "8.147",
+    "lon": "80.307"
+  },
+  "metadata": {},
+  "source": {}
+}

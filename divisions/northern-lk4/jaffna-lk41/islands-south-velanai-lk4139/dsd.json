@@ -1,0 +1,58 @@
+{
+  "id": "LK4139",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දුපත දකුණ (වෙලනයි)",
+    "en": "Islands South (Velanai)",
+    "slug": "islands-south-velanai-lk4139"
+  },
+  "code": {
+    "id": "LK4139",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK41",
+    "level": 2,
+    "name": {
+      "local": "යාපනය දිස්ත්‍රික්",
+      "en": "Jaffna",
+      "slug": "jaffna-lk41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 30
+  },
+  "zip_codes": [
+    "40000"
+  ],
+  "geo": {
+    "lat": "9.624",
+    "lon": "79.967"
+  },
+  "metadata": {},
+  "source": {}
+}

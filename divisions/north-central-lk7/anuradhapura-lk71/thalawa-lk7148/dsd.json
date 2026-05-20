@@ -1,0 +1,58 @@
+{
+  "id": "LK7148",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "තලාව",
+    "en": "Thalawa",
+    "slug": "thalawa-lk7148"
+  },
+  "code": {
+    "id": "LK7148",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK71",
+    "level": 2,
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 39
+  },
+  "zip_codes": [
+    "50259"
+  ],
+  "geo": {
+    "lat": "8.189",
+    "lon": "80.381"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,5462 @@
+[
+  {
+    "id": "LK2133095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලදෙනිය",
+      "en": "Aladeniya",
+      "slug": "aladeniya-lk2133095"
+    },
+    "code": {
+      "id": "LK2133095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.338",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුවත්දෙනිය",
+      "en": "Amuwathdeniya",
+      "slug": "amuwathdeniya-lk2133005"
+    },
+    "code": {
+      "id": "LK2133005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.368",
+      "lon": "80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගොඩ",
+      "en": "Angoda",
+      "slug": "angoda-lk2133025"
+    },
+    "code": {
+      "id": "LK2133025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "80.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරඹේගම",
+      "en": "Arambegama",
+      "slug": "arambegama-lk2133090"
+    },
+    "code": {
+      "id": "LK2133090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තරගම",
+      "en": "Attaragama",
+      "slug": "attaragama-lk2133045"
+    },
+    "code": {
+      "id": "LK2133045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තරගම නැගෙනහිර",
+      "en": "Attaragama East",
+      "slug": "attaragama-east-lk2133040"
+    },
+    "code": {
+      "id": "LK2133040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.352",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තරගම දකුණ",
+      "en": "Attaragama South",
+      "slug": "attaragama-south-lk2133060"
+    },
+    "code": {
+      "id": "LK2133060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20134"
+    ],
+    "geo": {
+      "lat": "7.349",
+      "lon": "80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බාන්වැල්ගොල්ල",
+      "en": "Banwelgolla",
+      "slug": "banwelgolla-lk2133380"
+    },
+    "code": {
+      "id": "LK2133380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20000"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුඅඹේ",
+      "en": "Batuambe",
+      "slug": "batuambe-lk2133150"
+    },
+    "code": {
+      "id": "LK2133150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.333",
+      "lon": "80.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගහකන්ද",
+      "en": "Bogahakanda",
+      "slug": "bogahakanda-lk2133400"
+    },
+    "code": {
+      "id": "LK2133400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝතොට",
+      "en": "Bothota",
+      "slug": "bothota-lk2133035"
+    },
+    "code": {
+      "id": "LK2133035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.36",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුලත්ගොල්ල",
+      "en": "Bulathgolla",
+      "slug": "bulathgolla-lk2133340"
+    },
+    "code": {
+      "id": "LK2133340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඩහෝගම",
+      "en": "Dadahogama",
+      "slug": "dadahogama-lk2133210"
+    },
+    "code": {
+      "id": "LK2133210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙඹරලාව",
+      "en": "Dembaralawa",
+      "slug": "dembaralawa-lk2133030"
+    },
+    "code": {
+      "id": "LK2133030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.36",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරණෑගම",
+      "en": "Doranegama",
+      "slug": "doranegama-lk2133010"
+    },
+    "code": {
+      "id": "LK2133010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20112"
+    ],
+    "geo": {
+      "lat": "7.371",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹුල්පුරය",
+      "en": "Embulpuraya",
+      "slug": "embulpuraya-lk2133160"
+    },
+    "code": {
+      "id": "LK2133160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "80.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එඩරුතැන්න",
+      "en": "Endaruthenna",
+      "slug": "endaruthenna-lk2133155"
+    },
+    "code": {
+      "id": "LK2133155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටමුරුංගා‍‍ගොඩ",
+      "en": "Etamurungagoda",
+      "slug": "etamurungagoda-lk2133280"
+    },
+    "code": {
+      "id": "LK2133280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.329",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොහාගොඩ",
+      "en": "Gohagoda",
+      "slug": "gohagoda-lk2133360"
+    },
+    "code": {
+      "id": "LK2133360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.306",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනිගොඩ",
+      "en": "Gonigoda",
+      "slug": "gonigoda-lk2133055"
+    },
+    "code": {
+      "id": "LK2133055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.345",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනිගොඩ පල්කුඹුර",
+      "en": "Gonigoda-Palkumbura",
+      "slug": "gonigoda-palkumbura-lk2133050"
+    },
+    "code": {
+      "id": "LK2133050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.345",
+      "lon": "80.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ඔළුව",
+      "en": "Haloluwa",
+      "slug": "haloluwa-lk2133410"
+    },
+    "code": {
+      "id": "LK2133410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.294",
+      "lon": "80.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ඔළුව පල්ලේගම",
+      "en": "Haloluwa Pallegama",
+      "slug": "haloluwa-pallegama-lk2133395"
+    },
+    "code": {
+      "id": "LK2133395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.304",
+      "lon": "80.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හමංගොඩ උතුර",
+      "en": "Hamangoda North",
+      "slug": "hamangoda-north-lk2133305"
+    },
+    "code": {
+      "id": "LK2133305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.309",
+      "lon": "80.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හමංගොඩ දකුණ",
+      "en": "Hamangoda South",
+      "slug": "hamangoda-south-lk2133310"
+    },
+    "code": {
+      "id": "LK2133310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.311",
+      "lon": "80.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගොඩ",
+      "en": "Hapugoda",
+      "slug": "hapugoda-lk2133065"
+    },
+    "code": {
+      "id": "LK2133065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20134"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෑදෙනිය",
+      "en": "Hedeniya",
+      "slug": "hedeniya-lk2133100"
+    },
+    "code": {
+      "id": "LK2133100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරියලගම්මන",
+      "en": "Hiriyalagammana",
+      "slug": "hiriyalagammana-lk2133130"
+    },
+    "code": {
+      "id": "LK2133130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "80.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහගම",
+      "en": "Ihagama",
+      "slug": "ihagama-lk2133015"
+    },
+    "code": {
+      "id": "LK2133015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20132"
+    ],
+    "geo": {
+      "lat": "7.363",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉනිගල",
+      "en": "Inigala",
+      "slug": "inigala-lk2133295"
+    },
+    "code": {
+      "id": "LK2133295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "80.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරඬුවාවල ඉහළ",
+      "en": "Karanduwawala Ihala",
+      "slug": "karanduwawala-ihala-lk2133235"
+    },
+    "code": {
+      "id": "LK2133235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.321",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරඬුවාවල පහළ",
+      "en": "Karanduwawala Pahala",
+      "slug": "karanduwawala-pahala-lk2133240"
+    },
+    "code": {
+      "id": "LK2133240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුගස්තොට",
+      "en": "Katugasthota",
+      "slug": "katugasthota-lk2133290"
+    },
+    "code": {
+      "id": "LK2133290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොණ්ඩදෙණිය දකුණ",
+      "en": "Kondadeniya",
+      "slug": "kondadeniya-lk2133275"
+    },
+    "code": {
+      "id": "LK2133275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.319",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුළුගම්මන",
+      "en": "Kulugammana",
+      "slug": "kulugammana-lk2133260"
+    },
+    "code": {
+      "id": "LK2133260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.316",
+      "lon": "80.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරෙගෙදර",
+      "en": "Kumburegedara",
+      "slug": "kumburegedara-lk2133415"
+    },
+    "code": {
+      "id": "LK2133415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.289",
+      "lon": "80.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුගහමඩ",
+      "en": "Kurundugahamada",
+      "slug": "kurundugahamada-lk2133325"
+    },
+    "code": {
+      "id": "LK2133325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.31",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුගොල්ල",
+      "en": "Kurundugolla",
+      "slug": "kurundugolla-lk2133120"
+    },
+    "code": {
+      "id": "LK2133120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුවත්ත",
+      "en": "Kurunduwatta",
+      "slug": "kurunduwatta-lk2133230"
+    },
+    "code": {
+      "id": "LK2133230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩපාතගම",
+      "en": "Madapathagama",
+      "slug": "madapathagama-lk2133375"
+    },
+    "code": {
+      "id": "LK2133375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20000"
+    ],
+    "geo": {
+      "lat": "7.308",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහතැන්න",
+      "en": "Mahathenna",
+      "slug": "mahathenna-lk2133335"
+    },
+    "code": {
+      "id": "LK2133335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.308",
+      "lon": "80.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලගම්මන",
+      "en": "Malagammana",
+      "slug": "malagammana-lk2133220"
+    },
+    "code": {
+      "id": "LK2133220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාපාමඩුල්ල",
+      "en": "Mapamadulla",
+      "slug": "mapamadulla-lk2133215"
+    },
+    "code": {
+      "id": "LK2133215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදවල",
+      "en": "Medawala",
+      "slug": "medawala-lk2133020"
+    },
+    "code": {
+      "id": "LK2133020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගස්කුඹුර",
+      "en": "Narangaskumbura",
+      "slug": "narangaskumbura-lk2133385"
+    },
+    "code": {
+      "id": "LK2133385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගොඩ",
+      "en": "Narangoda",
+      "slug": "narangoda-lk2133115"
+    },
+    "code": {
+      "id": "LK2133115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුගවෙල",
+      "en": "Nugawela",
+      "slug": "nugawela-lk2133145"
+    },
+    "code": {
+      "id": "LK2133145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.332",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕවතැන්න",
+      "en": "Owathenna",
+      "slug": "owathenna-lk2133245"
+    },
+    "code": {
+      "id": "LK2133245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.324",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ දුල්වල",
+      "en": "Pahala Doolwala",
+      "slug": "pahala-doolwala-lk2133350"
+    },
+    "code": {
+      "id": "LK2133350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්කුඹුර",
+      "en": "Palkumbura",
+      "slug": "palkumbura-lk2133110"
+    },
+    "code": {
+      "id": "LK2133110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "80.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේබොකලවෙල",
+      "en": "Pallebokalawela",
+      "slug": "pallebokalawela-lk2133175"
+    },
+    "code": {
+      "id": "LK2133175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "80.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලෙමුල්ල",
+      "en": "Pallemulla",
+      "slug": "pallemulla-lk2133390"
+    },
+    "code": {
+      "id": "LK2133390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත",
+      "en": "Polwatta",
+      "slug": "polwatta-lk2133370"
+    },
+    "code": {
+      "id": "LK2133370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.316",
+      "lon": "80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රජපිහිල්ල",
+      "en": "Rajapihilla",
+      "slug": "rajapihilla-lk2133075"
+    },
+    "code": {
+      "id": "LK2133075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාජසිංහගම",
+      "en": "Rajasinghagama",
+      "slug": "rajasinghagama-lk2133105"
+    },
+    "code": {
+      "id": "LK2133105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.332",
+      "lon": "80.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රණවන නැගෙනහිර",
+      "en": "Ranawana East",
+      "slug": "ranawana-east-lk2133185"
+    },
+    "code": {
+      "id": "LK2133185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "80.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රණවන බටහිර",
+      "en": "Ranawana West",
+      "slug": "ranawana-west-lk2133180"
+    },
+    "code": {
+      "id": "LK2133180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මලේ",
+      "en": "Rathmale",
+      "slug": "rathmale-lk2133300"
+    },
+    "code": {
+      "id": "LK2133300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.318",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රුවන්පුරය",
+      "en": "Ruwanpuraya",
+      "slug": "ruwanpuraya-lk2133225"
+    },
+    "code": {
+      "id": "LK2133225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.315",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීවලීකන්ද",
+      "en": "Seewaleekanda",
+      "slug": "seewaleekanda-lk2133330"
+    },
+    "code": {
+      "id": "LK2133330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙනරත්ගම උතුර",
+      "en": "Senarathgama North",
+      "slug": "senarathgama-north-lk2133195"
+    },
+    "code": {
+      "id": "LK2133195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙනරත්ගම දකුණ",
+      "en": "Senarathgama South",
+      "slug": "senarathgama-south-lk2133270"
+    },
+    "code": {
+      "id": "LK2133270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "80.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිත්තපජ්ජල",
+      "en": "Thittapajjala",
+      "slug": "thittapajjala-lk2133135"
+    },
+    "code": {
+      "id": "LK2133135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිත්තපජ්ජල උතුර",
+      "en": "Thittapajjala North",
+      "slug": "thittapajjala-north-lk2133140"
+    },
+    "code": {
+      "id": "LK2133140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.333",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩබොකලවෙල",
+      "en": "Udabokalawela",
+      "slug": "udabokalawela-lk2133070"
+    },
+    "code": {
+      "id": "LK2133070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.342",
+      "lon": "80.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩ දුල්වල",
+      "en": "Udadoolwala",
+      "slug": "udadoolwala-lk2133320"
+    },
+    "code": {
+      "id": "LK2133320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.308",
+      "lon": "80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩමුල්ල",
+      "en": "Udamulla",
+      "slug": "udamulla-lk2133355"
+    },
+    "code": {
+      "id": "LK2133355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවාවල නැගෙනහිර",
+      "en": "Uduwawala East",
+      "slug": "uduwawala-east-lk2133190"
+    },
+    "code": {
+      "id": "LK2133190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "80.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවාවල උතුර",
+      "en": "Uduwawala North",
+      "slug": "uduwawala-north-lk2133170"
+    },
+    "code": {
+      "id": "LK2133170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවාවල බටහිර",
+      "en": "Uduwawala West",
+      "slug": "uduwawala-west-lk2133165"
+    },
+    "code": {
+      "id": "LK2133165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.333",
+      "lon": "80.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්ල",
+      "en": "Uggalla",
+      "slug": "uggalla-lk2133315"
+    },
+    "code": {
+      "id": "LK2133315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.314",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උගුරැස්සපිටිය",
+      "en": "Uguressapitiya",
+      "slug": "uguressapitiya-lk2133265"
+    },
+    "code": {
+      "id": "LK2133265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20042"
+    ],
+    "geo": {
+      "lat": "7.318",
+      "lon": "80.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලදුපිටිය නැගෙන",
+      "en": "Ulladupitiya East",
+      "slug": "ulladupitiya-east-lk2133080"
+    },
+    "code": {
+      "id": "LK2133080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්ලදුපිටිය බටහිර",
+      "en": "Ulladupitiya West",
+      "slug": "ulladupitiya-west-lk2133085"
+    },
+    "code": {
+      "id": "LK2133085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයන්වත්ත",
+      "en": "Uyanwatta",
+      "slug": "uyanwatta-lk2133205"
+    },
+    "code": {
+      "id": "LK2133205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "80.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විගුහුම්පොල",
+      "en": "Viguhumpola",
+      "slug": "viguhumpola-lk2133125"
+    },
+    "code": {
+      "id": "LK2133125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරතැන්න",
+      "en": "Warathenna",
+      "slug": "warathenna-lk2133420"
+    },
+    "code": {
+      "id": "LK2133420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "80.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වතුවල",
+      "en": "Wathuwala",
+      "slug": "wathuwala-lk2133200"
+    },
+    "code": {
+      "id": "LK2133200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20072"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේගිරිය",
+      "en": "Wegiriya",
+      "slug": "wegiriya-lk2133365"
+    },
+    "code": {
+      "id": "LK2133365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "80.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලතැන්න කන්ද",
+      "en": "Yahalathenna Kanda",
+      "slug": "yahalathenna-kanda-lk2133255"
+    },
+    "code": {
+      "id": "LK2133255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.316",
+      "lon": "80.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලතැන්න බටහිර",
+      "en": "Yahalathenna West",
+      "slug": "yahalathenna-west-lk2133250"
+    },
+    "code": {
+      "id": "LK2133250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.318",
+      "lon": "80.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිහලගල පල්ලේගම",
+      "en": "Yatihalagala Pallegama",
+      "slug": "yatihalagala-pallegama-lk2133405"
+    },
+    "code": {
+      "id": "LK2133405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "80.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිහලගල උඩගම",
+      "en": "Yatihalagala Udagama",
+      "slug": "yatihalagala-udagama-lk2133345"
+    },
+    "code": {
+      "id": "LK2133345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.298",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිවාවල",
+      "en": "Yatiwawala",
+      "slug": "yatiwawala-lk2133285"
+    },
+    "code": {
+      "id": "LK2133285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2133",
+      "level": 3,
+      "name": {
+        "local": "හාරිස්පත්තුව",
+        "en": "Harispattuwa",
+        "slug": "harispattuwa-lk2133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2133",
+        "level": 3,
+        "name": {
+          "local": "හාරිස්පත්තුව",
+          "en": "Harispattuwa",
+          "slug": "harispattuwa-lk2133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

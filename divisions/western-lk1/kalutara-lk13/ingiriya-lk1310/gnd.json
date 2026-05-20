@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "LK1310010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරකාවිල",
+      "en": "Arakavila",
+      "slug": "arakavila-lk1310010"
+    },
+    "code": {
+      "id": "LK1310010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.808",
+      "lon": "80.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුගම්පල",
+      "en": "Batugampala",
+      "slug": "batugampala-lk1310060"
+    },
+    "code": {
+      "id": "LK1310060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.767",
+      "lon": "80.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඹගස්කන්ද",
+      "en": "Dombagaskanda",
+      "slug": "dombagaskanda-lk1310145"
+    },
+    "code": {
+      "id": "LK1310145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12308"
+    ],
+    "geo": {
+      "lat": "6.731",
+      "lon": "80.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇදුරාගල",
+      "en": "Eduragala",
+      "slug": "eduragala-lk1310100"
+    },
+    "code": {
+      "id": "LK1310100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.751",
+      "lon": "80.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳපාන්ගොඩ නැගෙනහි",
+      "en": "Handapangoda East",
+      "slug": "handapangoda-east-lk1310040"
+    },
+    "code": {
+      "id": "LK1310040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.789",
+      "lon": "80.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳපාන්ගොඩ දකුණ",
+      "en": "Handapangoda South",
+      "slug": "handapangoda-south-lk1310055"
+    },
+    "code": {
+      "id": "LK1310055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "80.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳපාන්ගොඩ බටහිර",
+      "en": "Handapangoda West",
+      "slug": "handapangoda-west-lk1310045"
+    },
+    "code": {
+      "id": "LK1310045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.786",
+      "lon": "80.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉංගිරිය නැගෙනහිර",
+      "en": "Ingiriya East",
+      "slug": "ingiriya-east-lk1310085"
+    },
+    "code": {
+      "id": "LK1310085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70492"
+    ],
+    "geo": {
+      "lat": "6.75",
+      "lon": "80.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉංගිරිය උතුර",
+      "en": "Ingiriya North",
+      "slug": "ingiriya-north-lk1310090"
+    },
+    "code": {
+      "id": "LK1310090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70492"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "80.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉංගිරිය බටහිර",
+      "en": "Ingiriya West",
+      "slug": "ingiriya-west-lk1310150"
+    },
+    "code": {
+      "id": "LK1310150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12308"
+    ],
+    "geo": {
+      "lat": "6.735",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳනපිටිය",
+      "en": "Kandanapitiya",
+      "slug": "kandanapitiya-lk1310015"
+    },
+    "code": {
+      "id": "LK1310015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.817",
+      "lon": "80.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකුළදොල",
+      "en": "Kekuladola",
+      "slug": "kekuladola-lk1310050"
+    },
+    "code": {
+      "id": "LK1310050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.773",
+      "lon": "80.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකුළලිය",
+      "en": "Kekulaliya",
+      "slug": "kekulaliya-lk1310140"
+    },
+    "code": {
+      "id": "LK1310140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.728",
+      "lon": "80.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටිගල",
+      "en": "Kotigala",
+      "slug": "kotigala-lk1310035"
+    },
+    "code": {
+      "id": "LK1310035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.797",
+      "lon": "80.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොට්ටියාවත්ත",
+      "en": "Kottiyawatta",
+      "slug": "kottiyawatta-lk1310020"
+    },
+    "code": {
+      "id": "LK1310020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70488"
+    ],
+    "geo": {
+      "lat": "6.787",
+      "lon": "80.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරණ උතුර",
+      "en": "Kurana North",
+      "slug": "kurana-north-lk1310025"
+    },
+    "code": {
+      "id": "LK1310025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.806",
+      "lon": "80.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරණ දකුණ",
+      "en": "Kurana South",
+      "slug": "kurana-south-lk1310030"
+    },
+    "code": {
+      "id": "LK1310030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.792",
+      "lon": "80.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ ඉංගිරිය",
+      "en": "Maha Ingiriya",
+      "slug": "maha-ingiriya-lk1310070"
+    },
+    "code": {
+      "id": "LK1310070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.764",
+      "lon": "80.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාපුටුගල",
+      "en": "Maputugala",
+      "slug": "maputugala-lk1310105"
+    },
+    "code": {
+      "id": "LK1310105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "80.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෙනේරිගම",
+      "en": "Menerigama",
+      "slug": "menerigama-lk1310005"
+    },
+    "code": {
+      "id": "LK1310005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.802",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නම්බපාන",
+      "en": "Nambapana",
+      "slug": "nambapana-lk1310075"
+    },
+    "code": {
+      "id": "LK1310075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70492"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "80.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිමලගම",
+      "en": "Nimalagama",
+      "slug": "nimalagama-lk1310095"
+    },
+    "code": {
+      "id": "LK1310095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.755",
+      "lon": "80.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැල්පිටිගොඩ",
+      "en": "Pelpitigoda",
+      "slug": "pelpitigoda-lk1310110"
+    },
+    "code": {
+      "id": "LK1310110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10508"
+    ],
+    "geo": {
+      "lat": "6.764",
+      "lon": "80.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෝරුවදණ්ඩ නැගෙනහි",
+      "en": "Poruwadanda East",
+      "slug": "poruwadanda-east-lk1310130"
+    },
+    "code": {
+      "id": "LK1310130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.735",
+      "lon": "80.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෝරුවදණ්ඩ බටහිර",
+      "en": "Poruwadanda West",
+      "slug": "poruwadanda-west-lk1310125"
+    },
+    "code": {
+      "id": "LK1310125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.723",
+      "lon": "80.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රයිගම වත්ත",
+      "en": "Raigam Watta",
+      "slug": "raigam-watta-lk1310065"
+    },
+    "code": {
+      "id": "LK1310065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10524"
+    ],
+    "geo": {
+      "lat": "6.77",
+      "lon": "80.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්ගොඩ නැගෙනහි",
+      "en": "Rathmalgoda East",
+      "slug": "rathmalgoda-east-lk1310115"
+    },
+    "code": {
+      "id": "LK1310115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "80.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්ගොඩ බටහිර",
+      "en": "Rathmalgoda West",
+      "slug": "rathmalgoda-west-lk1310120"
+    },
+    "code": {
+      "id": "LK1310120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.747",
+      "lon": "80.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගල නැගෙනහිර",
+      "en": "Urugala East",
+      "slug": "urugala-east-lk1310080"
+    },
+    "code": {
+      "id": "LK1310080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70492"
+    ],
+    "geo": {
+      "lat": "6.74",
+      "lon": "80.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගල බටහිර",
+      "en": "Urugala West",
+      "slug": "urugala-west-lk1310155"
+    },
+    "code": {
+      "id": "LK1310155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12306"
+    ],
+    "geo": {
+      "lat": "6.73",
+      "lon": "80.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වගවත්ත",
+      "en": "Wagawatta",
+      "slug": "wagawatta-lk1310135"
+    },
+    "code": {
+      "id": "LK1310135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1310",
+      "level": 3,
+      "name": {
+        "local": "ඉංගිරිය",
+        "en": "Ingiriya",
+        "slug": "ingiriya-lk1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1310",
+        "level": 3,
+        "name": {
+          "local": "ඉංගිරිය",
+          "en": "Ingiriya",
+          "slug": "ingiriya-lk1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12432"
+    ],
+    "geo": {
+      "lat": "6.714",
+      "lon": "80.128"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

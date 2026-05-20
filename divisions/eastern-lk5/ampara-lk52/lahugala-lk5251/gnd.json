@@ -1,0 +1,782 @@
+[
+  {
+    "id": "LK5251030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාලේගොඩ",
+      "en": "Dewalagoda",
+      "slug": "dewalagoda-lk5251030"
+    },
+    "code": {
+      "id": "LK5251030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.904",
+      "lon": "81.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුලංනුගේ",
+      "en": "Hulannuge",
+      "slug": "hulannuge-lk5251015"
+    },
+    "code": {
+      "id": "LK5251015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.928",
+      "lon": "81.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුලංනුගේ බටහිර",
+      "en": "Hulannuge West",
+      "slug": "hulannuge-west-lk5251010"
+    },
+    "code": {
+      "id": "LK5251010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.934",
+      "lon": "81.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳහිඳගම",
+      "en": "Kandahindagama",
+      "slug": "kandahindagama-lk5251005"
+    },
+    "code": {
+      "id": "LK5251005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.913",
+      "lon": "81.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලාහුගල",
+      "en": "Lahugala",
+      "slug": "lahugala-lk5251025"
+    },
+    "code": {
+      "id": "LK5251025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.9",
+      "lon": "81.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානම මධ්‍යම",
+      "en": "Panama Central",
+      "slug": "panama-central-lk5251050"
+    },
+    "code": {
+      "id": "LK5251050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32508"
+    ],
+    "geo": {
+      "lat": "6.765",
+      "lon": "81.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානම උතුර",
+      "en": "Panama North",
+      "slug": "panama-north-lk5251055"
+    },
+    "code": {
+      "id": "LK5251055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32508"
+    ],
+    "geo": {
+      "lat": "6.763",
+      "lon": "81.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානම දකුණ",
+      "en": "Panama South",
+      "slug": "panama-south-lk5251060"
+    },
+    "code": {
+      "id": "LK5251060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32508"
+    ],
+    "geo": {
+      "lat": "6.647",
+      "lon": "81.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානම බටහිර",
+      "en": "Panama West",
+      "slug": "panama-west-lk5251040"
+    },
+    "code": {
+      "id": "LK5251040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.818",
+      "lon": "81.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්සල්ගොඩ",
+      "en": "Pansalgoda",
+      "slug": "pansalgoda-lk5251035"
+    },
+    "code": {
+      "id": "LK5251035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32500"
+    ],
+    "geo": {
+      "lat": "6.886",
+      "lon": "81.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරණි ලාහුගල",
+      "en": "Perani Lahugala",
+      "slug": "perani-lahugala-lk5251020"
+    },
+    "code": {
+      "id": "LK5251020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32512"
+    ],
+    "geo": {
+      "lat": "6.883",
+      "lon": "81.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ශාස්ත්‍රවෙල",
+      "en": "Shasthrawela",
+      "slug": "shasthrawela-lk5251045"
+    },
+    "code": {
+      "id": "LK5251045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5251",
+      "level": 3,
+      "name": {
+        "local": "ලාහුගල",
+        "en": "Lahugala",
+        "slug": "lahugala-lk5251"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5251",
+        "level": 3,
+        "name": {
+          "local": "ලාහුගල",
+          "en": "Lahugala",
+          "slug": "lahugala-lk5251"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32508"
+    ],
+    "geo": {
+      "lat": "6.787",
+      "lon": "81.813"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

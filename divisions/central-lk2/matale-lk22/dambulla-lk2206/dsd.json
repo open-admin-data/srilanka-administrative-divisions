@@ -1,0 +1,58 @@
+{
+  "id": "LK2206",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දඹුල්ල",
+    "en": "Dambulla",
+    "slug": "dambulla-lk2206"
+  },
+  "code": {
+    "id": "LK2206",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK22",
+    "level": 2,
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK22",
+      "level": 2,
+      "name": {
+        "local": "මාතලේ දිස්ත්‍රික්",
+        "en": "Matale",
+        "slug": "matale-lk22"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 59
+  },
+  "zip_codes": [
+    "21106"
+  ],
+  "geo": {
+    "lat": "7.874",
+    "lon": "80.717"
+  },
+  "metadata": {},
+  "source": {}
+}

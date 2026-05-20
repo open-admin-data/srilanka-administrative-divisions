@@ -1,0 +1,2927 @@
+[
+  {
+    "id": "LK4415005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලම්පිල් උතුර",
+      "en": "Alampil North",
+      "slug": "alampil-north-lk4415005"
+    },
+    "code": {
+      "id": "LK4415005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.187",
+      "lon": "80.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලම්පිල් දකුණ",
+      "en": "Alampil South",
+      "slug": "alampil-south-lk4415010"
+    },
+    "code": {
+      "id": "LK4415010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.169",
+      "lon": "80.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්පාලවන්පොක්කනය",
+      "en": "Ampalavanpokkanai",
+      "slug": "ampalavanpokkanai-lk4415015"
+    },
+    "code": {
+      "id": "LK4415015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.396",
+      "lon": "80.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිලාවත්තයි",
+      "en": "Chilawattai",
+      "slug": "chilawattai-lk4415030"
+    },
+    "code": {
+      "id": "LK4415030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.24",
+      "lon": "80.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිලාවත්තයි දකුණ",
+      "en": "Chilawattai South",
+      "slug": "chilawattai-south-lk4415035"
+    },
+    "code": {
+      "id": "LK4415035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.229",
+      "lon": "80.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්ලප්පාඩු උතුර",
+      "en": "Kallappadu North",
+      "slug": "kallappadu-north-lk4415045"
+    },
+    "code": {
+      "id": "LK4415045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.261",
+      "lon": "80.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්ලප්පාඩු දකුණ",
+      "en": "Kallappadu South",
+      "slug": "kallappadu-south-lk4415050"
+    },
+    "code": {
+      "id": "LK4415050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.252",
+      "lon": "80.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කනුක්කර්ණි නැගෙනහ",
+      "en": "Kanukerny East",
+      "slug": "kanukerny-east-lk4415055"
+    },
+    "code": {
+      "id": "LK4415055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.22",
+      "lon": "80.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කනුක්කර්ණි බටහිර",
+      "en": "Kanukerny West",
+      "slug": "kanukerny-west-lk4415060"
+    },
+    "code": {
+      "id": "LK4415060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.22",
+      "lon": "80.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරුණාඩ්ඩුකර්ණි",
+      "en": "Karunaddukerny",
+      "slug": "karunaddukerny-lk4415065"
+    },
+    "code": {
+      "id": "LK4415065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "9.02",
+      "lon": "80.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිජ්රාපුරම්",
+      "en": "Keekkirapuram",
+      "slug": "keekkirapuram-lk4415040"
+    },
+    "code": {
+      "id": "LK4415040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.234",
+      "lon": "80.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙප්පාපිලව්",
+      "en": "Keppapulavu",
+      "slug": "keppapulavu-lk4415070"
+    },
+    "code": {
+      "id": "LK4415070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.273",
+      "lon": "80.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝකිලායි නැගෙනහිර",
+      "en": "Kokkilai East",
+      "slug": "kokkilai-east-lk4415075"
+    },
+    "code": {
+      "id": "LK4415075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "9.008",
+      "lon": "80.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝකිලායි බටහිර",
+      "en": "Kokkilai West",
+      "slug": "kokkilai-west-lk4415080"
+    },
+    "code": {
+      "id": "LK4415080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.999",
+      "lon": "80.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොක්කුතුඩුවායි මධ",
+      "en": "Kokuthoduvai Centre",
+      "slug": "kokuthoduvai-centre-lk4415085"
+    },
+    "code": {
+      "id": "LK4415085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "9.037",
+      "lon": "80.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොක්කුතුඩුවායි උත",
+      "en": "Kokuthoduvai North",
+      "slug": "kokuthoduvai-north-lk4415090"
+    },
+    "code": {
+      "id": "LK4415090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.057",
+      "lon": "80.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝවිල්කුඩියිරුප්",
+      "en": "Kovilkudiyiruppu",
+      "slug": "kovilkudiyiruppu-lk4415100"
+    },
+    "code": {
+      "id": "LK4415100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.274",
+      "lon": "80.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමාරපුරම්",
+      "en": "Kumarapuram",
+      "slug": "kumarapuram-lk4415105"
+    },
+    "code": {
+      "id": "LK4415105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.207",
+      "lon": "80.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමුලමුනයි මධ්‍යම",
+      "en": "Kumulamunai Centre",
+      "slug": "kumulamunai-centre-lk4415110"
+    },
+    "code": {
+      "id": "LK4415110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.125",
+      "lon": "80.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමුලමුනයි නැගෙනහ",
+      "en": "Kumulamunai East",
+      "slug": "kumulamunai-east-lk4415115"
+    },
+    "code": {
+      "id": "LK4415115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.104",
+      "lon": "80.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමුලමුනයි බටහිර",
+      "en": "Kumulamunai West",
+      "slug": "kumulamunai-west-lk4415120"
+    },
+    "code": {
+      "id": "LK4415120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.155",
+      "lon": "80.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාමූලයි",
+      "en": "Mamoolai",
+      "slug": "mamoolai-lk4415125"
+    },
+    "code": {
+      "id": "LK4415125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.202",
+      "lon": "80.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මනල්කුඩියිරිප්පු",
+      "en": "Manalkudiyiruppu",
+      "slug": "manalkudiyiruppu-lk4415130"
+    },
+    "code": {
+      "id": "LK4415130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.27",
+      "lon": "80.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මතවලසිංහම්කුලම්",
+      "en": "Mathavalasingankulam",
+      "slug": "mathavalasingankulam-lk4415135"
+    },
+    "code": {
+      "id": "LK4415135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.183",
+      "lon": "80.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුලතිව් දකුණ",
+      "en": "Mullaitivu South",
+      "slug": "mullaitivu-south-lk4415140"
+    },
+    "code": {
+      "id": "LK4415140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.256",
+      "lon": "80.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුලතිව් නගරය",
+      "en": "Mullaitivu Town",
+      "slug": "mullaitivu-town-lk4415145"
+    },
+    "code": {
+      "id": "LK4415145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.266",
+      "lon": "80.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලිවයික්කාල් න",
+      "en": "Mullivaikkal East",
+      "slug": "mullivaikkal-east-lk4415150"
+    },
+    "code": {
+      "id": "LK4415150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.293",
+      "lon": "80.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලිවයික්කාල් බ",
+      "en": "Mullivaikkal West",
+      "slug": "mullivaikkal-west-lk4415155"
+    },
+    "code": {
+      "id": "LK4415155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.317",
+      "lon": "80.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලියාවලයි මධ්‍",
+      "en": "Mulliyawalai Centre",
+      "slug": "mulliyawalai-centre-lk4415160"
+    },
+    "code": {
+      "id": "LK4415160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.184",
+      "lon": "80.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලියාවලයි නැගෙ",
+      "en": "Mulliyawalai East",
+      "slug": "mulliyawalai-east-lk4415165"
+    },
+    "code": {
+      "id": "LK4415165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.221",
+      "lon": "80.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලියාවලයි උතුර",
+      "en": "Mulliyawalai North",
+      "slug": "mulliyawalai-north-lk4415170"
+    },
+    "code": {
+      "id": "LK4415170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.234",
+      "lon": "80.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලියාවලයි දකුණ",
+      "en": "Mulliyawalai South",
+      "slug": "mulliyawalai-south-lk4415175"
+    },
+    "code": {
+      "id": "LK4415175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.171",
+      "lon": "80.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලියාවලයි බටහි",
+      "en": "Mulliyawalai West",
+      "slug": "mulliyawalai-west-lk4415180"
+    },
+    "code": {
+      "id": "LK4415180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.213",
+      "lon": "80.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීරවිප්පිඩි නැගෙන",
+      "en": "Neeravippiddy East",
+      "slug": "neeravippiddy-east-lk4415185"
+    },
+    "code": {
+      "id": "LK4415185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.228",
+      "lon": "80.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීරවිප්පිඩි බටහිර",
+      "en": "Neeravippiddy West",
+      "slug": "neeravippiddy-west-lk4415190"
+    },
+    "code": {
+      "id": "LK4415190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.229",
+      "lon": "80.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූතාරිකුඩා",
+      "en": "Putharikuda",
+      "slug": "putharikuda-lk4415195"
+    },
+    "code": {
+      "id": "LK4415195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.23",
+      "lon": "80.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙල්වපුරම්",
+      "en": "Selvapuram",
+      "slug": "selvapuram-lk4415200"
+    },
+    "code": {
+      "id": "LK4415200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.279",
+      "lon": "80.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙම්මලෙයි",
+      "en": "Shemmalai",
+      "slug": "shemmalai-lk4415020"
+    },
+    "code": {
+      "id": "LK4415020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.157",
+      "lon": "80.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙම්මලෙයි බටහිර",
+      "en": "Shemmalai East",
+      "slug": "shemmalai-east-lk4415025"
+    },
+    "code": {
+      "id": "LK4415025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.121",
+      "lon": "80.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්නියූත්තු නැගෙන",
+      "en": "Thanneerudru East",
+      "slug": "thanneerudru-east-lk4415210"
+    },
+    "code": {
+      "id": "LK4415210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.226",
+      "lon": "80.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්නියූත්තු බටහිර",
+      "en": "Thanneerudru West",
+      "slug": "thanneerudru-west-lk4415215"
+    },
+    "code": {
+      "id": "LK4415215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.224",
+      "lon": "80.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්නිමුරිප්පු",
+      "en": "Thannimurippu",
+      "slug": "thannimurippu-lk4415205"
+    },
+    "code": {
+      "id": "LK4415205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.107",
+      "lon": "80.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උප්පුමාවේලි",
+      "en": "Uppumaveli",
+      "slug": "uppumaveli-lk4415220"
+    },
+    "code": {
+      "id": "LK4415220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.21",
+      "lon": "80.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නන්කුලම්",
+      "en": "Vannankulam",
+      "slug": "vannankulam-lk4415225"
+    },
+    "code": {
+      "id": "LK4415225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.264",
+      "lon": "80.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4415230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වට්ටාපලයි",
+      "en": "Vattapalai",
+      "slug": "vattapalai-lk4415230"
+    },
+    "code": {
+      "id": "LK4415230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4415",
+      "level": 3,
+      "name": {
+        "local": "මුහුදුබඩපත්තුව",
+        "en": "Maritimepattu",
+        "slug": "maritimepattu-lk4415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4415",
+        "level": 3,
+        "name": {
+          "local": "මුහුදුබඩපත්තුව",
+          "en": "Maritimepattu",
+          "slug": "maritimepattu-lk4415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.25",
+      "lon": "80.789"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

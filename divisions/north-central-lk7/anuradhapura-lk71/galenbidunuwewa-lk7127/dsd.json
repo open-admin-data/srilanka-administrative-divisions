@@ -1,0 +1,58 @@
+{
+  "id": "LK7127",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ගලෙන්බිදුනුවැව",
+    "en": "Galenbidunuwewa",
+    "slug": "galenbidunuwewa-lk7127"
+  },
+  "code": {
+    "id": "LK7127",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK71",
+    "level": 2,
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 41
+  },
+  "zip_codes": [
+    "50390"
+  ],
+  "geo": {
+    "lat": "8.259",
+    "lon": "80.714"
+  },
+  "metadata": {},
+  "source": {}
+}

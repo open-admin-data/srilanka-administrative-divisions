@@ -1,0 +1,58 @@
+{
+  "id": "LK2124",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මැදදුම්බර",
+    "en": "Medadumbara",
+    "slug": "medadumbara-lk2124"
+  },
+  "code": {
+    "id": "LK2124",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK21",
+    "level": 2,
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 93
+  },
+  "zip_codes": [
+    "20128"
+  ],
+  "geo": {
+    "lat": "7.294",
+    "lon": "80.796"
+  },
+  "metadata": {},
+  "source": {}
+}

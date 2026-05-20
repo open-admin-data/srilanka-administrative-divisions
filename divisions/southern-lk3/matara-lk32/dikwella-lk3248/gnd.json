@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "LK3248080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරැන්ද මධ්‍යම",
+      "en": "Bambarenda Central",
+      "slug": "bambarenda-central-lk3248080"
+    },
+    "code": {
+      "id": "LK3248080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.974",
+      "lon": "80.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරැන්ද නැගෙනහිර",
+      "en": "Bambarenda East",
+      "slug": "bambarenda-east-lk3248190"
+    },
+    "code": {
+      "id": "LK3248190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.962",
+      "lon": "80.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරැන්ද උතුර",
+      "en": "Bambarenda North",
+      "slug": "bambarenda-north-lk3248065"
+    },
+    "code": {
+      "id": "LK3248065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.977",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරැන්ද දකුණ",
+      "en": "Bambarenda South",
+      "slug": "bambarenda-south-lk3248195"
+    },
+    "code": {
+      "id": "LK3248195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.963",
+      "lon": "80.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරැන්ද බටහිර",
+      "en": "Bambarenda West",
+      "slug": "bambarenda-west-lk3248200"
+    },
+    "code": {
+      "id": "LK3248200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.964",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බතීගම මධ්‍යම",
+      "en": "Batheegama Central",
+      "slug": "batheegama-central-lk3248180"
+    },
+    "code": {
+      "id": "LK3248180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.967",
+      "lon": "80.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බතීගම නැගෙනහිර",
+      "en": "Batheegama East",
+      "slug": "batheegama-east-lk3248175"
+    },
+    "code": {
+      "id": "LK3248175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.964",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බතීගම බටහිර",
+      "en": "Batheegama West",
+      "slug": "batheegama-west-lk3248185"
+    },
+    "code": {
+      "id": "LK3248185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.966",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙලිදෙණිය",
+      "en": "Belideniya",
+      "slug": "belideniya-lk3248205"
+    },
+    "code": {
+      "id": "LK3248205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.964",
+      "lon": "80.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙලිවත්ත",
+      "en": "Beliwatta",
+      "slug": "beliwatta-lk3248220"
+    },
+    "code": {
+      "id": "LK3248220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.951",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝදරකන්ද",
+      "en": "Bodarakanda",
+      "slug": "bodarakanda-lk3248010"
+    },
+    "code": {
+      "id": "LK3248010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82420"
+    ],
+    "geo": {
+      "lat": "6.02",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දන්දෙණිය උතුර",
+      "en": "Dandeniya North",
+      "slug": "dandeniya-north-lk3248030"
+    },
+    "code": {
+      "id": "LK3248030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81230"
+    ],
+    "geo": {
+      "lat": "5.999",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දන්දෙණිය දකුණ",
+      "en": "Dandeniya South",
+      "slug": "dandeniya-south-lk3248060"
+    },
+    "code": {
+      "id": "LK3248060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.986",
+      "lon": "80.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල මධ්‍යම",
+      "en": "Dickwella Central",
+      "slug": "dickwella-central-lk3248150"
+    },
+    "code": {
+      "id": "LK3248150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.971",
+      "lon": "80.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල නැගෙනහි",
+      "en": "Dickwella East",
+      "slug": "dickwella-east-lk3248145"
+    },
+    "code": {
+      "id": "LK3248145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.964",
+      "lon": "80.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල මුස්ලිම",
+      "en": "Dickwella Muslim Yonakapura East",
+      "slug": "dickwella-muslim-yonakapura-east-lk3248155"
+    },
+    "code": {
+      "id": "LK3248155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.971",
+      "lon": "80.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල මුස්ලිම",
+      "en": "Dickwella Muslim Yonakapura West",
+      "slug": "dickwella-muslim-yonakapura-west-lk3248160"
+    },
+    "code": {
+      "id": "LK3248160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.972",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල උතුර",
+      "en": "Dickwella North",
+      "slug": "dickwella-north-lk3248115"
+    },
+    "code": {
+      "id": "LK3248115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.985",
+      "lon": "80.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්වැල්ල දකුණ",
+      "en": "Dickwella South",
+      "slug": "dickwella-south-lk3248165"
+    },
+    "code": {
+      "id": "LK3248165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.967",
+      "lon": "80.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්පහල මධ්‍යම",
+      "en": "Dodampahala Central",
+      "slug": "dodampahala-central-lk3248130"
+    },
+    "code": {
+      "id": "LK3248130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.967",
+      "lon": "80.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්පහල නැගෙනහිර",
+      "en": "Dodampahala East",
+      "slug": "dodampahala-east-lk3248125"
+    },
+    "code": {
+      "id": "LK3248125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.978",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්පහල උතුර",
+      "en": "Dodampahala North",
+      "slug": "dodampahala-north-lk3248120"
+    },
+    "code": {
+      "id": "LK3248120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.975",
+      "lon": "80.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්පහල දකුණ",
+      "en": "Dodampahala South",
+      "slug": "dodampahala-south-lk3248140"
+    },
+    "code": {
+      "id": "LK3248140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.963",
+      "lon": "80.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්පහල බටහිර",
+      "en": "Dodampahala West",
+      "slug": "dodampahala-west-lk3248135"
+    },
+    "code": {
+      "id": "LK3248135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.97",
+      "lon": "80.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩඋඩ",
+      "en": "Godauda",
+      "slug": "godauda-lk3248235"
+    },
+    "code": {
+      "id": "LK3248235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.956",
+      "lon": "80.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝට්ටගොඩ",
+      "en": "Kottagoda",
+      "slug": "kottagoda-lk3248230"
+    },
+    "code": {
+      "id": "LK3248230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.952",
+      "lon": "80.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණුකලපුව",
+      "en": "Lunukalapuwa",
+      "slug": "lunukalapuwa-lk3248240"
+    },
+    "code": {
+      "id": "LK3248240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.958",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාතේගම මධ්‍යම",
+      "en": "Pathegama Central",
+      "slug": "pathegama-central-lk3248210"
+    },
+    "code": {
+      "id": "LK3248210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.963",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාතේගම දකුණ",
+      "en": "Pathegama South",
+      "slug": "pathegama-south-lk3248215"
+    },
+    "code": {
+      "id": "LK3248215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.959",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොහොසතුගොඩ",
+      "en": "Pohosathugoda",
+      "slug": "pohosathugoda-lk3248070"
+    },
+    "code": {
+      "id": "LK3248070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.97",
+      "lon": "80.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්නාවල",
+      "en": "Rannawala",
+      "slug": "rannawala-lk3248040"
+    },
+    "code": {
+      "id": "LK3248040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.994",
+      "lon": "80.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මලේ",
+      "en": "Rathmale",
+      "slug": "rathmale-lk3248075"
+    },
+    "code": {
+      "id": "LK3248075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.975",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුදුවැල්ල",
+      "en": "Suduwella",
+      "slug": "suduwella-lk3248225"
+    },
+    "code": {
+      "id": "LK3248225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.947",
+      "lon": "80.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව",
+      "en": "Urugamuwa",
+      "slug": "urugamuwa-lk3248045"
+    },
+    "code": {
+      "id": "LK3248045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "6",
+      "lon": "80.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව මධ්‍යම",
+      "en": "Urugamuwa Central",
+      "slug": "urugamuwa-central-lk3248020"
+    },
+    "code": {
+      "id": "LK3248020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82420"
+    ],
+    "geo": {
+      "lat": "6.009",
+      "lon": "80.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව නැගෙනහිර",
+      "en": "Urugamuwa East",
+      "slug": "urugamuwa-east-lk3248015"
+    },
+    "code": {
+      "id": "LK3248015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82420"
+    ],
+    "geo": {
+      "lat": "6.015",
+      "lon": "80.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව උතුර",
+      "en": "Urugamuwa North",
+      "slug": "urugamuwa-north-lk3248005"
+    },
+    "code": {
+      "id": "LK3248005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81294"
+    ],
+    "geo": {
+      "lat": "6.018",
+      "lon": "80.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව දකුණ",
+      "en": "Urugamuwa South",
+      "slug": "urugamuwa-south-lk3248035"
+    },
+    "code": {
+      "id": "LK3248035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81230"
+    ],
+    "geo": {
+      "lat": "6.001",
+      "lon": "80.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුගමුව බටහිර",
+      "en": "Urugamuwa West",
+      "slug": "urugamuwa-west-lk3248025"
+    },
+    "code": {
+      "id": "LK3248025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81230"
+    ],
+    "geo": {
+      "lat": "6.01",
+      "lon": "80.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්ගල නැගෙනහිර",
+      "en": "Walasgala East",
+      "slug": "walasgala-east-lk3248105"
+    },
+    "code": {
+      "id": "LK3248105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.986",
+      "lon": "80.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්ගල බටහිර",
+      "en": "Walasgala West",
+      "slug": "walasgala-west-lk3248100"
+    },
+    "code": {
+      "id": "LK3248100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.982",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගම දකුණ",
+      "en": "Wattegama",
+      "slug": "wattegama-lk3248090"
+    },
+    "code": {
+      "id": "LK3248090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.976",
+      "lon": "80.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගම උතුර",
+      "en": "Wattegama North",
+      "slug": "wattegama-north-lk3248095"
+    },
+    "code": {
+      "id": "LK3248095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.977",
+      "lon": "80.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගම දකුණ",
+      "en": "Wattegama South",
+      "slug": "wattegama-south-lk3248170"
+    },
+    "code": {
+      "id": "LK3248170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.967",
+      "lon": "80.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේහැල්ල",
+      "en": "Wehella",
+      "slug": "wehella-lk3248050"
+    },
+    "code": {
+      "id": "LK3248050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.988",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේහැල්ල උතුර",
+      "en": "Wehella North",
+      "slug": "wehella-north-lk3248055"
+    },
+    "code": {
+      "id": "LK3248055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.987",
+      "lon": "80.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේහැල්ල දකුණ",
+      "en": "Wehella South",
+      "slug": "wehella-south-lk3248085"
+    },
+    "code": {
+      "id": "LK3248085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.977",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවුරුකන්නල",
+      "en": "Wevurukannala",
+      "slug": "wevurukannala-lk3248110"
+    },
+    "code": {
+      "id": "LK3248110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3248",
+      "level": 3,
+      "name": {
+        "local": "දික්වැල්ල",
+        "en": "Dikwella",
+        "slug": "dikwella-lk3248"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3248",
+        "level": 3,
+        "name": {
+          "local": "දික්වැල්ල",
+          "en": "Dikwella",
+          "slug": "dikwella-lk3248"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81220"
+    ],
+    "geo": {
+      "lat": "5.98",
+      "lon": "80.703"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

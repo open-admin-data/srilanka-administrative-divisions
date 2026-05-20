@@ -1,0 +1,4747 @@
+[
+  {
+    "id": "LK1136125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බංගලාවත්ත",
+      "en": "Bangalawatta",
+      "slug": "bangalawatta-lk1136125"
+    },
+    "code": {
+      "id": "LK1136125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "79.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටකැත්තර උතුර",
+      "en": "Batakettara North",
+      "slug": "batakettara-north-lk1136250"
+    },
+    "code": {
+      "id": "LK1136250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.785",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටකැත්තර දකුණ",
+      "en": "Batakettara South",
+      "slug": "batakettara-south-lk1136290"
+    },
+    "code": {
+      "id": "LK1136290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.778",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවන්දර උතුර",
+      "en": "Batuwandara North",
+      "slug": "batuwandara-north-lk1136340"
+    },
+    "code": {
+      "id": "LK1136340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.77",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවන්දර දකුණ",
+      "en": "Batuwandara South",
+      "slug": "batuwandara-south-lk1136345"
+    },
+    "code": {
+      "id": "LK1136345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.765",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්පිටිය බටහිර",
+      "en": "Bellanvila",
+      "slug": "bellanvila-lk1136025"
+    },
+    "code": {
+      "id": "LK1136025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.848",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝධිරාජපුරය",
+      "en": "Bodhirajapura",
+      "slug": "bodhirajapura-lk1136215"
+    },
+    "code": {
+      "id": "LK1136215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝකුන්දර",
+      "en": "Bokundara",
+      "slug": "bokundara-lk1136155"
+    },
+    "code": {
+      "id": "LK1136155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.817",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ගමුව නැගෙන",
+      "en": "Boralesgamuwa East A",
+      "slug": "boralesgamuwa-east-a-lk1136050"
+    },
+    "code": {
+      "id": "LK1136050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.84",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ගමුව නැගෙන",
+      "en": "Boralesgamuwa East B",
+      "slug": "boralesgamuwa-east-b-lk1136065"
+    },
+    "code": {
+      "id": "LK1136065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.841",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්තනපිටිය",
+      "en": "Boralesgamuwa West A",
+      "slug": "boralesgamuwa-west-a-lk1136030"
+    },
+    "code": {
+      "id": "LK1136030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.839",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ගමුව බටහිර",
+      "en": "Boralesgamuwa West B",
+      "slug": "boralesgamuwa-west-b-lk1136055"
+    },
+    "code": {
+      "id": "LK1136055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.834",
+      "lon": "79.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ගමුව බටහිර",
+      "en": "Boralesgamuwa West C",
+      "slug": "boralesgamuwa-west-c-lk1136035"
+    },
+    "code": {
+      "id": "LK1136035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාම්පේ",
+      "en": "Dampe",
+      "slug": "dampe-lk1136310"
+    },
+    "code": {
+      "id": "LK1136310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.766",
+      "lon": "79.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැල්තර නැගෙනහිර",
+      "en": "Delthara East",
+      "slug": "delthara-east-lk1136305"
+    },
+    "code": {
+      "id": "LK1136305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "79.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැල්තර බටහිර",
+      "en": "Delthara West",
+      "slug": "delthara-west-lk1136300"
+    },
+    "code": {
+      "id": "LK1136300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.784",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්පිටිය නැගෙන",
+      "en": "Divulpitiya East",
+      "slug": "divulpitiya-east-lk1136015"
+    },
+    "code": {
+      "id": "LK1136015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙල්ලන්විල",
+      "en": "Divulpitiya West",
+      "slug": "divulpitiya-west-lk1136020"
+    },
+    "code": {
+      "id": "LK1136020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.85",
+      "lon": "79.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩවත්ත",
+      "en": "Egodawatta",
+      "slug": "egodawatta-lk1136045"
+    },
+    "code": {
+      "id": "LK1136045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.849",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇරැව්වල නැගෙනහිර",
+      "en": "Erewwala East",
+      "slug": "erewwala-east-lk1136110"
+    },
+    "code": {
+      "id": "LK1136110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10230"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇරැව්වල උතුර",
+      "en": "Erewwala North",
+      "slug": "erewwala-north-lk1136105"
+    },
+    "code": {
+      "id": "LK1136105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10230"
+    ],
+    "geo": {
+      "lat": "6.833",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇරැව්වල බටහිර",
+      "en": "Erewwala West",
+      "slug": "erewwala-west-lk1136100"
+    },
+    "code": {
+      "id": "LK1136100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10230"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකපිටිය",
+      "en": "Gorakapitiya",
+      "slug": "gorakapitiya-lk1136195"
+    },
+    "code": {
+      "id": "LK1136195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.814",
+      "lon": "79.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පිට",
+      "en": "Halpita",
+      "slug": "halpita-lk1136325"
+    },
+    "code": {
+      "id": "LK1136325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.779",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැඩිගම",
+      "en": "Hedigama",
+      "slug": "hedigama-lk1136245"
+    },
+    "code": {
+      "id": "LK1136245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.79",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොන්නන්තර උතුර",
+      "en": "Honnanthara North",
+      "slug": "honnanthara-north-lk1136270"
+    },
+    "code": {
+      "id": "LK1136270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.802",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොන්නන්තර දකුණ",
+      "en": "Honnanthara South",
+      "slug": "honnanthara-south-lk1136275"
+    },
+    "code": {
+      "id": "LK1136275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.793",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරතුඩුව",
+      "en": "Horathuduwa",
+      "slug": "horathuduwa-lk1136330"
+    },
+    "code": {
+      "id": "LK1136330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.79",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඡඹුරලිය",
+      "en": "Jamburaliya",
+      "slug": "jamburaliya-lk1136350"
+    },
+    "code": {
+      "id": "LK1136350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.758",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහපොළ",
+      "en": "Kahapola",
+      "slug": "kahapola-lk1136365"
+    },
+    "code": {
+      "id": "LK1136365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාලියම්මහර",
+      "en": "Kaliyammahara",
+      "slug": "kaliyammahara-lk1136150"
+    },
+    "code": {
+      "id": "LK1136150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.82",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවාවල උතුර",
+      "en": "Katuwawala North",
+      "slug": "katuwawala-north-lk1136075"
+    },
+    "code": {
+      "id": "LK1136075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.83",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවාවල දකුණ",
+      "en": "Katuwawala South",
+      "slug": "katuwawala-south-lk1136090"
+    },
+    "code": {
+      "id": "LK1136090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.825",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැස්බෑව නැගෙනහිර",
+      "en": "Kesbewa East",
+      "slug": "kesbewa-east-lk1136260"
+    },
+    "code": {
+      "id": "LK1136260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.793",
+      "lon": "79.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැස්බෑව උතුර",
+      "en": "Kesbewa North",
+      "slug": "kesbewa-north-lk1136255"
+    },
+    "code": {
+      "id": "LK1136255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැස්බෑව දකුණ",
+      "en": "Kesbewa South",
+      "slug": "kesbewa-south-lk1136285"
+    },
+    "code": {
+      "id": "LK1136285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොළමුන්න",
+      "en": "Kolamunna",
+      "slug": "kolamunna-lk1136230"
+    },
+    "code": {
+      "id": "LK1136230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "79.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩපාත",
+      "en": "Madapatha",
+      "slug": "madapatha-lk1136295"
+    },
+    "code": {
+      "id": "LK1136295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.767",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහල්වරාව",
+      "en": "Mahalwarawa",
+      "slug": "mahalwarawa-lk1136120"
+    },
+    "code": {
+      "id": "LK1136120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.837",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකන්දන නැගෙනහිර",
+      "en": "Makandana East",
+      "slug": "makandana-east-lk1136280"
+    },
+    "code": {
+      "id": "LK1136280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.781",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකන්දන බටහිර",
+      "en": "Makandana West",
+      "slug": "makandana-west-lk1136315"
+    },
+    "code": {
+      "id": "LK1136315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.772",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මකුළුදූව",
+      "en": "Makuludoowa",
+      "slug": "makuludoowa-lk1136190"
+    },
+    "code": {
+      "id": "LK1136190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.814",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාම්පේ නැගෙනහිර",
+      "en": "Mampe East",
+      "slug": "mampe-east-lk1136210"
+    },
+    "code": {
+      "id": "LK1136210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.805",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාම්පේ උතුර",
+      "en": "Mampe North",
+      "slug": "mampe-north-lk1136185"
+    },
+    "code": {
+      "id": "LK1136185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.81",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාම්පේ දකුණ",
+      "en": "Mampe South",
+      "slug": "mampe-south-lk1136225"
+    },
+    "code": {
+      "id": "LK1136225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාම්පේ බටහිර",
+      "en": "Mampe West",
+      "slug": "mampe-west-lk1136220"
+    },
+    "code": {
+      "id": "LK1136220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවිත්තර උතුර",
+      "en": "Mavittara North",
+      "slug": "mavittara-north-lk1136205"
+    },
+    "code": {
+      "id": "LK1136205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.807",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවිත්තර දකුණ",
+      "en": "Mavittara South",
+      "slug": "mavittara-south-lk1136265"
+    },
+    "code": {
+      "id": "LK1136265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.799",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරැඳ",
+      "en": "Morenda",
+      "slug": "morenda-lk1136335"
+    },
+    "code": {
+      "id": "LK1136335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.77",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාම්පමුණුව",
+      "en": "Nampamunuwa",
+      "slug": "nampamunuwa-lk1136200"
+    },
+    "code": {
+      "id": "LK1136200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.812",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීලම්මහර",
+      "en": "Neelammahara",
+      "slug": "neelammahara-lk1136070"
+    },
+    "code": {
+      "id": "LK1136070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.831",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිවුන්ගම",
+      "en": "Nivungama",
+      "slug": "nivungama-lk1136320"
+    },
+    "code": {
+      "id": "LK1136320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.777",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිවන්තිඩිය",
+      "en": "Niwanthidiya",
+      "slug": "niwanthidiya-lk1136095"
+    },
+    "code": {
+      "id": "LK1136095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.825",
+      "lon": "79.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පළිගෙදර",
+      "en": "Paligedara",
+      "slug": "paligedara-lk1136145"
+    },
+    "code": {
+      "id": "LK1136145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.819",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලැන්වත්ත නැගෙනහ",
+      "en": "Pelenwatta East",
+      "slug": "pelenwatta-east-lk1136130"
+    },
+    "code": {
+      "id": "LK1136130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලැන්වත්ත උතුර",
+      "en": "Pelenwatta North",
+      "slug": "pelenwatta-north-lk1136135"
+    },
+    "code": {
+      "id": "LK1136135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලැන්වත්ත බටහිර",
+      "en": "Pelenwatta West",
+      "slug": "pelenwatta-west-lk1136140"
+    },
+    "code": {
+      "id": "LK1136140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.822",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැපිලියාන නැගෙනහි",
+      "en": "Pepiliyana East",
+      "slug": "pepiliyana-east-lk1136010"
+    },
+    "code": {
+      "id": "LK1136010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.858",
+      "lon": "79.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැපිලියාන බටහිර",
+      "en": "Pepiliyana West",
+      "slug": "pepiliyana-west-lk1136005"
+    },
+    "code": {
+      "id": "LK1136005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.857",
+      "lon": "79.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්හේන",
+      "en": "Polhena",
+      "slug": "polhena-lk1136355"
+    },
+    "code": {
+      "id": "LK1136355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.762",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්දෙණිය",
+      "en": "Rathmaldeniya",
+      "slug": "rathmaldeniya-lk1136115"
+    },
+    "code": {
+      "id": "LK1136115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10230"
+    ],
+    "geo": {
+      "lat": "6.839",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ගමුව බටහිර",
+      "en": "Rattanapitiya",
+      "slug": "rattanapitiya-lk1136040"
+    },
+    "code": {
+      "id": "LK1136040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.849",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රෙජිඩේල්වත්ත",
+      "en": "Regidel Watta",
+      "slug": "regidel-watta-lk1136360"
+    },
+    "code": {
+      "id": "LK1136360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.755",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුවාරපොල නැගෙනහිර",
+      "en": "Suwarapola East",
+      "slug": "suwarapola-east-lk1136235"
+    },
+    "code": {
+      "id": "LK1136235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.797",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුවාරපොල බටහිර",
+      "en": "Suwarapola West",
+      "slug": "suwarapola-west-lk1136240"
+    },
+    "code": {
+      "id": "LK1136240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "79.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුම්බෝවිල උතුර",
+      "en": "Thumbovila North",
+      "slug": "thumbovila-north-lk1136165"
+    },
+    "code": {
+      "id": "LK1136165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුම්බෝවිල දකුණ",
+      "en": "Thumbovila South",
+      "slug": "thumbovila-south-lk1136160"
+    },
+    "code": {
+      "id": "LK1136160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.811",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුම්බෝවිල බටහිර",
+      "en": "Thumbovila West",
+      "slug": "thumbovila-west-lk1136180"
+    },
+    "code": {
+      "id": "LK1136180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.803",
+      "lon": "79.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විශ්වකලාව",
+      "en": "Vishwakalawa",
+      "slug": "vishwakalawa-lk1136080"
+    },
+    "code": {
+      "id": "LK1136080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.806",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරහැර උතුර",
+      "en": "Werahera North",
+      "slug": "werahera-north-lk1136060"
+    },
+    "code": {
+      "id": "LK1136060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.831",
+      "lon": "79.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරහැර දකුණ",
+      "en": "Werahera South",
+      "slug": "werahera-south-lk1136085"
+    },
+    "code": {
+      "id": "LK1136085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.823",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑවල නැගෙනහිර",
+      "en": "Wewala East",
+      "slug": "wewala-east-lk1136175"
+    },
+    "code": {
+      "id": "LK1136175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවල බටහිර",
+      "en": "Wewala West",
+      "slug": "wewala-west-lk1136170"
+    },
+    "code": {
+      "id": "LK1136170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1136",
+      "level": 3,
+      "name": {
+        "local": "කැස්බෑව",
+        "en": "Kesbewa",
+        "slug": "kesbewa-lk1136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1136",
+        "level": 3,
+        "name": {
+          "local": "කැස්බෑව",
+          "en": "Kesbewa",
+          "slug": "kesbewa-lk1136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.8",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

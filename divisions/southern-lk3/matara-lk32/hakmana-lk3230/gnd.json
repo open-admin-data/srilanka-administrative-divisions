@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "LK3230020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඩබද්ද",
+      "en": "Badabadda",
+      "slug": "badabadda-lk3230020"
+    },
+    "code": {
+      "id": "LK3230020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.112",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බේරු‍වේවෙල",
+      "en": "Beruwela",
+      "slug": "beruwela-lk3230090"
+    },
+    "code": {
+      "id": "LK3230090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.086",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනගම නැගෙනහිර",
+      "en": "Denagama East",
+      "slug": "denagama-east-lk3230005"
+    },
+    "code": {
+      "id": "LK3230005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.124",
+      "lon": "80.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනගම උතුර",
+      "en": "Denagama North",
+      "slug": "denagama-north-lk3230010"
+    },
+    "code": {
+      "id": "LK3230010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.114",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනගම බටහිර",
+      "en": "Denagama West",
+      "slug": "denagama-west-lk3230015"
+    },
+    "code": {
+      "id": "LK3230015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.115",
+      "lon": "80.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලේවෙල නැගෙනහිර",
+      "en": "Ellewela East",
+      "slug": "ellewela-east-lk3230075"
+    },
+    "code": {
+      "id": "LK3230075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලේවෙල බටහිර",
+      "en": "Ellewela West",
+      "slug": "ellewela-west-lk3230080"
+    },
+    "code": {
+      "id": "LK3230080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.091",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්මැදපිටිය",
+      "en": "Gammedapitiya",
+      "slug": "gammedapitiya-lk3230135"
+    },
+    "code": {
+      "id": "LK3230135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81318"
+    ],
+    "geo": {
+      "lat": "6.082",
+      "lon": "80.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගංගොඩගම",
+      "en": "Gangodagama",
+      "slug": "gangodagama-lk3230120"
+    },
+    "code": {
+      "id": "LK3230120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82414"
+    ],
+    "geo": {
+      "lat": "6.079",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙගොඩ",
+      "en": "Kandegoda",
+      "slug": "kandegoda-lk3230060"
+    },
+    "code": {
+      "id": "LK3230060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැබිලියපොල උතුර",
+      "en": "Kebiliyapola North",
+      "slug": "kebiliyapola-north-lk3230045"
+    },
+    "code": {
+      "id": "LK3230045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.097",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැබිලියපොල දකුණ",
+      "en": "Kebiliyapola South",
+      "slug": "kebiliyapola-south-lk3230115"
+    },
+    "code": {
+      "id": "LK3230115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.088",
+      "lon": "80.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහුලියද්ද",
+      "en": "Kohuliyadda",
+      "slug": "kohuliyadda-lk3230040"
+    },
+    "code": {
+      "id": "LK3230040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82418"
+    ],
+    "geo": {
+      "lat": "6.094",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝංගල මධ්‍යම",
+      "en": "Kongala Central",
+      "slug": "kongala-central-lk3230160"
+    },
+    "code": {
+      "id": "LK3230160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.074",
+      "lon": "80.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝංගල නැ‍ගෙනහිර",
+      "en": "Kongala East",
+      "slug": "kongala-east-lk3230150"
+    },
+    "code": {
+      "id": "LK3230150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.079",
+      "lon": "80.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝංගල දකුණ",
+      "en": "Kongala South",
+      "slug": "kongala-south-lk3230155"
+    },
+    "code": {
+      "id": "LK3230155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.072",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "‍කෝංගල බටහිර",
+      "en": "Kongala West",
+      "slug": "kongala-west-lk3230165"
+    },
+    "code": {
+      "id": "LK3230165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.08",
+      "lon": "80.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලාල්පේ",
+      "en": "Lalpe",
+      "slug": "lalpe-lk3230130"
+    },
+    "code": {
+      "id": "LK3230130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81318"
+    ],
+    "geo": {
+      "lat": "6.07",
+      "lon": "80.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීඇල්ල",
+      "en": "Meeella",
+      "slug": "meeella-lk3230025"
+    },
+    "code": {
+      "id": "LK3230025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81312"
+    ],
+    "geo": {
+      "lat": "6.118",
+      "lon": "80.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතමුරය",
+      "en": "Muruthamuraya",
+      "slug": "muruthamuraya-lk3230095"
+    },
+    "code": {
+      "id": "LK3230095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.093",
+      "lon": "80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතමුරය නැ‍ගෙනහ",
+      "en": "Muruthamuraya East",
+      "slug": "muruthamuraya-east-lk3230105"
+    },
+    "code": {
+      "id": "LK3230105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.09",
+      "lon": "80.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතමුරය බටහිර",
+      "en": "Muruthamuraya West",
+      "slug": "muruthamuraya-west-lk3230100"
+    },
+    "code": {
+      "id": "LK3230100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.087",
+      "lon": "80.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නරවැල්පිට නැගෙනහි",
+      "en": "Narawelpita East",
+      "slug": "narawelpita-east-lk3230065"
+    },
+    "code": {
+      "id": "LK3230065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.105",
+      "lon": "80.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නරවැල්පිට උතුර",
+      "en": "Narawelpita North",
+      "slug": "narawelpita-north-lk3230070"
+    },
+    "code": {
+      "id": "LK3230070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81106"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නරවැල්පිට දකුණ",
+      "en": "Narawelpita South",
+      "slug": "narawelpita-south-lk3230085"
+    },
+    "code": {
+      "id": "LK3230085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.091",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නරවැල්පිට බටහිර",
+      "en": "Narawelpita West",
+      "slug": "narawelpita-west-lk3230170"
+    },
+    "code": {
+      "id": "LK3230170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.086",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනන්වෙල නැගෙනහිර",
+      "en": "Pananwela East",
+      "slug": "pananwela-east-lk3230030"
+    },
+    "code": {
+      "id": "LK3230030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81312"
+    ],
+    "geo": {
+      "lat": "6.113",
+      "lon": "80.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනන්වෙල බටහිර",
+      "en": "Pananwela West",
+      "slug": "pananwela-west-lk3230035"
+    },
+    "code": {
+      "id": "LK3230035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81312"
+    ],
+    "geo": {
+      "lat": "6.108",
+      "lon": "80.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොත්තේවෙල",
+      "en": "Pottewela",
+      "slug": "pottewela-lk3230125"
+    },
+    "code": {
+      "id": "LK3230125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81318"
+    ],
+    "geo": {
+      "lat": "6.082",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුපීල්ලේ‍ගොඩ නැ‍",
+      "en": "Udupeellegoda East",
+      "slug": "udupeellegoda-east-lk3230140"
+    },
+    "code": {
+      "id": "LK3230140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.074",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුපීල්ලේ‍ගොඩ බටහ",
+      "en": "Udupeellegoda West",
+      "slug": "udupeellegoda-west-lk3230145"
+    },
+    "code": {
+      "id": "LK3230145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.073",
+      "lon": "80.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේපතඉර උතුර",
+      "en": "Wepathaira North",
+      "slug": "wepathaira-north-lk3230050"
+    },
+    "code": {
+      "id": "LK3230050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81314"
+    ],
+    "geo": {
+      "lat": "6.1",
+      "lon": "80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේපතඉර දකුණ",
+      "en": "Wepathaira South",
+      "slug": "wepathaira-south-lk3230110"
+    },
+    "code": {
+      "id": "LK3230110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.087",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේපතඉර බටහිර",
+      "en": "Wepathaira West",
+      "slug": "wepathaira-west-lk3230055"
+    },
+    "code": {
+      "id": "LK3230055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3230",
+      "level": 3,
+      "name": {
+        "local": "හක්මන",
+        "en": "Hakmana",
+        "slug": "hakmana-lk3230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3230",
+        "level": 3,
+        "name": {
+          "local": "හක්මන",
+          "en": "Hakmana",
+          "slug": "hakmana-lk3230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.1",
+      "lon": "80.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

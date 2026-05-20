@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "LK1239045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුමුල්ල",
+      "en": "Athurumulla",
+      "slug": "athurumulla-lk1239045"
+    },
+    "code": {
+      "id": "LK1239045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11063"
+    ],
+    "geo": {
+      "lat": "6.992",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බියගම නැගෙනහිර",
+      "en": "Biyagama East",
+      "slug": "biyagama-east-lk1239225"
+    },
+    "code": {
+      "id": "LK1239225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.944",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බියගම උතුර",
+      "en": "Biyagama North",
+      "slug": "biyagama-north-lk1239160"
+    },
+    "code": {
+      "id": "LK1239160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.957",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බියගම දකුණ",
+      "en": "Biyagama South",
+      "slug": "biyagama-south-lk1239220"
+    },
+    "code": {
+      "id": "LK1239220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "79.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බියගම බටහිර",
+      "en": "Biyagama West",
+      "slug": "biyagama-west-lk1239165"
+    },
+    "code": {
+      "id": "LK1239165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.952",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොල්ලෑගල",
+      "en": "Bollegala",
+      "slug": "bollegala-lk1239210"
+    },
+    "code": {
+      "id": "LK1239210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.945",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දරණගම",
+      "en": "Daranagama",
+      "slug": "daranagama-lk1239065"
+    },
+    "code": {
+      "id": "LK1239065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.974",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගොඩ",
+      "en": "Delgoda",
+      "slug": "delgoda-lk1239040"
+    },
+    "code": {
+      "id": "LK1239040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.987",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ඒදණ්ඩ",
+      "en": "Galedanda",
+      "slug": "galedanda-lk1239195"
+    },
+    "code": {
+      "id": "LK1239195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.965",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනවල මධ්‍යම",
+      "en": "Gonawala Central",
+      "slug": "gonawala-central-lk1239190"
+    },
+    "code": {
+      "id": "LK1239190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.957",
+      "lon": "79.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනවල නැගෙනහිර",
+      "en": "Gonawala East",
+      "slug": "gonawala-east-lk1239120"
+    },
+    "code": {
+      "id": "LK1239120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.965",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනවල බටහිර",
+      "en": "Gonawala West",
+      "slug": "gonawala-west-lk1239200"
+    },
+    "code": {
+      "id": "LK1239200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.957",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙයියන්තුඩුව නැගෙ",
+      "en": "Heiyanthuduwa East",
+      "slug": "heiyanthuduwa-east-lk1239135"
+    },
+    "code": {
+      "id": "LK1239135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙයියන්තුඩුව උතුර",
+      "en": "Heiyanthuduwa North",
+      "slug": "heiyanthuduwa-north-lk1239075"
+    },
+    "code": {
+      "id": "LK1239075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.977",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙයියන්තුඩුව දකුණ",
+      "en": "Heiyanthuduwa South",
+      "slug": "heiyanthuduwa-south-lk1239170"
+    },
+    "code": {
+      "id": "LK1239170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.953",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙයියන්තුඩුව බටහි",
+      "en": "Heiyanthuduwa West",
+      "slug": "heiyanthuduwa-west-lk1239130"
+    },
+    "code": {
+      "id": "LK1239130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.963",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ බියන්විල මධ්‍",
+      "en": "Ihala Biyanvila Central",
+      "slug": "ihala-biyanvila-central-lk1239015"
+    },
+    "code": {
+      "id": "LK1239015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ බියන්විල උතුර",
+      "en": "Ihala Biyanvila North",
+      "slug": "ihala-biyanvila-north-lk1239010"
+    },
+    "code": {
+      "id": "LK1239010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.999",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කම්මල්වත්ත",
+      "en": "Kammalwatta",
+      "slug": "kammalwatta-lk1239035"
+    },
+    "code": {
+      "id": "LK1239035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.986",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුබොඩ නැගෙනහිර",
+      "en": "Kanduboda East",
+      "slug": "kanduboda-east-lk1239050"
+    },
+    "code": {
+      "id": "LK1239050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.978",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුබොඩ බටහිර",
+      "en": "Kanduboda West",
+      "slug": "kanduboda-west-lk1239055"
+    },
+    "code": {
+      "id": "LK1239055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.977",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබිම නැගෙනහිර",
+      "en": "Mabima East",
+      "slug": "mabima-east-lk1239175"
+    },
+    "code": {
+      "id": "LK1239175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබිම බටහිර",
+      "en": "Mabima West",
+      "slug": "mabima-west-lk1239180"
+    },
+    "code": {
+      "id": "LK1239180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.949",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකොළ උතුර මධ්‍යම",
+      "en": "Makola North Central",
+      "slug": "makola-north-central-lk1239090"
+    },
+    "code": {
+      "id": "LK1239090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.983",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකොළ උතුර ඉහළ",
+      "en": "Makola North Ihala",
+      "slug": "makola-north-ihala-lk1239085"
+    },
+    "code": {
+      "id": "LK1239085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.986",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකොළ උතුර පහළ",
+      "en": "Makola North Pahala",
+      "slug": "makola-north-pahala-lk1239105"
+    },
+    "code": {
+      "id": "LK1239105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.98",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකොළ දකුණ ඉහළ",
+      "en": "Makola South Ihala",
+      "slug": "makola-south-ihala-lk1239080"
+    },
+    "code": {
+      "id": "LK1239080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.978",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මා‍කොළදකුණ පහළ",
+      "en": "Makola South Pahala",
+      "slug": "makola-south-pahala-lk1239110"
+    },
+    "code": {
+      "id": "LK1239110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.973",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වාන නගරය",
+      "en": "Malwana Town",
+      "slug": "malwana-town-lk1239240"
+    },
+    "code": {
+      "id": "LK1239240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11670"
+    ],
+    "geo": {
+      "lat": "6.952",
+      "lon": "80.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවරමණ්ඩිය",
+      "en": "Mawaramandiya",
+      "slug": "mawaramandiya-lk1239020"
+    },
+    "code": {
+      "id": "LK1239020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.991",
+      "lon": "79.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහවත්ත නැගෙනහිර",
+      "en": "Meegahawatta East",
+      "slug": "meegahawatta-east-lk1239030"
+    },
+    "code": {
+      "id": "LK1239030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.988",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහවත්ත බටහිර",
+      "en": "Meegahawatta West",
+      "slug": "meegahawatta-west-lk1239025"
+    },
+    "code": {
+      "id": "LK1239025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.988",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ බියන්විල මධ්‍ය",
+      "en": "Pahala Biyanvila Central",
+      "slug": "pahala-biyanvila-central-lk1239100"
+    },
+    "code": {
+      "id": "LK1239100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.993",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ බියන්විල නැ‍‍‍",
+      "en": "Pahala Biyanvila East",
+      "slug": "pahala-biyanvila-east-lk1239005"
+    },
+    "code": {
+      "id": "LK1239005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ බියන්විල බටහිර",
+      "en": "Pahala Biyanvila West",
+      "slug": "pahala-biyanvila-west-lk1239095"
+    },
+    "code": {
+      "id": "LK1239095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.986",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පමුණුවිල",
+      "en": "Pamunuvila",
+      "slug": "pamunuvila-lk1239115"
+    },
+    "code": {
+      "id": "LK1239115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.97",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිවිල උතුර",
+      "en": "Pattivila North",
+      "slug": "pattivila-north-lk1239185"
+    },
+    "code": {
+      "id": "LK1239185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.954",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිවිල දකුණ",
+      "en": "Pattivila South",
+      "slug": "pattivila-south-lk1239215"
+    },
+    "code": {
+      "id": "LK1239215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11650"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුගස්කන්ද",
+      "en": "Sapugaskanda",
+      "slug": "sapugaskanda-lk1239125"
+    },
+    "code": {
+      "id": "LK1239125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාපේ උතුර",
+      "en": "Siyambalape North",
+      "slug": "siyambalape-north-lk1239070"
+    },
+    "code": {
+      "id": "LK1239070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.98",
+      "lon": "79.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාපේ දකුණ",
+      "en": "Siyambalape South",
+      "slug": "siyambalape-south-lk1239140"
+    },
+    "code": {
+      "id": "LK1239140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.965",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාපේවත්ත",
+      "en": "Siyambalape Watta",
+      "slug": "siyambalape-watta-lk1239060"
+    },
+    "code": {
+      "id": "LK1239060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.975",
+      "lon": "80.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්වත්ත",
+      "en": "Thalwatta",
+      "slug": "thalwatta-lk1239205"
+    },
+    "code": {
+      "id": "LK1239205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.949",
+      "lon": "79.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උලහිටිවල",
+      "en": "Ulahitiwala",
+      "slug": "ulahitiwala-lk1239150"
+    },
+    "code": {
+      "id": "LK1239150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "80.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගම නැගෙනහිර",
+      "en": "Walgama East",
+      "slug": "walgama-east-lk1239245"
+    },
+    "code": {
+      "id": "LK1239245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11670"
+    ],
+    "geo": {
+      "lat": "6.954",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගම බටහිර",
+      "en": "Walgama West",
+      "slug": "walgama-west-lk1239155"
+    },
+    "code": {
+      "id": "LK1239155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.959",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යබරළුව උතුර",
+      "en": "Yabaraluwa North",
+      "slug": "yabaraluwa-north-lk1239230"
+    },
+    "code": {
+      "id": "LK1239230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යබරළුව දකුණ",
+      "en": "Yabaraluwa South",
+      "slug": "yabaraluwa-south-lk1239235"
+    },
+    "code": {
+      "id": "LK1239235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිහේන",
+      "en": "Yatihena",
+      "slug": "yatihena-lk1239145"
+    },
+    "code": {
+      "id": "LK1239145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1239",
+      "level": 3,
+      "name": {
+        "local": "බියගම",
+        "en": "Biyagama",
+        "slug": "biyagama-lk1239"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1239",
+        "level": 3,
+        "name": {
+          "local": "බියගම",
+          "en": "Biyagama",
+          "slug": "biyagama-lk1239"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11618"
+    ],
+    "geo": {
+      "lat": "6.969",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

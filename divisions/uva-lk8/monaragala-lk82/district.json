@@ -1,0 +1,50 @@
+{
+  "id": "LK82",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මොණරාගල දිස්ත්‍රි",
+    "en": "Monaragala",
+    "slug": "monaragala-lk82"
+  },
+  "code": {
+    "id": "LK82",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK8",
+    "level": 1,
+    "name": {
+      "local": "ඌව පළාත",
+      "en": "Uva",
+      "slug": "uva-lk8"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 11,
+    "gnd": 319
+  },
+  "zip_codes": [
+    "91000"
+  ],
+  "geo": {
+    "lat": "6.873",
+    "lon": "81.371"
+  },
+  "metadata": {},
+  "source": {}
+}

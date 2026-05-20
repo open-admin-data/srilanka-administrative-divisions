@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "LK2109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අකුරණ",
+      "en": "Akurana",
+      "slug": "akurana-lk2109"
+    },
+    "code": {
+      "id": "LK2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "20140"
+    ],
+    "geo": {
+      "lat": "7.395",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2148",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දෙල්තොට",
+      "en": "Deltota",
+      "slug": "deltota-lk2148"
+    },
+    "code": {
+      "id": "LK2148",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "20430"
+    ],
+    "geo": {
+      "lat": "7.179",
+      "lon": "80.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දොලුව",
+      "en": "Doluwa",
+      "slug": "doluwa-lk2142"
+    },
+    "code": {
+      "id": "LK2142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "20544"
+    ],
+    "geo": {
+      "lat": "7.168",
+      "lon": "80.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2154",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගඟඉහළකෝරලේ",
+      "en": "Ganga Ihala Korale",
+      "slug": "ganga-ihala-korale-lk2154"
+    },
+    "code": {
+      "id": "LK2154",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "20506"
+    ],
+    "geo": {
+      "lat": "7.115",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගඟවටකෝරලේ",
+      "en": "Gangawata Korale",
+      "slug": "gangawata-korale-lk2130"
+    },
+    "code": {
+      "id": "LK2130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 64
+    },
+    "zip_codes": [
+      "20166"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හාරිස්පත්තුව",
+      "en": "Harispattuwa",
+      "slug": "harispattuwa-lk2133"
+    },
+    "code": {
+      "id": "LK2133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 84
+    },
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2134",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හතරලියද්ද",
+      "en": "Hatharaliyadda",
+      "slug": "hatharaliyadda-lk2134"
+    },
+    "code": {
+      "id": "LK2134",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 57
+    },
+    "zip_codes": [
+      "20060"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කුන්ඩසාලේ",
+      "en": "Kundasale",
+      "slug": "kundasale-lk2127"
+    },
+    "code": {
+      "id": "LK2127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 80
+    },
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.307",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මැදදුම්බර",
+      "en": "Medadumbara",
+      "slug": "medadumbara-lk2124"
+    },
+    "code": {
+      "id": "LK2124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 93
+    },
+    "zip_codes": [
+      "20128"
+    ],
+    "geo": {
+      "lat": "7.294",
+      "lon": "80.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මිනිපේ",
+      "en": "Minipe",
+      "slug": "minipe-lk2121"
+    },
+    "code": {
+      "id": "LK2121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "20982"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "80.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පන්විල",
+      "en": "Panvila",
+      "slug": "panvila-lk2115"
+    },
+    "code": {
+      "id": "LK2115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 14
+    },
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.411",
+      "lon": "80.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2157",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පස්බාගේකෝරලේ",
+      "en": "Pasbagekorale",
+      "slug": "pasbagekorale-lk2157"
+    },
+    "code": {
+      "id": "LK2157",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "20662"
+    ],
+    "geo": {
+      "lat": "7.017",
+      "lon": "80.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පාතදුම්බර",
+      "en": "Pathadumbara",
+      "slug": "pathadumbara-lk2112"
+    },
+    "code": {
+      "id": "LK2112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 52
+    },
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පාතහේවාහැට",
+      "en": "Pathahewaheta",
+      "slug": "pathahewaheta-lk2145"
+    },
+    "code": {
+      "id": "LK2145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 73
+    },
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.227",
+      "lon": "80.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පූජාපිටිය",
+      "en": "Poojapitiya",
+      "slug": "poojapitiya-lk2106"
+    },
+    "code": {
+      "id": "LK2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 67
+    },
+    "zip_codes": [
+      "20154"
+    ],
+    "geo": {
+      "lat": "7.403",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තුම්පනේ",
+      "en": "Tumpane",
+      "slug": "tumpane-lk2103"
+    },
+    "code": {
+      "id": "LK2103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 67
+    },
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.369",
+      "lon": "80.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "උඩපළාත",
+      "en": "Udapalatha",
+      "slug": "udapalatha-lk2151"
+    },
+    "code": {
+      "id": "LK2151",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 49
+    },
+    "zip_codes": [
+      "20544"
+    ],
+    "geo": {
+      "lat": "7.145",
+      "lon": "80.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "උඩදුම්බර",
+      "en": "Ududumbara",
+      "slug": "ududumbara-lk2118"
+    },
+    "code": {
+      "id": "LK2118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 63
+    },
+    "zip_codes": [
+      "20914"
+    ],
+    "geo": {
+      "lat": "7.333",
+      "lon": "80.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "උඩුනුවර",
+      "en": "Udunuwara",
+      "slug": "udunuwara-lk2139"
+    },
+    "code": {
+      "id": "LK2139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 124
+    },
+    "zip_codes": [
+      "20306"
+    ],
+    "geo": {
+      "lat": "7.222",
+      "lon": "80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "යටිනුවර",
+      "en": "Yatinuwara",
+      "slug": "yatinuwara-lk2136"
+    },
+    "code": {
+      "id": "LK2136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 95
+    },
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.283",
+      "lon": "80.541"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

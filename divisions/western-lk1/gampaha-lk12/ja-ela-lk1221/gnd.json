@@ -1,0 +1,3707 @@
+[
+  {
+    "id": "LK1221075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලෙක්සැන්ඩ්‍රාවත",
+      "en": "Alexendrawatta",
+      "slug": "alexendrawatta-lk1221075"
+    },
+    "code": {
+      "id": "LK1221075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "79.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩිගොඩ",
+      "en": "Bandigoda",
+      "slug": "bandigoda-lk1221080"
+    },
+    "code": {
+      "id": "LK1221080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.08",
+      "lon": "79.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටගම උතුර",
+      "en": "Batagama North",
+      "slug": "batagama-north-lk1221100"
+    },
+    "code": {
+      "id": "LK1221100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "79.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටගම දකුණ",
+      "en": "Batagama South",
+      "slug": "batagama-south-lk1221195"
+    },
+    "code": {
+      "id": "LK1221195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.057",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවත්ත නැගෙනහිර",
+      "en": "Batuwatta East",
+      "slug": "batuwatta-east-lk1221210"
+    },
+    "code": {
+      "id": "LK1221210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.056",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවත්ත බටහිර",
+      "en": "Batuwatta West",
+      "slug": "batuwatta-west-lk1221205"
+    },
+    "code": {
+      "id": "LK1221205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.059",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹුව",
+      "en": "Dambuwa",
+      "slug": "dambuwa-lk1221280"
+    },
+    "code": {
+      "id": "LK1221280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.028",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඬුගම",
+      "en": "Dandugama",
+      "slug": "dandugama-lk1221010"
+    },
+    "code": {
+      "id": "LK1221010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11370"
+    ],
+    "geo": {
+      "lat": "7.102",
+      "lon": "79.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහියාගාත උතුර",
+      "en": "Dehiyagatha North",
+      "slug": "dehiyagatha-north-lk1221015"
+    },
+    "code": {
+      "id": "LK1221015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11410"
+    ],
+    "geo": {
+      "lat": "7.105",
+      "lon": "79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහියාගාත දකුණ",
+      "en": "Dehiyagatha South",
+      "slug": "dehiyagatha-south-lk1221035"
+    },
+    "code": {
+      "id": "LK1221035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොලහේන",
+      "en": "Dolahena",
+      "slug": "dolahena-lk1221145"
+    },
+    "code": {
+      "id": "LK1221145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.06",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඒකල",
+      "en": "Ekala",
+      "slug": "ekala-lk1221030"
+    },
+    "code": {
+      "id": "LK1221030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.106",
+      "lon": "79.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඒකල කුරුඳුවත්ත",
+      "en": "Ekala Kurunduwatta",
+      "slug": "ekala-kurunduwatta-lk1221045"
+    },
+    "code": {
+      "id": "LK1221045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.096",
+      "lon": "79.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලවත්ත",
+      "en": "Gallawatta",
+      "slug": "gallawatta-lk1221025"
+    },
+    "code": {
+      "id": "LK1221025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.106",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගොඩ මධ්‍යම",
+      "en": "Hapugoda Central",
+      "slug": "hapugoda-central-lk1221190"
+    },
+    "code": {
+      "id": "LK1221190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.053",
+      "lon": "79.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගොඩ නැගෙනහිර",
+      "en": "Hapugoda East",
+      "slug": "hapugoda-east-lk1221225"
+    },
+    "code": {
+      "id": "LK1221225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.048",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගොඩ බටහිර",
+      "en": "Hapugoda West",
+      "slug": "hapugoda-west-lk1221150"
+    },
+    "code": {
+      "id": "LK1221150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.051",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිමින්න",
+      "en": "Indiminna",
+      "slug": "indiminna-lk1221140"
+    },
+    "code": {
+      "id": "LK1221140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.07",
+      "lon": "79.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිවිටිය",
+      "en": "Indivitiya",
+      "slug": "indivitiya-lk1221120"
+    },
+    "code": {
+      "id": "LK1221120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "79.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජා ඇල",
+      "en": "Ja-Ela",
+      "slug": "ja-ela-lk1221110"
+    },
+    "code": {
+      "id": "LK1221110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.077",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයසමරුගම",
+      "en": "Jayasamarugama",
+      "slug": "jayasamarugama-lk1221235"
+    },
+    "code": {
+      "id": "LK1221235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.04",
+      "lon": "79.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයශ්‍රීගම",
+      "en": "Jayasrigama",
+      "slug": "jayasrigama-lk1221220"
+    },
+    "code": {
+      "id": "LK1221220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.048",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළඑලිය",
+      "en": "Kalaeliya",
+      "slug": "kalaeliya-lk1221160"
+    },
+    "code": {
+      "id": "LK1221160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11324"
+    ],
+    "geo": {
+      "lat": "7.055",
+      "lon": "79.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳාන නැගෙනහිර",
+      "en": "Kandana East",
+      "slug": "kandana-east-lk1221175"
+    },
+    "code": {
+      "id": "LK1221175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.051",
+      "lon": "79.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳාන බටහිර",
+      "en": "Kandana West",
+      "slug": "kandana-west-lk1221180"
+    },
+    "code": {
+      "id": "LK1221180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කනුවන",
+      "en": "Kanuwana",
+      "slug": "kanuwana-lk1221070"
+    },
+    "code": {
+      "id": "LK1221070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.084",
+      "lon": "79.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුවත්ත",
+      "en": "Kapuwatta",
+      "slug": "kapuwatta-lk1221155"
+    },
+    "code": {
+      "id": "LK1221155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.06",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටගේවත්ත",
+      "en": "Ketagewatta",
+      "slug": "ketagewatta-lk1221275"
+    },
+    "code": {
+      "id": "LK1221275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.03",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩහකපොල උතුර",
+      "en": "Kudahakapola North",
+      "slug": "kudahakapola-north-lk1221020"
+    },
+    "code": {
+      "id": "LK1221020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.105",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩහකපොල දකුණ",
+      "en": "Kudahakapola South",
+      "slug": "kudahakapola-south-lk1221040"
+    },
+    "code": {
+      "id": "LK1221040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.099",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාඑළිය",
+      "en": "Maeliya",
+      "slug": "maeliya-lk1221105"
+    },
+    "code": {
+      "id": "LK1221105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත",
+      "en": "Mahawatta",
+      "slug": "mahawatta-lk1221005"
+    },
+    "code": {
+      "id": "LK1221005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.116",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාගොඩ",
+      "en": "Nagoda",
+      "slug": "nagoda-lk1221230"
+    },
+    "code": {
+      "id": "LK1221230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.039",
+      "lon": "79.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගොඩපාළුව නැගෙ",
+      "en": "Narangodapaluwa East",
+      "slug": "narangodapaluwa-east-lk1221260"
+    },
+    "code": {
+      "id": "LK1221260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.042",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගොඩපාළුව බටහි",
+      "en": "Narangodapaluwa West",
+      "slug": "narangodapaluwa-west-lk1221255"
+    },
+    "code": {
+      "id": "LK1221255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෑදුරුපිටිය",
+      "en": "Nedurupitiya",
+      "slug": "nedurupitiya-lk1221165"
+    },
+    "code": {
+      "id": "LK1221165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11324"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "79.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිවන්දම උතුර",
+      "en": "Nivandama North",
+      "slug": "nivandama-north-lk1221090"
+    },
+    "code": {
+      "id": "LK1221090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.089",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිවන්දම දකුණ",
+      "en": "Nivandama South",
+      "slug": "nivandama-south-lk1221095"
+    },
+    "code": {
+      "id": "LK1221095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේරලන්ද",
+      "en": "Peralanda",
+      "slug": "peralanda-lk1221240"
+    },
+    "code": {
+      "id": "LK1221240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.04",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොඩිවීකුඹුර",
+      "en": "Podiveekumbura",
+      "slug": "podiveekumbura-lk1221245"
+    },
+    "code": {
+      "id": "LK1221245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.039",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්පිටිමූකලාන",
+      "en": "Polpitimookalana",
+      "slug": "polpitimookalana-lk1221200"
+    },
+    "code": {
+      "id": "LK1221200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.061",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාගම",
+      "en": "Ragama",
+      "slug": "ragama-lk1221270"
+    },
+    "code": {
+      "id": "LK1221270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "79.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රම්පිටිය",
+      "en": "Rampitiya",
+      "slug": "rampitiya-lk1221285"
+    },
+    "code": {
+      "id": "LK1221285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.025",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිලවුල්ල",
+      "en": "Rilavulla",
+      "slug": "rilavulla-lk1221170"
+    },
+    "code": {
+      "id": "LK1221170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.053",
+      "lon": "79.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තේවත්ත",
+      "en": "Thewatta",
+      "slug": "thewatta-lk1221265"
+    },
+    "code": {
+      "id": "LK1221265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.036",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඩැල්ල දකුණ",
+      "en": "Thudella North",
+      "slug": "thudella-north-lk1221055"
+    },
+    "code": {
+      "id": "LK1221055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.092",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඩැල්ල උතුර",
+      "en": "Thudella South",
+      "slug": "thudella-south-lk1221065"
+    },
+    "code": {
+      "id": "LK1221065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "79.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඩැල්ල බටහිර",
+      "en": "Thudella West",
+      "slug": "thudella-west-lk1221060"
+    },
+    "code": {
+      "id": "LK1221060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.083",
+      "lon": "79.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුම්පෑලිය",
+      "en": "Thumpeliya",
+      "slug": "thumpeliya-lk1221135"
+    },
+    "code": {
+      "id": "LK1221135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "79.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්වත්ත",
+      "en": "Uswatta",
+      "slug": "uswatta-lk1221185"
+    },
+    "code": {
+      "id": "LK1221185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11320"
+    ],
+    "geo": {
+      "lat": "7.043",
+      "lon": "79.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විශාකාවත්ත",
+      "en": "Vishakawatta",
+      "slug": "vishakawatta-lk1221050"
+    },
+    "code": {
+      "id": "LK1221050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පොල නැගෙනහිර",
+      "en": "Walpola East",
+      "slug": "walpola-east-lk1221215"
+    },
+    "code": {
+      "id": "LK1221215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පොල බටහිර",
+      "en": "Walpola West",
+      "slug": "walpola-west-lk1221250"
+    },
+    "code": {
+      "id": "LK1221250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.05",
+      "lon": "79.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිගම්පිටිය උතුර",
+      "en": "Weligampitiya North",
+      "slug": "weligampitiya-north-lk1221115"
+    },
+    "code": {
+      "id": "LK1221115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.076",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිගම්පිටිය දකුණ",
+      "en": "Weligampitiya South",
+      "slug": "weligampitiya-south-lk1221130"
+    },
+    "code": {
+      "id": "LK1221130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.071",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑවල",
+      "en": "Wewala",
+      "slug": "wewala-lk1221125"
+    },
+    "code": {
+      "id": "LK1221125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කඩුව",
+      "en": "Yakkaduwa",
+      "slug": "yakkaduwa-lk1221085"
+    },
+    "code": {
+      "id": "LK1221085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1221",
+      "level": 3,
+      "name": {
+        "local": "ජා-ඇල",
+        "en": "Ja Ela",
+        "slug": "ja-ela-lk1221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1221",
+        "level": 3,
+        "name": {
+          "local": "ජා-ඇල",
+          "en": "Ja Ela",
+          "slug": "ja-ela-lk1221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11380"
+    ],
+    "geo": {
+      "lat": "7.092",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

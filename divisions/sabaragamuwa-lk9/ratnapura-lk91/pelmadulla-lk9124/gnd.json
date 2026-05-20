@@ -1,0 +1,2407 @@
+[
+  {
+    "id": "LK9124100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිරල්ගම",
+      "en": "Alupotha",
+      "slug": "alupotha-lk9124100"
+    },
+    "code": {
+      "id": "LK9124100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70400"
+    ],
+    "geo": {
+      "lat": "6.622",
+      "lon": "80.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැරැන්ඩුව",
+      "en": "Berenduwa",
+      "slug": "berenduwa-lk9124015"
+    },
+    "code": {
+      "id": "LK9124015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.667",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපැත්ත",
+      "en": "Bopetta",
+      "slug": "bopetta-lk9124010"
+    },
+    "code": {
+      "id": "LK9124010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.681",
+      "lon": "80.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝරාල",
+      "en": "Borala",
+      "slug": "borala-lk9124170"
+    },
+    "code": {
+      "id": "LK9124170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.604",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනවක පාතකඩ",
+      "en": "Denawaka Pathakada",
+      "slug": "denawaka-pathakada-lk9124110"
+    },
+    "code": {
+      "id": "LK9124110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.635",
+      "lon": "80.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනවක උඩකඩ",
+      "en": "Denawaka Udakada",
+      "slug": "denawaka-udakada-lk9124140"
+    },
+    "code": {
+      "id": "LK9124140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.607",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාලෙගම",
+      "en": "Dewalegama",
+      "slug": "dewalegama-lk9124105"
+    },
+    "code": {
+      "id": "LK9124105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.63",
+      "lon": "80.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිප්පිටිගල",
+      "en": "Dippitigala",
+      "slug": "dippitigala-lk9124050"
+    },
+    "code": {
+      "id": "LK9124050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.648",
+      "lon": "80.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඹගස්වින්න",
+      "en": "Dombagasvinna",
+      "slug": "dombagasvinna-lk9124040"
+    },
+    "code": {
+      "id": "LK9124040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.651",
+      "lon": "80.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලින්න",
+      "en": "Gallinna",
+      "slug": "gallinna-lk9124065"
+    },
+    "code": {
+      "id": "LK9124065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70041"
+    ],
+    "geo": {
+      "lat": "6.656",
+      "lon": "80.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගම",
+      "en": "Ganegama",
+      "slug": "ganegama-lk9124030"
+    },
+    "code": {
+      "id": "LK9124030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.639",
+      "lon": "80.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම",
+      "en": "Godagama",
+      "slug": "godagama-lk9124035"
+    },
+    "code": {
+      "id": "LK9124035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.649",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝණකුඹුර",
+      "en": "Gonakumbura",
+      "slug": "gonakumbura-lk9124005"
+    },
+    "code": {
+      "id": "LK9124005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70001"
+    ],
+    "geo": {
+      "lat": "6.688",
+      "lon": "80.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පාවල",
+      "en": "Halpawala",
+      "slug": "halpawala-lk9124155"
+    },
+    "code": {
+      "id": "LK9124155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.596",
+      "lon": "80.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ බෝපිටිය",
+      "en": "Ihala Bopitiya",
+      "slug": "ihala-bopitiya-lk9124150"
+    },
+    "code": {
+      "id": "LK9124150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.611",
+      "lon": "80.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ හකමුව",
+      "en": "Ihala Hakamuwa",
+      "slug": "ihala-hakamuwa-lk9124085"
+    },
+    "code": {
+      "id": "LK9124085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70000"
+    ],
+    "geo": {
+      "lat": "6.662",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුහේන්තොට",
+      "en": "Kapuhenthota",
+      "slug": "kapuhenthota-lk9124160"
+    },
+    "code": {
+      "id": "LK9124160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.594",
+      "lon": "80.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කට්ටංගෙ",
+      "en": "Kattange",
+      "slug": "kattange-lk9124180"
+    },
+    "code": {
+      "id": "LK9124180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.589",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුට්ටපිටිය",
+      "en": "Kuttapitiya",
+      "slug": "kuttapitiya-lk9124025"
+    },
+    "code": {
+      "id": "LK9124025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.648",
+      "lon": "80.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලෙල්ලෝපිටිය",
+      "en": "Lellopitiya",
+      "slug": "lellopitiya-lk9124055"
+    },
+    "code": {
+      "id": "LK9124055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.666",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරපන",
+      "en": "Marapana",
+      "slug": "marapana-lk9124075"
+    },
+    "code": {
+      "id": "LK9124075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70041"
+    ],
+    "geo": {
+      "lat": "6.648",
+      "lon": "80.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවුදැල්ල",
+      "en": "Maudella",
+      "slug": "maudella-lk9124070"
+    },
+    "code": {
+      "id": "LK9124070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70041"
+    ],
+    "geo": {
+      "lat": "6.643",
+      "lon": "80.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරතොට",
+      "en": "Morathota",
+      "slug": "morathota-lk9124175"
+    },
+    "code": {
+      "id": "LK9124175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.604",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගොඩ",
+      "en": "Narangoda",
+      "slug": "narangoda-lk9124020"
+    },
+    "code": {
+      "id": "LK9124020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.65",
+      "lon": "80.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුපොත",
+      "en": "Niralgama",
+      "slug": "niralgama-lk9124095"
+    },
+    "code": {
+      "id": "LK9124095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70400"
+    ],
+    "geo": {
+      "lat": "6.638",
+      "lon": "80.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ බෝපිටිය",
+      "en": "Pahala Bopitiya",
+      "slug": "pahala-bopitiya-lk9124120"
+    },
+    "code": {
+      "id": "LK9124120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.623",
+      "lon": "80.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ හකමුව",
+      "en": "Pahala Hakamuwa",
+      "slug": "pahala-hakamuwa-lk9124080"
+    },
+    "code": {
+      "id": "LK9124080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70000"
+    ],
+    "geo": {
+      "lat": "6.664",
+      "lon": "80.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාවැන්න",
+      "en": "Panawenna",
+      "slug": "panawenna-lk9124165"
+    },
+    "code": {
+      "id": "LK9124165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70150"
+    ],
+    "geo": {
+      "lat": "6.596",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැල්මඩුල්ල නගරය",
+      "en": "Pelmadulla Town",
+      "slug": "pelmadulla-town-lk9124125"
+    },
+    "code": {
+      "id": "LK9124125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.619",
+      "lon": "80.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැල්මඩුල්ලගම",
+      "en": "Pelmadullagama",
+      "slug": "pelmadullagama-lk9124145"
+    },
+    "code": {
+      "id": "LK9124145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.618",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොරෝණුව",
+      "en": "Poronuwa",
+      "slug": "poronuwa-lk9124185"
+    },
+    "code": {
+      "id": "LK9124185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70408"
+    ],
+    "geo": {
+      "lat": "6.583",
+      "lon": "80.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොත්තකන්ද",
+      "en": "Pottakanda",
+      "slug": "pottakanda-lk9124090"
+    },
+    "code": {
+      "id": "LK9124090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70041"
+    ],
+    "geo": {
+      "lat": "6.641",
+      "lon": "80.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිල්හේන",
+      "en": "Rilhena",
+      "slug": "rilhena-lk9124115"
+    },
+    "code": {
+      "id": "LK9124115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.624",
+      "lon": "80.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සන්නස්ගම",
+      "en": "Sannasgama",
+      "slug": "sannasgama-lk9124045"
+    },
+    "code": {
+      "id": "LK9124045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.645",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩතුල",
+      "en": "Udathula",
+      "slug": "udathula-lk9124130"
+    },
+    "code": {
+      "id": "LK9124130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.633",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාරිගම",
+      "en": "Warigama",
+      "slug": "warigama-lk9124135"
+    },
+    "code": {
+      "id": "LK9124135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70070"
+    ],
+    "geo": {
+      "lat": "6.624",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිමළුව",
+      "en": "Welimaluwa",
+      "slug": "welimaluwa-lk9124060"
+    },
+    "code": {
+      "id": "LK9124060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9124",
+      "level": 3,
+      "name": {
+        "local": "පැල්මඩුල්ල",
+        "en": "Pelmadulla",
+        "slug": "pelmadulla-lk9124"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9124",
+        "level": 3,
+        "name": {
+          "local": "පැල්මඩුල්ල",
+          "en": "Pelmadulla",
+          "slug": "pelmadulla-lk9124"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.658",
+      "lon": "80.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

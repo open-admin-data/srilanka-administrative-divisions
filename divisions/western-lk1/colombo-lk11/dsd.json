@@ -1,0 +1,756 @@
+[
+  {
+    "id": "LK1103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොළඹ",
+      "en": "Colombo",
+      "slug": "colombo-lk1103"
+    },
+    "code": {
+      "id": "LK1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "01500"
+    ],
+    "geo": {
+      "lat": "6.947",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දෙහිවල",
+      "en": "Dehiwala",
+      "slug": "dehiwala-lk1130"
+    },
+    "code": {
+      "id": "LK1130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 15
+    },
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.857",
+      "lon": "79.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හෝමාගම",
+      "en": "Homagama",
+      "slug": "homagama-lk1112"
+    },
+    "code": {
+      "id": "LK1112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 81
+    },
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.836",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කඩුවෙල",
+      "en": "Kaduwela",
+      "slug": "kaduwela-lk1109"
+    },
+    "code": {
+      "id": "LK1109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 57
+    },
+    "zip_codes": [
+      "10115"
+    ],
+    "geo": {
+      "lat": "6.902",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කැස්බෑව",
+      "en": "Kesbewa",
+      "slug": "kesbewa-lk1136"
+    },
+    "code": {
+      "id": "LK1136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 73
+    },
+    "zip_codes": [
+      "10300"
+    ],
+    "geo": {
+      "lat": "6.805",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොලොන්නාව",
+      "en": "Kolonnawa",
+      "slug": "kolonnawa-lk1106"
+    },
+    "code": {
+      "id": "LK1106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 46
+    },
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.935",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහරගම",
+      "en": "Maharagama",
+      "slug": "maharagama-lk1121"
+    },
+    "code": {
+      "id": "LK1121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "10230"
+    ],
+    "geo": {
+      "lat": "6.856",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මොරටුව",
+      "en": "Moratuwa",
+      "slug": "moratuwa-lk1133"
+    },
+    "code": {
+      "id": "LK1133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 42
+    },
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.767",
+      "lon": "79.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පාදුක්ක",
+      "en": "Padukka",
+      "slug": "padukka-lk1118"
+    },
+    "code": {
+      "id": "LK1118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 46
+    },
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.829",
+      "lon": "80.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රත්මලාන",
+      "en": "Ratmalana",
+      "slug": "ratmalana-lk1131"
+    },
+    "code": {
+      "id": "LK1131",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 13
+    },
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "79.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සීතාවක",
+      "en": "Seethawaka",
+      "slug": "seethawaka-lk1115"
+    },
+    "code": {
+      "id": "LK1115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 68
+    },
+    "zip_codes": [
+      "10730"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "80.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ශ්‍රී ජයවර්ධනපුර ක",
+      "en": "Sri Jayawardanapura Kotte",
+      "slug": "sri-jayawardanapura-kotte-lk1124"
+    },
+    "code": {
+      "id": "LK1124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "10120"
+    ],
+    "geo": {
+      "lat": "6.891",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තිඹිරිගස්යාය",
+      "en": "Thimbirigasyaya",
+      "slug": "thimbirigasyaya-lk1127"
+    },
+    "code": {
+      "id": "LK1127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.903",
+      "lon": "79.867"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

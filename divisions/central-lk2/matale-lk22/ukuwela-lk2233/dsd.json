@@ -1,0 +1,58 @@
+{
+  "id": "LK2233",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "උකුවෙල",
+    "en": "Ukuwela",
+    "slug": "ukuwela-lk2233"
+  },
+  "code": {
+    "id": "LK2233",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK22",
+    "level": 2,
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK22",
+      "level": 2,
+      "name": {
+        "local": "මාතලේ දිස්ත්‍රික්",
+        "en": "Matale",
+        "slug": "matale-lk22"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 73
+  },
+  "zip_codes": [
+    "21300"
+  ],
+  "geo": {
+    "lat": "7.437",
+    "lon": "80.613"
+  },
+  "metadata": {},
+  "source": {}
+}

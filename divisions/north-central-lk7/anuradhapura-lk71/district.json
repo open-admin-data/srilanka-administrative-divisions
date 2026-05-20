@@ -1,0 +1,50 @@
+{
+  "id": "LK71",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "අනුරාධපුර දිස්ත්‍",
+    "en": "Anuradhapura",
+    "slug": "anuradhapura-lk71"
+  },
+  "code": {
+    "id": "LK71",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK7",
+    "level": 1,
+    "name": {
+      "local": "උතුරු මැද පළාත",
+      "en": "North Central",
+      "slug": "north-central-lk7"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 22,
+    "gnd": 694
+  },
+  "zip_codes": [
+    "50564"
+  ],
+  "geo": {
+    "lat": "8.369",
+    "lon": "80.44"
+  },
+  "metadata": {},
+  "source": {}
+}

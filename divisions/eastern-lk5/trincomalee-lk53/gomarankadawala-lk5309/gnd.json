@@ -1,0 +1,652 @@
+[
+  {
+    "id": "LK5309050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බක්මීගම",
+      "en": "Bakmeegama",
+      "slug": "bakmeegama-lk5309050"
+    },
+    "code": {
+      "id": "LK5309050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.704",
+      "lon": "80.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්කඩවල",
+      "en": "Galkadawala",
+      "slug": "galkadawala-lk5309015"
+    },
+    "code": {
+      "id": "LK5309015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.697",
+      "lon": "80.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝමරන්කඩවල",
+      "en": "Gomarankadawala",
+      "slug": "gomarankadawala-lk5309005"
+    },
+    "code": {
+      "id": "LK5309005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.676",
+      "lon": "80.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්‍යාණපුර",
+      "en": "Kalyanapura",
+      "slug": "kalyanapura-lk5309010"
+    },
+    "code": {
+      "id": "LK5309010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.679",
+      "lon": "81.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දමලාව",
+      "en": "Kandamalawa",
+      "slug": "kandamalawa-lk5309025"
+    },
+    "code": {
+      "id": "LK5309025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.667",
+      "lon": "80.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිවුලකඩවල",
+      "en": "Kivulakadawala",
+      "slug": "kivulakadawala-lk5309035"
+    },
+    "code": {
+      "id": "LK5309035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.77",
+      "lon": "80.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මයිලවැව",
+      "en": "Mailawewa",
+      "slug": "mailawewa-lk5309045"
+    },
+    "code": {
+      "id": "LK5309045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.818",
+      "lon": "80.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදවච්විය",
+      "en": "Medawachchiya",
+      "slug": "medawachchiya-lk5309030"
+    },
+    "code": {
+      "id": "LK5309030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.745",
+      "lon": "80.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පඹුරුගස්වැව",
+      "en": "Pamburugaswewa",
+      "slug": "pamburugaswewa-lk5309020"
+    },
+    "code": {
+      "id": "LK5309020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.767",
+      "lon": "80.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5309040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුලිකණ්ඩිකුලම",
+      "en": "Pulikandikulama",
+      "slug": "pulikandikulama-lk5309040"
+    },
+    "code": {
+      "id": "LK5309040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5309",
+      "level": 3,
+      "name": {
+        "local": "ගෝමරන්කඩවල",
+        "en": "Gomarankadawala",
+        "slug": "gomarankadawala-lk5309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5309",
+        "level": 3,
+        "name": {
+          "local": "ගෝමරන්කඩවල",
+          "en": "Gomarankadawala",
+          "slug": "gomarankadawala-lk5309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.739",
+      "lon": "81.028"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

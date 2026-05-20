@@ -1,0 +1,50 @@
+{
+  "id": "LK61",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "කුරුණෑගල දිස්ත්‍ර",
+    "en": "Kurunegala",
+    "slug": "kurunegala-lk61"
+  },
+  "code": {
+    "id": "LK61",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK6",
+    "level": 1,
+    "name": {
+      "local": "වයඹ පළාත",
+      "en": "North Western",
+      "slug": "north-western-lk6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 30,
+    "gnd": 1610
+  },
+  "zip_codes": [
+    "60406"
+  ],
+  "geo": {
+    "lat": "7.728",
+    "lon": "80.257"
+  },
+  "metadata": {},
+  "source": {}
+}

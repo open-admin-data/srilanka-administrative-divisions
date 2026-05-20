@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "LK2321445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරමාන",
+      "en": "Beramana",
+      "slug": "beramana-lk2321445"
+    },
+    "code": {
+      "id": "LK2321445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22002"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "80.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරමාන උතුර",
+      "en": "Beramana North",
+      "slug": "beramana-north-lk2321450"
+    },
+    "code": {
+      "id": "LK2321450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "6.999",
+      "lon": "80.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321465",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරමාන දකුණ",
+      "en": "Beramana South",
+      "slug": "beramana-south-lk2321465"
+    },
+    "code": {
+      "id": "LK2321465",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22002"
+    ],
+    "geo": {
+      "lat": "6.979",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹගල්ල",
+      "en": "Dambagalla",
+      "slug": "dambagalla-lk2321020"
+    },
+    "code": {
+      "id": "LK2321020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.075",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඹගස්තලාව",
+      "en": "Dombagasthalawa",
+      "slug": "dombagasthalawa-lk2321295"
+    },
+    "code": {
+      "id": "LK2321295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.024",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරවදෙණිය",
+      "en": "Doruwadeniya",
+      "slug": "doruwadeniya-lk2321005"
+    },
+    "code": {
+      "id": "LK2321005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.075",
+      "lon": "80.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩමඩිත්ත",
+      "en": "Godamaditta",
+      "slug": "godamaditta-lk2321185"
+    },
+    "code": {
+      "id": "LK2321185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.034",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ගොල්ල",
+      "en": "Halgolla",
+      "slug": "halgolla-lk2321165"
+    },
+    "code": {
+      "id": "LK2321165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගස්තලාව",
+      "en": "Hapugasthalawa",
+      "slug": "hapugasthalawa-lk2321135"
+    },
+    "code": {
+      "id": "LK2321135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "80.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හරන්ගල",
+      "en": "Harangala",
+      "slug": "harangala-lk2321130"
+    },
+    "code": {
+      "id": "LK2321130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20567"
+    ],
+    "geo": {
+      "lat": "7.057",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හරන්ගල දකුණ",
+      "en": "Harangala South",
+      "slug": "harangala-south-lk2321170"
+    },
+    "code": {
+      "id": "LK2321170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැදුනුවැව",
+      "en": "Hedunuwewa",
+      "slug": "hedunuwewa-lk2321260"
+    },
+    "code": {
+      "id": "LK2321260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20588"
+    ],
+    "geo": {
+      "lat": "7.057",
+      "lon": "80.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණුගල්ඔය",
+      "en": "Hunugaloya",
+      "slug": "hunugaloya-lk2321180"
+    },
+    "code": {
+      "id": "LK2321180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20560"
+    ],
+    "geo": {
+      "lat": "7.034",
+      "lon": "80.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ගොරකඔය",
+      "en": "Ihala Gorakaoya",
+      "slug": "ihala-gorakaoya-lk2321145"
+    },
+    "code": {
+      "id": "LK2321145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩදොර",
+      "en": "Kadadora",
+      "slug": "kadadora-lk2321030"
+    },
+    "code": {
+      "id": "LK2321030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20567"
+    ],
+    "geo": {
+      "lat": "7.069",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලපිටිය නැගෙනහිර",
+      "en": "Kalapitiya East",
+      "slug": "kalapitiya-east-lk2321265"
+    },
+    "code": {
+      "id": "LK2321265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලපිටිය බටහිර",
+      "en": "Kalapitiya West",
+      "slug": "kalapitiya-west-lk2321275"
+    },
+    "code": {
+      "id": "LK2321275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "80.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුදෙමඩ",
+      "en": "Kaludemada",
+      "slug": "kaludemada-lk2321140"
+    },
+    "code": {
+      "id": "LK2321140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.061",
+      "lon": "80.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටාරන්දෙන",
+      "en": "Katarandana",
+      "slug": "katarandana-lk2321345"
+    },
+    "code": {
+      "id": "LK2321345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.034",
+      "lon": "80.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුගොල්ල",
+      "en": "Katugolla",
+      "slug": "katugolla-lk2321300"
+    },
+    "code": {
+      "id": "LK2321300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.034",
+      "lon": "80.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටබුලාව",
+      "en": "Ketabulawa",
+      "slug": "ketabulawa-lk2321310"
+    },
+    "code": {
+      "id": "LK2321310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20560"
+    ],
+    "geo": {
+      "lat": "7.017",
+      "lon": "80.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටියාව",
+      "en": "Kirimetiyawa",
+      "slug": "kirimetiyawa-lk2321175"
+    },
+    "code": {
+      "id": "LK2321175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20567"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොළපතන",
+      "en": "Kolapathana",
+      "slug": "kolapathana-lk2321455"
+    },
+    "code": {
+      "id": "LK2321455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "6.998",
+      "lon": "80.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටගේපිටිය උතුර",
+      "en": "Kotagepitiya North",
+      "slug": "kotagepitiya-north-lk2321035"
+    },
+    "code": {
+      "id": "LK2321035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.079",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටගේපිටිය දකුණ",
+      "en": "Kotagepitiya South",
+      "slug": "kotagepitiya-south-lk2321115"
+    },
+    "code": {
+      "id": "LK2321115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.071",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොත්තුනුගොඩ",
+      "en": "Kottunugoda",
+      "slug": "kottunugoda-lk2321270"
+    },
+    "code": {
+      "id": "LK2321270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.05",
+      "lon": "80.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්දෙණිය",
+      "en": "Maldeniya",
+      "slug": "maldeniya-lk2321340"
+    },
+    "code": {
+      "id": "LK2321340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "80.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්ලන්ද",
+      "en": "Mallanda",
+      "slug": "mallanda-lk2321150"
+    },
+    "code": {
+      "id": "LK2321150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20650"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "80.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෑතගම",
+      "en": "Methagama",
+      "slug": "methagama-lk2321335"
+    },
+    "code": {
+      "id": "LK2321335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.023",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවන්ගම",
+      "en": "Nawangama",
+      "slug": "nawangama-lk2321200"
+    },
+    "code": {
+      "id": "LK2321200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.056",
+      "lon": "80.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයාපාන",
+      "en": "Nayapana",
+      "slug": "nayapana-lk2321025"
+    },
+    "code": {
+      "id": "LK2321025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20567"
+    ],
+    "geo": {
+      "lat": "7.072",
+      "lon": "80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ගොරකඔය",
+      "en": "Pahala Gorakaoya",
+      "slug": "pahala-gorakaoya-lk2321015"
+    },
+    "code": {
+      "id": "LK2321015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වතුර",
+      "en": "Polwathura",
+      "slug": "polwathura-lk2321010"
+    },
+    "code": {
+      "id": "LK2321010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.076",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුවීන්ස්බෙරි",
+      "en": "Queensberry",
+      "slug": "queensberry-lk2321460"
+    },
+    "code": {
+      "id": "LK2321460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20560"
+    ],
+    "geo": {
+      "lat": "6.981",
+      "lon": "80.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්වන්තලාව",
+      "en": "Ranwanthalawa",
+      "slug": "ranwanthalawa-lk2321120"
+    },
+    "code": {
+      "id": "LK2321120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාවණාගොඩ නැගෙනහිර",
+      "en": "Rawanagoda East",
+      "slug": "rawanagoda-east-lk2321330"
+    },
+    "code": {
+      "id": "LK2321330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.013",
+      "lon": "80.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාවණාගොඩ බටහිර",
+      "en": "Rawanagoda West",
+      "slug": "rawanagoda-west-lk2321320"
+    },
+    "code": {
+      "id": "LK2321320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.016",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොජසන්ගම උතුර",
+      "en": "Rojersangama North",
+      "slug": "rojersangama-north-lk2321290"
+    },
+    "code": {
+      "id": "LK2321290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.038",
+      "lon": "80.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොජසන්ගම දකුණ",
+      "en": "Rojersangama South",
+      "slug": "rojersangama-south-lk2321285"
+    },
+    "code": {
+      "id": "LK2321285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.037",
+      "lon": "80.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රුවන්පුර",
+      "en": "Ruwanpura",
+      "slug": "ruwanpura-lk2321155"
+    },
+    "code": {
+      "id": "LK2321155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20668"
+    ],
+    "geo": {
+      "lat": "7.047",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලිස්සගල",
+      "en": "Thelissagala",
+      "slug": "thelissagala-lk2321305"
+    },
+    "code": {
+      "id": "LK2321305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20560"
+    ],
+    "geo": {
+      "lat": "7.026",
+      "lon": "80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිස්පනේ කන්ද",
+      "en": "Thispane Kanda",
+      "slug": "thispane-kanda-lk2321125"
+    },
+    "code": {
+      "id": "LK2321125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.052",
+      "lon": "80.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම",
+      "en": "Udagama",
+      "slug": "udagama-lk2321325"
+    },
+    "code": {
+      "id": "LK2321325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.008",
+      "lon": "80.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටද්දර",
+      "en": "Wataddara",
+      "slug": "wataddara-lk2321190"
+    },
+    "code": {
+      "id": "LK2321190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20566"
+    ],
+    "geo": {
+      "lat": "7.053",
+      "lon": "80.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321470",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපුර",
+      "en": "Weerapura",
+      "slug": "weerapura-lk2321470"
+    },
+    "code": {
+      "id": "LK2321470",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22002"
+    ],
+    "geo": {
+      "lat": "6.988",
+      "lon": "80.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරසේකරපුර",
+      "en": "Weerasekarapura",
+      "slug": "weerasekarapura-lk2321280"
+    },
+    "code": {
+      "id": "LK2321280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22021"
+    ],
+    "geo": {
+      "lat": "7.042",
+      "lon": "80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැරැල්ල පතන",
+      "en": "Werella Pathana",
+      "slug": "werella-pathana-lk2321160"
+    },
+    "code": {
+      "id": "LK2321160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20560"
+    ],
+    "geo": {
+      "lat": "7.033",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑතලාව",
+      "en": "Wethalawa",
+      "slug": "wethalawa-lk2321210"
+    },
+    "code": {
+      "id": "LK2321210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20588"
+    ],
+    "geo": {
+      "lat": "7.063",
+      "lon": "80.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විජයබාහුකන්ද",
+      "en": "Wijayabahu Kanda",
+      "slug": "wijayabahu-kanda-lk2321315"
+    },
+    "code": {
+      "id": "LK2321315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2321",
+      "level": 3,
+      "name": {
+        "local": "කොත්මලේ බටහිර",
+        "en": "Kothmale West",
+        "slug": "kothmale-west-lk2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2321",
+        "level": 3,
+        "name": {
+          "local": "කොත්මලේ බටහිර",
+          "en": "Kothmale West",
+          "slug": "kothmale-west-lk2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.008",
+      "lon": "80.618"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

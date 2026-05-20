@@ -1,0 +1,652 @@
+[
+  {
+    "id": "LK5312035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අව්වෙයිනගර්",
+      "en": "Awvainagar",
+      "slug": "awvainagar-lk5312035"
+    },
+    "code": {
+      "id": "LK5312035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.643",
+      "lon": "81.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතුල්උතුව",
+      "en": "Kithuluthuwa",
+      "slug": "kithuluthuwa-lk5312045"
+    },
+    "code": {
+      "id": "LK5312045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.635",
+      "lon": "81.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහදිවුල්වැව 2 වන පි",
+      "en": "Mahadiulwewa Stage 2",
+      "slug": "mahadiulwewa-stage-2-lk5312015"
+    },
+    "code": {
+      "id": "LK5312015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.647",
+      "lon": "80.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහදිවුල්වැව 1 වන පි",
+      "en": "Mahadivulwewa",
+      "slug": "mahadivulwewa-lk5312010"
+    },
+    "code": {
+      "id": "LK5312010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.61",
+      "lon": "80.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරවැව උතුර",
+      "en": "Morawewa North",
+      "slug": "morawewa-north-lk5312030"
+    },
+    "code": {
+      "id": "LK5312030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.67",
+      "lon": "81.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්කුලම",
+      "en": "Morawewa Pankulama",
+      "slug": "morawewa-pankulama-lk5312050"
+    },
+    "code": {
+      "id": "LK5312050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.637",
+      "lon": "81.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරවැව දකුණ",
+      "en": "Morawewa South",
+      "slug": "morawewa-south-lk5312025"
+    },
+    "code": {
+      "id": "LK5312025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.592",
+      "lon": "81.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාමල්වත්ත",
+      "en": "Namalwatta",
+      "slug": "namalwatta-lk5312040"
+    },
+    "code": {
+      "id": "LK5312040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.691",
+      "lon": "81.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නොච්චිකුලම",
+      "en": "Nochchikulama",
+      "slug": "nochchikulama-lk5312020"
+    },
+    "code": {
+      "id": "LK5312020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.628",
+      "lon": "80.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5312005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැණිකැටියාව",
+      "en": "Peniketiyawa",
+      "slug": "peniketiyawa-lk5312005"
+    },
+    "code": {
+      "id": "LK5312005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5312",
+      "level": 3,
+      "name": {
+        "local": "මොරවැව",
+        "en": "Morawewa",
+        "slug": "morawewa-lk5312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5312",
+        "level": 3,
+        "name": {
+          "local": "මොරවැව",
+          "en": "Morawewa",
+          "slug": "morawewa-lk5312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31026"
+    ],
+    "geo": {
+      "lat": "8.614",
+      "lon": "80.924"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "LK6136",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වාරියපොල",
+    "en": "Wariyapola",
+    "slug": "wariyapola-lk6136"
+  },
+  "code": {
+    "id": "LK6136",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 56
+  },
+  "zip_codes": [
+    "60461"
+  ],
+  "geo": {
+    "lat": "7.661",
+    "lon": "80.231"
+  },
+  "metadata": {},
+  "source": {}
+}

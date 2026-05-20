@@ -1,0 +1,2992 @@
+[
+  {
+    "id": "LK1118110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්පිටිය",
+      "en": "Angampitiya",
+      "slug": "angampitiya-lk1118110"
+    },
+    "code": {
+      "id": "LK1118110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.846",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගමුව",
+      "en": "Angamuwa",
+      "slug": "angamuwa-lk1118120"
+    },
+    "code": {
+      "id": "LK1118120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "80.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරුක්වත්ත උතුර",
+      "en": "Arukwatta North",
+      "slug": "arukwatta-north-lk1118095"
+    },
+    "code": {
+      "id": "LK1118095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.848",
+      "lon": "80.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරුක්වත්ත දකුණ",
+      "en": "Arukwatta South",
+      "slug": "arukwatta-south-lk1118100"
+    },
+    "code": {
+      "id": "LK1118100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙලිඅත්තවිල",
+      "en": "Beliattavila",
+      "slug": "beliattavila-lk1118185"
+    },
+    "code": {
+      "id": "LK1118185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.809",
+      "lon": "80.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරුකැටිය",
+      "en": "Beruketiya",
+      "slug": "beruketiya-lk1118170"
+    },
+    "code": {
+      "id": "LK1118170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "80.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹෝර",
+      "en": "Dambora",
+      "slug": "dambora-lk1118230"
+    },
+    "code": {
+      "id": "LK1118230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70488"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "80.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාම්පේ",
+      "en": "Dampe",
+      "slug": "dampe-lk1118165"
+    },
+    "code": {
+      "id": "LK1118165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.82",
+      "lon": "80.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර නැගෙනහිර",
+      "en": "Galagedara East",
+      "slug": "galagedara-east-lk1118075"
+    },
+    "code": {
+      "id": "LK1118075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "80.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර උතුර",
+      "en": "Galagedara North",
+      "slug": "galagedara-north-lk1118080"
+    },
+    "code": {
+      "id": "LK1118080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.858",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර දකුණ",
+      "en": "Galagedara South",
+      "slug": "galagedara-south-lk1118085"
+    },
+    "code": {
+      "id": "LK1118085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.849",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගොඩ",
+      "en": "Ganegoda",
+      "slug": "ganegoda-lk1118105"
+    },
+    "code": {
+      "id": "LK1118105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.844",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුරුලාන",
+      "en": "Gurulana",
+      "slug": "gurulana-lk1118220"
+    },
+    "code": {
+      "id": "LK1118220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.836",
+      "lon": "80.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්පෙ",
+      "en": "Halpe",
+      "slug": "halpe-lk1118045"
+    },
+    "code": {
+      "id": "LK1118045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.848",
+      "lon": "80.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගල නැගෙනහිර",
+      "en": "Horagala East",
+      "slug": "horagala-east-lk1118180"
+    },
+    "code": {
+      "id": "LK1118180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.808",
+      "lon": "80.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගල බටහිර",
+      "en": "Horagala West",
+      "slug": "horagala-west-lk1118175"
+    },
+    "code": {
+      "id": "LK1118175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "80.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරකඳවල",
+      "en": "Horakandawala",
+      "slug": "horakandawala-lk1118160"
+    },
+    "code": {
+      "id": "LK1118160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.827",
+      "lon": "80.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළබෝපේ",
+      "en": "Ihala Bope",
+      "slug": "ihala-bope-lk1118215"
+    },
+    "code": {
+      "id": "LK1118215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.823",
+      "lon": "80.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහවල",
+      "en": "Kahawala",
+      "slug": "kahawala-lk1118200"
+    },
+    "code": {
+      "id": "LK1118200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10508"
+    ],
+    "geo": {
+      "lat": "6.777",
+      "lon": "80.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුගල",
+      "en": "Kurugala",
+      "slug": "kurugala-lk1118145"
+    },
+    "code": {
+      "id": "LK1118145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.821",
+      "lon": "80.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලියන්වල",
+      "en": "Liyanwala",
+      "slug": "liyanwala-lk1118140"
+    },
+    "code": {
+      "id": "LK1118140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.836",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදුලාව උතුර",
+      "en": "Madulawa North",
+      "slug": "madulawa-north-lk1118155"
+    },
+    "code": {
+      "id": "LK1118155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "80.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදුලාව දකුණ",
+      "en": "Madulawa South",
+      "slug": "madulawa-south-lk1118150"
+    },
+    "code": {
+      "id": "LK1118150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "80.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාහිංගල",
+      "en": "Mahingala",
+      "slug": "mahingala-lk1118210"
+    },
+    "code": {
+      "id": "LK1118210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලගල",
+      "en": "Malagala",
+      "slug": "malagala-lk1118195"
+    },
+    "code": {
+      "id": "LK1118195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10508"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීරියගල්ල",
+      "en": "Miriyagalla",
+      "slug": "miriyagalla-lk1118190"
+    },
+    "code": {
+      "id": "LK1118190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාදුක්ක",
+      "en": "Padukka",
+      "slug": "padukka-lk1118090"
+    },
+    "code": {
+      "id": "LK1118090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළබෝපේ",
+      "en": "Pahala Bope",
+      "slug": "pahala-bope-lk1118040"
+    },
+    "code": {
+      "id": "LK1118040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.836",
+      "lon": "80.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ පාදුක්ක",
+      "en": "Pahala Padukka",
+      "slug": "pahala-padukka-lk1118135"
+    },
+    "code": {
+      "id": "LK1118135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.84",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නවල උතුර",
+      "en": "Pinnawala North",
+      "slug": "pinnawala-north-lk1118005"
+    },
+    "code": {
+      "id": "LK1118005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10680"
+    ],
+    "geo": {
+      "lat": "6.877",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නවල දකුණ",
+      "en": "Pinnawala South",
+      "slug": "pinnawala-south-lk1118010"
+    },
+    "code": {
+      "id": "LK1118010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10680"
+    ],
+    "geo": {
+      "lat": "6.876",
+      "lon": "80.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටුම්පෙ උතුර",
+      "en": "Pitumpe North",
+      "slug": "pitumpe-north-lk1118065"
+    },
+    "code": {
+      "id": "LK1118065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.86",
+      "lon": "80.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටුම්පෙ දකුණ",
+      "en": "Pitumpe South",
+      "slug": "pitumpe-south-lk1118070"
+    },
+    "code": {
+      "id": "LK1118070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.854",
+      "lon": "80.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෝරේගෙදර",
+      "en": "Poregedara",
+      "slug": "poregedara-lk1118130"
+    },
+    "code": {
+      "id": "LK1118130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.824",
+      "lon": "80.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාව",
+      "en": "Siyambalawa",
+      "slug": "siyambalawa-lk1118035"
+    },
+    "code": {
+      "id": "LK1118035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "80.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුම්මෝදර",
+      "en": "Thummodara",
+      "slug": "thummodara-lk1118025"
+    },
+    "code": {
+      "id": "LK1118025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.864",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම",
+      "en": "Udagama",
+      "slug": "udagama-lk1118225"
+    },
+    "code": {
+      "id": "LK1118225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70488"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "80.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුමුල්ල",
+      "en": "Udumulla",
+      "slug": "udumulla-lk1118125"
+    },
+    "code": {
+      "id": "LK1118125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්ල",
+      "en": "Uggalla",
+      "slug": "uggalla-lk1118055"
+    },
+    "code": {
+      "id": "LK1118055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.862",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වග නැගෙනහිර",
+      "en": "Waga East",
+      "slug": "waga-east-lk1118020"
+    },
+    "code": {
+      "id": "LK1118020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.86",
+      "lon": "80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වග උතුර",
+      "en": "Waga North",
+      "slug": "waga-north-lk1118015"
+    },
+    "code": {
+      "id": "LK1118015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10680"
+    ],
+    "geo": {
+      "lat": "6.875",
+      "lon": "80.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වග දකුණ",
+      "en": "Waga South",
+      "slug": "waga-south-lk1118030"
+    },
+    "code": {
+      "id": "LK1118030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "80.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වග බටහිර",
+      "en": "Waga West",
+      "slug": "waga-west-lk1118050"
+    },
+    "code": {
+      "id": "LK1118050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.864",
+      "lon": "80.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරගල",
+      "en": "Weragala",
+      "slug": "weragala-lk1118115"
+    },
+    "code": {
+      "id": "LK1118115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10522"
+    ],
+    "geo": {
+      "lat": "6.829",
+      "lon": "80.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේවැල්පනාව",
+      "en": "Wewelpanawa",
+      "slug": "wewelpanawa-lk1118060"
+    },
+    "code": {
+      "id": "LK1118060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10500"
+    ],
+    "geo": {
+      "lat": "6.867",
+      "lon": "80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1118205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටවතුර",
+      "en": "Yatawathura",
+      "slug": "yatawathura-lk1118205"
+    },
+    "code": {
+      "id": "LK1118205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1118",
+      "level": 3,
+      "name": {
+        "local": "පාදුක්ක",
+        "en": "Padukka",
+        "slug": "padukka-lk1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1118",
+        "level": 3,
+        "name": {
+          "local": "පාදුක්ක",
+          "en": "Padukka",
+          "slug": "padukka-lk1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10508"
+    ],
+    "geo": {
+      "lat": "6.78",
+      "lon": "80.12"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

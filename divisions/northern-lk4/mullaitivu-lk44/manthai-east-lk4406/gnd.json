@@ -1,0 +1,977 @@
+[
+  {
+    "id": "LK4406005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්පාල්පුරම්",
+      "en": "Ampalpuram",
+      "slug": "ampalpuram-lk4406005"
+    },
+    "code": {
+      "id": "LK4406005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.143",
+      "lon": "80.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරුම්පුල්ලියන්",
+      "en": "Karumpulliyan",
+      "slug": "karumpulliyan-lk4406010"
+    },
+    "code": {
+      "id": "LK4406010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.087",
+      "lon": "80.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොල්ලවිලන්කුලම්",
+      "en": "Kollavilankulam",
+      "slug": "kollavilankulam-lk4406015"
+    },
+    "code": {
+      "id": "LK4406015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.111",
+      "lon": "80.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මූන්රුමුරිප්පු",
+      "en": "Moonrumurippu",
+      "slug": "moonrumurippu-lk4406020"
+    },
+    "code": {
+      "id": "LK4406020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.014",
+      "lon": "80.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නද්දන්කන්ඩල්",
+      "en": "Naddankandal",
+      "slug": "naddankandal-lk4406025"
+    },
+    "code": {
+      "id": "LK4406025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.01",
+      "lon": "80.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔඩ්ඩරුත්තකුලම්",
+      "en": "Oddaruththakulam",
+      "slug": "oddaruththakulam-lk4406030"
+    },
+    "code": {
+      "id": "LK4406030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.164",
+      "lon": "80.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලිනගර්",
+      "en": "Palinagar",
+      "slug": "palinagar-lk4406035"
+    },
+    "code": {
+      "id": "LK4406035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.106",
+      "lon": "80.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාන්ඩියම්කුලම්",
+      "en": "Pandiyankulam",
+      "slug": "pandiyankulam-lk4406040"
+    },
+    "code": {
+      "id": "LK4406040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.079",
+      "lon": "80.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොන්නගර්",
+      "en": "Ponnagar/Kuttymulai",
+      "slug": "ponnagarkuttymulai-lk4406045"
+    },
+    "code": {
+      "id": "LK4406045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.084",
+      "lon": "80.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූවාරසන්කුලම්",
+      "en": "Poovarasankulam",
+      "slug": "poovarasankulam-lk4406050"
+    },
+    "code": {
+      "id": "LK4406050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.104",
+      "lon": "80.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙල්වපුරම්",
+      "en": "Selvapuram",
+      "slug": "selvapuram-lk4406055"
+    },
+    "code": {
+      "id": "LK4406055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.076",
+      "lon": "80.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරඩ්ඩිකුලම්",
+      "en": "Siraddikulam",
+      "slug": "siraddikulam-lk4406060"
+    },
+    "code": {
+      "id": "LK4406060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.046",
+      "lon": "80.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිවපුරම්",
+      "en": "Sivapuram",
+      "slug": "sivapuram-lk4406065"
+    },
+    "code": {
+      "id": "LK4406065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.094",
+      "lon": "80.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නිවිලන්කුලම්",
+      "en": "Vannivilankulam",
+      "slug": "vannivilankulam-lk4406070"
+    },
+    "code": {
+      "id": "LK4406070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.084",
+      "lon": "80.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4406075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විනයාගපුරම්",
+      "en": "Vinayagapuram",
+      "slug": "vinayagapuram-lk4406075"
+    },
+    "code": {
+      "id": "LK4406075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4406",
+      "level": 3,
+      "name": {
+        "local": "මාන්තේ නැගෙනහිර",
+        "en": "Manthai East",
+        "slug": "manthai-east-lk4406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK44",
+        "level": 2,
+        "name": {
+          "local": "මුලතිවු දිස්ත්‍රි",
+          "en": "Mullaitivu",
+          "slug": "mullaitivu-lk44"
+        }
+      },
+      {
+        "id": "LK4406",
+        "level": 3,
+        "name": {
+          "local": "මාන්තේ නැගෙනහිර",
+          "en": "Manthai East",
+          "slug": "manthai-east-lk4406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.114",
+      "lon": "80.247"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

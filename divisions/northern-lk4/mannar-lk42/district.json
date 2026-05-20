@@ -1,0 +1,50 @@
+{
+  "id": "LK42",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මන්නාරම දිස්ත්‍රි",
+    "en": "Mannar",
+    "slug": "mannar-lk42"
+  },
+  "code": {
+    "id": "LK42",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK4",
+    "level": 1,
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 5,
+    "gnd": 153
+  },
+  "zip_codes": [
+    "41000"
+  ],
+  "geo": {
+    "lat": "8.881",
+    "lon": "80.163"
+  },
+  "metadata": {},
+  "source": {}
+}

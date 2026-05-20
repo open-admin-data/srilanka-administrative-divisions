@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "LK3121035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවංගල",
+      "en": "Batuwangala",
+      "slug": "batuwangala-lk3121035"
+    },
+    "code": {
+      "id": "LK3121035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර බටුවංගල",
+      "en": "Batuwangala West",
+      "slug": "batuwangala-west-lk3121015"
+    },
+    "code": {
+      "id": "LK3121015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.395",
+      "lon": "80.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දනවල",
+      "en": "Danawala",
+      "slug": "danawala-lk3121005"
+    },
+    "code": {
+      "id": "LK3121005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.405",
+      "lon": "80.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ලව",
+      "en": "Dellawa",
+      "slug": "dellawa-lk3121100"
+    },
+    "code": {
+      "id": "LK3121100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81477"
+    ],
+    "geo": {
+      "lat": "6.332",
+      "lon": "80.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාලේගම නැගෙනහිර",
+      "en": "Dewalegama East",
+      "slug": "dewalegama-east-lk3121155"
+    },
+    "code": {
+      "id": "LK3121155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81477"
+    ],
+    "geo": {
+      "lat": "6.321",
+      "lon": "80.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාලේගම බටහිර",
+      "en": "Dewalegama West",
+      "slug": "dewalegama-west-lk3121150"
+    },
+    "code": {
+      "id": "LK3121150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.327",
+      "lon": "80.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹලෙගෙදර උතුර",
+      "en": "Ebalagedara North",
+      "slug": "ebalagedara-north-lk3121050"
+    },
+    "code": {
+      "id": "LK3121050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇහැලපිටිය",
+      "en": "Ehelapitiya",
+      "slug": "ehelapitiya-lk3121030"
+    },
+    "code": {
+      "id": "LK3121030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹලෙගෙදර දකුණ",
+      "en": "Embalegedara South",
+      "slug": "embalegedara-south-lk3121055"
+    },
+    "code": {
+      "id": "LK3121055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හප්පිටිය",
+      "en": "Happitiya",
+      "slug": "happitiya-lk3121080"
+    },
+    "code": {
+      "id": "LK3121080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80084"
+    ],
+    "geo": {
+      "lat": "6.366",
+      "lon": "80.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ගිඟුම්මඩුව",
+      "en": "Ihala Gigummaduwa",
+      "slug": "ihala-gigummaduwa-lk3121130"
+    },
+    "code": {
+      "id": "LK3121130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.339",
+      "lon": "80.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ලේල්වල",
+      "en": "Ihala Lelwala",
+      "slug": "ihala-lelwala-lk3121140"
+    },
+    "code": {
+      "id": "LK3121140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.339",
+      "lon": "80.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මද්දේගම",
+      "en": "Ihala Maddegama",
+      "slug": "ihala-maddegama-lk3121115"
+    },
+    "code": {
+      "id": "LK3121115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.354",
+      "lon": "80.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මිල්ලව",
+      "en": "Ihala Millawa",
+      "slug": "ihala-millawa-lk3121165"
+    },
+    "code": {
+      "id": "LK3121165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81472"
+    ],
+    "geo": {
+      "lat": "6.306",
+      "lon": "80.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්මුල්ල",
+      "en": "Kosmulla",
+      "slug": "kosmulla-lk3121020"
+    },
+    "code": {
+      "id": "LK3121020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.407",
+      "lon": "80.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්වත්ත",
+      "en": "Koswatta",
+      "slug": "koswatta-lk3121045"
+    },
+    "code": {
+      "id": "LK3121045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.388",
+      "lon": "80.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලංකාගම",
+      "en": "Lankagama",
+      "slug": "lankagama-lk3121095"
+    },
+    "code": {
+      "id": "LK3121095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81526"
+    ],
+    "geo": {
+      "lat": "6.369",
+      "lon": "80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේල්වල",
+      "en": "Lelwala",
+      "slug": "lelwala-lk3121135"
+    },
+    "code": {
+      "id": "LK3121135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.346",
+      "lon": "80.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මද්දේගම නැගෙනහිර",
+      "en": "Maddegama East",
+      "slug": "maddegama-east-lk3121075"
+    },
+    "code": {
+      "id": "LK3121075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.367",
+      "lon": "80.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදුගැට",
+      "en": "Madugeta",
+      "slug": "madugeta-lk3121085"
+    },
+    "code": {
+      "id": "LK3121085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80084"
+    ],
+    "geo": {
+      "lat": "6.374",
+      "lon": "80.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවිට නැගෙනහිර",
+      "en": "Mavita East",
+      "slug": "mavita-east-lk3121040"
+    },
+    "code": {
+      "id": "LK3121040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.393",
+      "lon": "80.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවිට බටහිර",
+      "en": "Mavita West",
+      "slug": "mavita-west-lk3121010"
+    },
+    "code": {
+      "id": "LK3121010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.398",
+      "lon": "80.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවනාන",
+      "en": "Mawanana",
+      "slug": "mawanana-lk3121060"
+    },
+    "code": {
+      "id": "LK3121060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.367",
+      "lon": "80.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම",
+      "en": "Medagama",
+      "slug": "medagama-lk3121120"
+    },
+    "code": {
+      "id": "LK3121120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.359",
+      "lon": "80.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිල්ලව බටහිර",
+      "en": "Millawa West",
+      "slug": "millawa-west-lk3121160"
+    },
+    "code": {
+      "id": "LK3121160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81472"
+    ],
+    "geo": {
+      "lat": "6.3",
+      "lon": "80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මියනවතුර",
+      "en": "Miyanawathura",
+      "slug": "miyanawathura-lk3121105"
+    },
+    "code": {
+      "id": "LK3121105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81477"
+    ],
+    "geo": {
+      "lat": "6.342",
+      "lon": "80.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙළුව",
+      "en": "Neluwa",
+      "slug": "neluwa-lk3121065"
+    },
+    "code": {
+      "id": "LK3121065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.376",
+      "lon": "80.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ගිඟුම්මඩුව",
+      "en": "Pahala Gigummaduwa",
+      "slug": "pahala-gigummaduwa-lk3121125"
+    },
+    "code": {
+      "id": "LK3121125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.349",
+      "lon": "80.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මද්දේගම",
+      "en": "Pahala Maddegama",
+      "slug": "pahala-maddegama-lk3121070"
+    },
+    "code": {
+      "id": "LK3121070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80086"
+    ],
+    "geo": {
+      "lat": "6.368",
+      "lon": "80.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මිල්ලව",
+      "en": "Pahala Millawa",
+      "slug": "pahala-millawa-lk3121170"
+    },
+    "code": {
+      "id": "LK3121170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81472"
+    ],
+    "geo": {
+      "lat": "6.293",
+      "lon": "80.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාගොඩ",
+      "en": "Panagoda",
+      "slug": "panagoda-lk3121145"
+    },
+    "code": {
+      "id": "LK3121145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.344",
+      "lon": "80.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නිමුල්ල",
+      "en": "Pannimulla",
+      "slug": "pannimulla-lk3121110"
+    },
+    "code": {
+      "id": "LK3121110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81477"
+    ],
+    "geo": {
+      "lat": "6.348",
+      "lon": "80.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹලගම",
+      "en": "Thambalagama",
+      "slug": "thambalagama-lk3121025"
+    },
+    "code": {
+      "id": "LK3121025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80084"
+    ],
+    "geo": {
+      "lat": "6.388",
+      "lon": "80.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාරුකන්දෙණිය",
+      "en": "Warukandeniya",
+      "slug": "warukandeniya-lk3121090"
+    },
+    "code": {
+      "id": "LK3121090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3121",
+      "level": 3,
+      "name": {
+        "local": "නෙළුව",
+        "en": "Neluwa",
+        "slug": "neluwa-lk3121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3121",
+        "level": 3,
+        "name": {
+          "local": "නෙළුව",
+          "en": "Neluwa",
+          "slug": "neluwa-lk3121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80084"
+    ],
+    "geo": {
+      "lat": "6.382",
+      "lon": "80.43"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

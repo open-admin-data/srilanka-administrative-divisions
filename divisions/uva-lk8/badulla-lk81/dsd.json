@@ -1,0 +1,872 @@
+[
+  {
+    "id": "LK8121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බදුල්ල",
+      "en": "Badulla",
+      "slug": "badulla-lk8121"
+    },
+    "code": {
+      "id": "LK8121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "90540"
+    ],
+    "geo": {
+      "lat": "6.982",
+      "lon": "81.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බණ්ඩාරවෙල",
+      "en": "Bandarawela",
+      "slug": "bandarawela-lk8133"
+    },
+    "code": {
+      "id": "LK8133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "90112"
+    ],
+    "geo": {
+      "lat": "6.833",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇල්ල",
+      "en": "Ella",
+      "slug": "ella-lk8136"
+    },
+    "code": {
+      "id": "LK8136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "90094"
+    ],
+    "geo": {
+      "lat": "6.861",
+      "lon": "81.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හල්දුම්මුල්ල",
+      "en": "Haldummulla",
+      "slug": "haldummulla-lk8142"
+    },
+    "code": {
+      "id": "LK8142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "90165"
+    ],
+    "geo": {
+      "lat": "6.678",
+      "lon": "81.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හාලිඇල",
+      "en": "Hali-Ela",
+      "slug": "hali-ela-lk8124"
+    },
+    "code": {
+      "id": "LK8124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 57
+    },
+    "zip_codes": [
+      "90060"
+    ],
+    "geo": {
+      "lat": "6.96",
+      "lon": "81.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හපුතලේ",
+      "en": "Haputale",
+      "slug": "haputale-lk8139"
+    },
+    "code": {
+      "id": "LK8139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "90150"
+    ],
+    "geo": {
+      "lat": "6.799",
+      "lon": "80.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කන්දෙකැටිය",
+      "en": "Kandeketiya",
+      "slug": "kandeketiya-lk8112"
+    },
+    "code": {
+      "id": "LK8112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "90020"
+    ],
+    "geo": {
+      "lat": "7.121",
+      "lon": "80.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8119",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ලුණුගල",
+      "en": "Lunugala",
+      "slug": "lunugala-lk8119"
+    },
+    "code": {
+      "id": "LK8119",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "90530"
+    ],
+    "geo": {
+      "lat": "7.031",
+      "lon": "81.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහියංගනය",
+      "en": "Mahiyanganaya",
+      "slug": "mahiyanganaya-lk8103"
+    },
+    "code": {
+      "id": "LK8103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "90750"
+    ],
+    "geo": {
+      "lat": "7.419",
+      "lon": "81.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මීගහකිවුල",
+      "en": "Meegahakiula",
+      "slug": "meegahakiula-lk8109"
+    },
+    "code": {
+      "id": "LK8109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "90017"
+    ],
+    "geo": {
+      "lat": "7.141",
+      "lon": "81.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පස්සර",
+      "en": "Passara",
+      "slug": "passara-lk8118"
+    },
+    "code": {
+      "id": "LK8118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.977",
+      "lon": "81.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රිදීමාලියැද්ද",
+      "en": "Rideemaliyadda",
+      "slug": "rideemaliyadda-lk8106"
+    },
+    "code": {
+      "id": "LK8106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 42
+    },
+    "zip_codes": [
+      "90730"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "81.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සොරණාතොට",
+      "en": "Soranathota",
+      "slug": "soranathota-lk8115"
+    },
+    "code": {
+      "id": "LK8115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "90008"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "81.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඌවපරණගම",
+      "en": "Uvaparanagama",
+      "slug": "uvaparanagama-lk8127"
+    },
+    "code": {
+      "id": "LK8127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 68
+    },
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "6.985",
+      "lon": "80.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිමඩ",
+      "en": "Welimada",
+      "slug": "welimada-lk8130"
+    },
+    "code": {
+      "id": "LK8130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 64
+    },
+    "zip_codes": [
+      "90352"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "80.891"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

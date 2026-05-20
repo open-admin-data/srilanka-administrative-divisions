@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "LK7127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගලෙන්බිදුනුවැව",
+      "en": "Galenbidunuwewa",
+      "slug": "galenbidunuwewa-lk7127"
+    },
+    "code": {
+      "id": "LK7127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "50390"
+    ],
+    "geo": {
+      "lat": "8.259",
+      "lon": "80.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගල්නෑව",
+      "en": "Galnewa",
+      "slug": "galnewa-lk7163"
+    },
+    "code": {
+      "id": "LK7163",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.018",
+      "lon": "80.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හොරොව්පොතාන",
+      "en": "Horowpathana",
+      "slug": "horowpathana-lk7124"
+    },
+    "code": {
+      "id": "LK7124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "50354"
+    ],
+    "geo": {
+      "lat": "8.52",
+      "lon": "80.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7160",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉපලෝගම",
+      "en": "Ipalogama",
+      "slug": "ipalogama-lk7160"
+    },
+    "code": {
+      "id": "LK7160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "50280"
+    ],
+    "geo": {
+      "lat": "8.072",
+      "lon": "80.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කහටගස්දිගිලිය",
+      "en": "Kahatagasdigiliya",
+      "slug": "kahatagasdigiliya-lk7121"
+    },
+    "code": {
+      "id": "LK7121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "50320"
+    ],
+    "geo": {
+      "lat": "8.449",
+      "lon": "80.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කැඹිතිගොල්ලෑව",
+      "en": "Kebithigollewa",
+      "slug": "kebithigollewa-lk7106"
+    },
+    "code": {
+      "id": "LK7106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.711",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7154",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කැකිරාව",
+      "en": "Kekirawa",
+      "slug": "kekirawa-lk7154"
+    },
+    "code": {
+      "id": "LK7154",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 53
+    },
+    "zip_codes": [
+      "50100"
+    ],
+    "geo": {
+      "lat": "8.056",
+      "lon": "80.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහාවිලච්චිය",
+      "en": "Mahawilachchiya",
+      "slug": "mahawilachchiya-lk7112"
+    },
+    "code": {
+      "id": "LK7112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "50012"
+    ],
+    "geo": {
+      "lat": "8.532",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මැදවච්චිය",
+      "en": "Medawachchiya",
+      "slug": "medawachchiya-lk7109"
+    },
+    "code": {
+      "id": "LK7109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 37
+    },
+    "zip_codes": [
+      "50506"
+    ],
+    "geo": {
+      "lat": "8.596",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මිහින්තලේ",
+      "en": "Mihinthale",
+      "slug": "mihinthale-lk7130"
+    },
+    "code": {
+      "id": "LK7130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "50300"
+    ],
+    "geo": {
+      "lat": "8.352",
+      "lon": "80.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නච්චදූව",
+      "en": "Nachchaduwa",
+      "slug": "nachchaduwa-lk7136"
+    },
+    "code": {
+      "id": "LK7136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 19
+    },
+    "zip_codes": [
+      "50042"
+    ],
+    "geo": {
+      "lat": "8.243",
+      "lon": "80.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නොච්චියාගම",
+      "en": "Nochchiyagama",
+      "slug": "nochchiyagama-lk7139"
+    },
+    "code": {
+      "id": "LK7139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "50200"
+    ],
+    "geo": {
+      "lat": "8.351",
+      "lon": "80.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නුවරගම් පළාත මධ්‍ය",
+      "en": "Nuwaragam Palatha Central",
+      "slug": "nuwaragam-palatha-central-lk7115"
+    },
+    "code": {
+      "id": "LK7115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "50055"
+    ],
+    "geo": {
+      "lat": "8.419",
+      "lon": "80.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නුවරගම් පළාත නැගෙන",
+      "en": "Nuwaragam Palatha East",
+      "slug": "nuwaragam-palatha-east-lk7133"
+    },
+    "code": {
+      "id": "LK7133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "50046"
+    ],
+    "geo": {
+      "lat": "8.309",
+      "lon": "80.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පදවිය",
+      "en": "Padaviya",
+      "slug": "padaviya-lk7103"
+    },
+    "code": {
+      "id": "LK7103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 15
+    },
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.839",
+      "lon": "80.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7166",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පළාගල",
+      "en": "Palagala",
+      "slug": "palagala-lk7166"
+    },
+    "code": {
+      "id": "LK7166",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "51031"
+    ],
+    "geo": {
+      "lat": "7.911",
+      "lon": "80.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7157",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පලුගස්වැව",
+      "en": "Palugaswewa",
+      "slug": "palugaswewa-lk7157"
+    },
+    "code": {
+      "id": "LK7157",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 16
+    },
+    "zip_codes": [
+      "50144"
+    ],
+    "geo": {
+      "lat": "8.093",
+      "lon": "80.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රාජාංගනය",
+      "en": "Rajanganaya",
+      "slug": "rajanganaya-lk7142"
+    },
+    "code": {
+      "id": "LK7142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 21
+    },
+    "zip_codes": [
+      "50220"
+    ],
+    "geo": {
+      "lat": "8.182",
+      "lon": "80.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රඹෑව",
+      "en": "Rambewa",
+      "slug": "rambewa-lk7118"
+    },
+    "code": {
+      "id": "LK7118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "50452"
+    ],
+    "geo": {
+      "lat": "8.491",
+      "lon": "80.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7148",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තලාව",
+      "en": "Thalawa",
+      "slug": "thalawa-lk7148"
+    },
+    "code": {
+      "id": "LK7148",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "50259"
+    ],
+    "geo": {
+      "lat": "8.189",
+      "lon": "80.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7145",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තඹුත්තේගම",
+      "en": "Thambuththegama",
+      "slug": "thambuththegama-lk7145"
+    },
+    "code": {
+      "id": "LK7145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "50240"
+    ],
+    "geo": {
+      "lat": "8.147",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7151",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තිරප්පනේ",
+      "en": "Thirappane",
+      "slug": "thirappane-lk7151"
+    },
+    "code": {
+      "id": "LK7151",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "50067"
+    ],
+    "geo": {
+      "lat": "8.209",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

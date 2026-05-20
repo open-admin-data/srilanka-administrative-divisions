@@ -1,0 +1,3577 @@
+[
+  {
+    "id": "LK7215255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්වැව නැගෙනහිර",
+      "en": "Aluthwewa East",
+      "slug": "aluthwewa-east-lk7215255"
+    },
+    "code": {
+      "id": "LK7215255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.895",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්වැව බස්නාහිර",
+      "en": "Aluthwewa West",
+      "slug": "aluthwewa-west-lk7215260"
+    },
+    "code": {
+      "id": "LK7215260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.891",
+      "lon": "81.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹන්ගඟ",
+      "en": "Ambanganga",
+      "slug": "ambanganga-lk7215270"
+    },
+    "code": {
+      "id": "LK7215270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.873",
+      "lon": "80.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැඳිවැව",
+      "en": "Bendiwewa",
+      "slug": "bendiwewa-lk7215135"
+    },
+    "code": {
+      "id": "LK7215135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.953",
+      "lon": "81.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දමනගැමුණුපුර",
+      "en": "Damana Gemunupura",
+      "slug": "damana-gemunupura-lk7215045"
+    },
+    "code": {
+      "id": "LK7215045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.978",
+      "lon": "81.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුලාන",
+      "en": "Divulana",
+      "slug": "divulana-lk7215165"
+    },
+    "code": {
+      "id": "LK7215165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.937",
+      "lon": "81.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුමල්පිටිය",
+      "en": "Ethumalpitiya",
+      "slug": "ethumalpitiya-lk7215110"
+    },
+    "code": {
+      "id": "LK7215110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "7.976",
+      "lon": "80.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලෑල්ල",
+      "en": "Gallalla East",
+      "slug": "gallalla-east-lk7215170"
+    },
+    "code": {
+      "id": "LK7215170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.921",
+      "lon": "81.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර ගල්ලෑල්ල",
+      "en": "Gallella West",
+      "slug": "gallella-west-lk7215180"
+    },
+    "code": {
+      "id": "LK7215180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.913",
+      "lon": "81.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්තඹරාව",
+      "en": "Galthambarawa",
+      "slug": "galthambarawa-lk7215140"
+    },
+    "code": {
+      "id": "LK7215140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.96",
+      "lon": "81.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගණන්ගොල්ල",
+      "en": "Ganangolla",
+      "slug": "ganangolla-lk7215235"
+    },
+    "code": {
+      "id": "LK7215235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.896",
+      "lon": "80.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවලවැව",
+      "en": "Kadawalawewa",
+      "slug": "kadawalawewa-lk7215120"
+    },
+    "code": {
+      "id": "LK7215120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51050"
+    ],
+    "geo": {
+      "lat": "7.964",
+      "lon": "80.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කදුරුවෙල නැගෙනහිර",
+      "en": "Kaduruwela East",
+      "slug": "kaduruwela-east-lk7215160"
+    },
+    "code": {
+      "id": "LK7215160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.938",
+      "lon": "81.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කදුරුවෙල දකුණ",
+      "en": "Kaduruwela South",
+      "slug": "kaduruwela-south-lk7215190"
+    },
+    "code": {
+      "id": "LK7215190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.928",
+      "lon": "81.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කදුරුවෙල බටහිර",
+      "en": "Kaduruwela West",
+      "slug": "kaduruwela-west-lk7215155"
+    },
+    "code": {
+      "id": "LK7215155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.924",
+      "lon": "81.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලහගල",
+      "en": "Kalahagala",
+      "slug": "kalahagala-lk7215275"
+    },
+    "code": {
+      "id": "LK7215275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51225"
+    ],
+    "geo": {
+      "lat": "7.832",
+      "lon": "80.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාලිංග ඇළ",
+      "en": "Kalinga Ela",
+      "slug": "kalinga-ela-lk7215050"
+    },
+    "code": {
+      "id": "LK7215050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.982",
+      "lon": "81.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටලීය",
+      "en": "Kotaleeya",
+      "slug": "kotaleeya-lk7215250"
+    },
+    "code": {
+      "id": "LK7215250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.898",
+      "lon": "81.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුප්පු හන්දිය",
+      "en": "Kuruppu Junction",
+      "slug": "kuruppu-junction-lk7215145"
+    },
+    "code": {
+      "id": "LK7215145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.949",
+      "lon": "81.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලක්ෂ උයන",
+      "en": "Laksha Uyana",
+      "slug": "laksha-uyana-lk7215025"
+    },
+    "code": {
+      "id": "LK7215025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "7.986",
+      "lon": "81.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහසෙන් පෙදෙස",
+      "en": "Mahasen Pedesa",
+      "slug": "mahasen-pedesa-lk7215150"
+    },
+    "code": {
+      "id": "LK7215150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.943",
+      "lon": "81.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවැලි පෙදෙස",
+      "en": "Mahaweli Pedesa",
+      "slug": "mahaweli-pedesa-lk7215245"
+    },
+    "code": {
+      "id": "LK7215245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.92",
+      "lon": "81.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මානික්කම්පට්ටිය",
+      "en": "Manikkampattiya",
+      "slug": "manikkampattiya-lk7215175"
+    },
+    "code": {
+      "id": "LK7215175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.924",
+      "lon": "81.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදමලුව",
+      "en": "Medamaluwa",
+      "slug": "medamaluwa-lk7215070"
+    },
+    "code": {
+      "id": "LK7215070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.964",
+      "lon": "81.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොණරතැන්න",
+      "en": "Monarathenna",
+      "slug": "monarathenna-lk7215040"
+    },
+    "code": {
+      "id": "LK7215040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.979",
+      "lon": "81.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙළුම්විල",
+      "en": "Nelumvila",
+      "slug": "nelumvila-lk7215185"
+    },
+    "code": {
+      "id": "LK7215185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.913",
+      "lon": "81.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිකවැව",
+      "en": "Nikawewa",
+      "slug": "nikawewa-lk7215115"
+    },
+    "code": {
+      "id": "LK7215115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "7.987",
+      "lon": "80.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිශ්ශංකමල්ල පෙදෙස",
+      "en": "Nishshankamalla Pedesa",
+      "slug": "nishshankamalla-pedesa-lk7215240"
+    },
+    "code": {
+      "id": "LK7215240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.915",
+      "lon": "81.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිශ්ශංකමල්ලපුර",
+      "en": "Nishshankamallapura",
+      "slug": "nishshankamallapura-lk7215105"
+    },
+    "code": {
+      "id": "LK7215105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "7.974",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕනෑගම",
+      "en": "Onegama",
+      "slug": "onegama-lk7215055"
+    },
+    "code": {
+      "id": "LK7215055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.994",
+      "lon": "81.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගස්දමන 1 ඇළ",
+      "en": "Palugasdamana 01 Ela",
+      "slug": "palugasdamana-01-ela-lk7215090"
+    },
+    "code": {
+      "id": "LK7215090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.956",
+      "lon": "81.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගස්දමන 2 ඇළ",
+      "en": "Palugasdamana 02 Ela",
+      "slug": "palugasdamana-02-ela-lk7215085"
+    },
+    "code": {
+      "id": "LK7215085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.955",
+      "lon": "81.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගස්දමන 3 ඇළ",
+      "en": "Palugasdamana 03 Ela",
+      "slug": "palugasdamana-03-ela-lk7215080"
+    },
+    "code": {
+      "id": "LK7215080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.954",
+      "lon": "81.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගස්දමන උතුර",
+      "en": "Palugasdamana North",
+      "slug": "palugasdamana-north-lk7215100"
+    },
+    "code": {
+      "id": "LK7215100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.964",
+      "lon": "81.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගස්දමන දකුණ",
+      "en": "Palugasdamana South",
+      "slug": "palugasdamana-south-lk7215095"
+    },
+    "code": {
+      "id": "LK7215095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.951",
+      "lon": "81.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරාක්‍රම සමුද්‍රය",
+      "en": "Parakrama Samudraya",
+      "slug": "parakrama-samudraya-lk7215265"
+    },
+    "code": {
+      "id": "LK7215265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.888",
+      "lon": "80.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරකුම් පෙදෙස",
+      "en": "Perakum Pedesa",
+      "slug": "perakum-pedesa-lk7215195"
+    },
+    "code": {
+      "id": "LK7215195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.931",
+      "lon": "81.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොළොන්නරුව නගරය",
+      "en": "Polonnaruwa Town",
+      "slug": "polonnaruwa-town-lk7215210"
+    },
+    "code": {
+      "id": "LK7215210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.941",
+      "lon": "81.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොත්ඟුල් පෙදෙස",
+      "en": "Pothgul Pedesa",
+      "slug": "pothgul-pedesa-lk7215225"
+    },
+    "code": {
+      "id": "LK7215225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.919",
+      "lon": "80.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුදූර්",
+      "en": "Pudur",
+      "slug": "pudur-lk7215065"
+    },
+    "code": {
+      "id": "LK7215065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.943",
+      "lon": "81.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුලතිසි පෙදෙස",
+      "en": "Pulathisi Pedesa",
+      "slug": "pulathisi-pedesa-lk7215205"
+    },
+    "code": {
+      "id": "LK7215205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.928",
+      "lon": "81.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමුද්‍රගම",
+      "en": "Samudragama",
+      "slug": "samudragama-lk7215125"
+    },
+    "code": {
+      "id": "LK7215125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51050"
+    ],
+    "geo": {
+      "lat": "7.959",
+      "lon": "80.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සේවාගම",
+      "en": "Sevagama",
+      "slug": "sevagama-lk7215030"
+    },
+    "code": {
+      "id": "LK7215030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.981",
+      "lon": "81.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ශාන්තිපුර",
+      "en": "Shanthipura",
+      "slug": "shanthipura-lk7215005"
+    },
+    "code": {
+      "id": "LK7215005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "8.018",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහ උදාගම",
+      "en": "Sinha Udagama",
+      "slug": "sinha-udagama-lk7215220"
+    },
+    "code": {
+      "id": "LK7215220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51050"
+    ],
+    "geo": {
+      "lat": "7.935",
+      "lon": "80.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහපුර",
+      "en": "Sinhapura",
+      "slug": "sinhapura-lk7215010"
+    },
+    "code": {
+      "id": "LK7215010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51408"
+    ],
+    "geo": {
+      "lat": "8.014",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහරාජපුර",
+      "en": "Sinharajapura",
+      "slug": "sinharajapura-lk7215060"
+    },
+    "code": {
+      "id": "LK7215060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51004"
+    ],
+    "geo": {
+      "lat": "7.97",
+      "lon": "81.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිසඟබෝ පෙදෙස",
+      "en": "Sirisangabo Pedesa",
+      "slug": "sirisangabo-pedesa-lk7215130"
+    },
+    "code": {
+      "id": "LK7215130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51050"
+    ],
+    "geo": {
+      "lat": "7.969",
+      "lon": "80.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෝපාවැව",
+      "en": "Thopawewa",
+      "slug": "thopawewa-lk7215215"
+    },
+    "code": {
+      "id": "LK7215215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.933",
+      "lon": "81.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩවෙල",
+      "en": "Udawela",
+      "slug": "udawela-lk7215230"
+    },
+    "code": {
+      "id": "LK7215230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.914",
+      "lon": "81.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණගලාවෙහෙර දකුණ",
+      "en": "Unagalavehera South",
+      "slug": "unagalavehera-south-lk7215020"
+    },
+    "code": {
+      "id": "LK7215020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "8.001",
+      "lon": "80.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපෙදෙස",
+      "en": "Weera Pedesa",
+      "slug": "weera-pedesa-lk7215200"
+    },
+    "code": {
+      "id": "LK7215200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.918",
+      "lon": "81.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවේතැන්න",
+      "en": "Wewethenna",
+      "slug": "wewethenna-lk7215035"
+    },
+    "code": {
+      "id": "LK7215035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.994",
+      "lon": "81.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විජයබාහුපුර",
+      "en": "Wijayabahupura",
+      "slug": "wijayabahupura-lk7215015"
+    },
+    "code": {
+      "id": "LK7215015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51024"
+    ],
+    "geo": {
+      "lat": "8.002",
+      "lon": "81.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විජයරාජපුර",
+      "en": "Wijayarajapura",
+      "slug": "wijayarajapura-lk7215075"
+    },
+    "code": {
+      "id": "LK7215075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7215",
+      "level": 3,
+      "name": {
+        "local": "තමන්කඩුව",
+        "en": "Thamankaduwa",
+        "slug": "thamankaduwa-lk7215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      },
+      {
+        "id": "LK7215",
+        "level": 3,
+        "name": {
+          "local": "තමන්කඩුව",
+          "en": "Thamankaduwa",
+          "slug": "thamankaduwa-lk7215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.95",
+      "lon": "81.071"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

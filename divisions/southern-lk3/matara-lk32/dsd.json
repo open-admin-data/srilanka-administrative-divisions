@@ -1,0 +1,930 @@
+[
+  {
+    "id": "LK3218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අකුරැස්ස",
+      "en": "Akuressa",
+      "slug": "akuressa-lk3218"
+    },
+    "code": {
+      "id": "LK3218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 46
+    },
+    "zip_codes": [
+      "81422"
+    ],
+    "geo": {
+      "lat": "6.135",
+      "lon": "80.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අතුරලිය",
+      "en": "Athuraliya",
+      "slug": "athuraliya-lk3215"
+    },
+    "code": {
+      "id": "LK3215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.116",
+      "lon": "80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3245",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දෙවිනුවර",
+      "en": "Devinuwara",
+      "slug": "devinuwara-lk3245"
+    },
+    "code": {
+      "id": "LK3245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "81030"
+    ],
+    "geo": {
+      "lat": "5.973",
+      "lon": "80.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3248",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දික්වැල්ල",
+      "en": "Dikwella",
+      "slug": "dikwella-lk3248"
+    },
+    "code": {
+      "id": "LK3248",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "81200"
+    ],
+    "geo": {
+      "lat": "5.985",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හක්මන",
+      "en": "Hakmana",
+      "slug": "hakmana-lk3230"
+    },
+    "code": {
+      "id": "LK3230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 34
+    },
+    "zip_codes": [
+      "81300"
+    ],
+    "geo": {
+      "lat": "6.098",
+      "lon": "80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කඹුරුපිටිය",
+      "en": "Kaburupitiya",
+      "slug": "kaburupitiya-lk3227"
+    },
+    "code": {
+      "id": "LK3227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "81100"
+    ],
+    "geo": {
+      "lat": "6.065",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කිරින්ද පුහුල්වැල",
+      "en": "Kirinda Puhulwella",
+      "slug": "kirinda-puhulwella-lk3233"
+    },
+    "code": {
+      "id": "LK3233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "81294"
+    ],
+    "geo": {
+      "lat": "6.04",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොටපොල",
+      "en": "Kotapola",
+      "slug": "kotapola-lk3206"
+    },
+    "code": {
+      "id": "LK3206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 37
+    },
+    "zip_codes": [
+      "81522"
+    ],
+    "geo": {
+      "lat": "6.312",
+      "lon": "80.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාලිම්බඩ",
+      "en": "Malimbada",
+      "slug": "malimbada-lk3224"
+    },
+    "code": {
+      "id": "LK3224",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.016",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3242",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාතර කඩවත්සතර",
+      "en": "Matara Four Gravets",
+      "slug": "matara-four-gravets-lk3242"
+    },
+    "code": {
+      "id": "LK3242",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 66
+    },
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "5.964",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මුලටියන",
+      "en": "Mulatiyana",
+      "slug": "mulatiyana-lk3212"
+    },
+    "code": {
+      "id": "LK3212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "81320"
+    ],
+    "geo": {
+      "lat": "6.148",
+      "lon": "80.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පස්ගොඩ",
+      "en": "Pasgoda",
+      "slug": "pasgoda-lk3209"
+    },
+    "code": {
+      "id": "LK3209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 43
+    },
+    "zip_codes": [
+      "81615"
+    ],
+    "geo": {
+      "lat": "6.27",
+      "lon": "80.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පිටබැද්දර",
+      "en": "Pitabaddara",
+      "slug": "pitabaddara-lk3203"
+    },
+    "code": {
+      "id": "LK3203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "81454"
+    ],
+    "geo": {
+      "lat": "6.247",
+      "lon": "80.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තිහගොඩ",
+      "en": "Thihagoda",
+      "slug": "thihagoda-lk3236"
+    },
+    "code": {
+      "id": "LK3236",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.008",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3239",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිගම",
+      "en": "Weligama",
+      "slug": "weligama-lk3239"
+    },
+    "code": {
+      "id": "LK3239",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "81700"
+    ],
+    "geo": {
+      "lat": "5.969",
+      "lon": "80.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිපිටිය",
+      "en": "Welipitiya",
+      "slug": "welipitiya-lk3221"
+    },
+    "code": {
+      "id": "LK3221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.017",
+      "lon": "80.453"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

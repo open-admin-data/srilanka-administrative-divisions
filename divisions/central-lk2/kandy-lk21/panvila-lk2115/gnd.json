@@ -1,0 +1,912 @@
+[
+  {
+    "id": "LK2115055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්මන",
+      "en": "Angammana",
+      "slug": "angammana-lk2115055"
+    },
+    "code": {
+      "id": "LK2115055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.377",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරත්තන",
+      "en": "Arattana",
+      "slug": "arattana-lk2115040"
+    },
+    "code": {
+      "id": "LK2115040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැද්දේගම",
+      "en": "Beddegama",
+      "slug": "beddegama-lk2115035"
+    },
+    "code": {
+      "id": "LK2115035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.386",
+      "lon": "80.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝමරය",
+      "en": "Gomaraya",
+      "slug": "gomaraya-lk2115030"
+    },
+    "code": {
+      "id": "LK2115030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20922"
+    ],
+    "geo": {
+      "lat": "7.391",
+      "lon": "80.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාතලේ",
+      "en": "Hathale",
+      "slug": "hathale-lk2115050"
+    },
+    "code": {
+      "id": "LK2115050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.383",
+      "lon": "80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලෑබොක්ක",
+      "en": "Kelebokka",
+      "slug": "kelebokka-lk2115005"
+    },
+    "code": {
+      "id": "LK2115005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.446",
+      "lon": "80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්ගම",
+      "en": "Kosgama",
+      "slug": "kosgama-lk2115020"
+    },
+    "code": {
+      "id": "LK2115020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.42",
+      "lon": "80.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩොල්කැලේ",
+      "en": "Madulkele",
+      "slug": "madulkele-lk2115045"
+    },
+    "code": {
+      "id": "LK2115045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.401",
+      "lon": "80.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහපතන",
+      "en": "Mahapathana",
+      "slug": "mahapathana-lk2115015"
+    },
+    "code": {
+      "id": "LK2115015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.413",
+      "lon": "80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්විල",
+      "en": "Panvila",
+      "slug": "panvila-lk2115070"
+    },
+    "code": {
+      "id": "LK2115070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.364",
+      "lon": "80.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටවල",
+      "en": "Pitawala",
+      "slug": "pitawala-lk2115065"
+    },
+    "code": {
+      "id": "LK2115065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20810"
+    ],
+    "geo": {
+      "lat": "7.356",
+      "lon": "80.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවලන්තැන්න",
+      "en": "Thawalanthenna",
+      "slug": "thawalanthenna-lk2115025"
+    },
+    "code": {
+      "id": "LK2115025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20924"
+    ],
+    "geo": {
+      "lat": "7.409",
+      "lon": "80.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුගොඩ",
+      "en": "Udugoda",
+      "slug": "udugoda-lk2115060"
+    },
+    "code": {
+      "id": "LK2115060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20810"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2115010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටකැලේ",
+      "en": "Watakele",
+      "slug": "watakele-lk2115010"
+    },
+    "code": {
+      "id": "LK2115010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2115",
+      "level": 3,
+      "name": {
+        "local": "පන්විල",
+        "en": "Panvila",
+        "slug": "panvila-lk2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2115",
+        "level": 3,
+        "name": {
+          "local": "පන්විල",
+          "en": "Panvila",
+          "slug": "panvila-lk2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20840"
+    ],
+    "geo": {
+      "lat": "7.43",
+      "lon": "80.741"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

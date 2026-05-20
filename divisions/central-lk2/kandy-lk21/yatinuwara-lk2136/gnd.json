@@ -1,0 +1,6177 @@
+[
+  {
+    "id": "LK2136005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලගල්ල වත්ත",
+      "en": "Alagalla Watta",
+      "slug": "alagalla-watta-lk2136005"
+    },
+    "code": {
+      "id": "LK2136005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71507"
+    ],
+    "geo": {
+      "lat": "7.295",
+      "lon": "80.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුපුර",
+      "en": "Amunupura",
+      "slug": "amunupura-lk2136325"
+    },
+    "code": {
+      "id": "LK2136325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.271",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරඹේගම නැගෙනහිර",
+      "en": "Arambegama East",
+      "slug": "arambegama-east-lk2136290"
+    },
+    "code": {
+      "id": "LK2136290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.272",
+      "lon": "80.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරඹේගම බටහිර",
+      "en": "Arambegama West",
+      "slug": "arambegama-west-lk2136375"
+    },
+    "code": {
+      "id": "LK2136375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "80.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලන",
+      "en": "Balana",
+      "slug": "balana-lk2136335"
+    },
+    "code": {
+      "id": "LK2136335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20308"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බත්ගොඩ",
+      "en": "Bathgoda",
+      "slug": "bathgoda-lk2136140"
+    },
+    "code": {
+      "id": "LK2136140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.285",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුළුමුල්ල",
+      "en": "Bulumulla",
+      "slug": "bulumulla-lk2136390"
+    },
+    "code": {
+      "id": "LK2136390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දන්තුරේ",
+      "en": "Danthure",
+      "slug": "danthure-lk2136225"
+    },
+    "code": {
+      "id": "LK2136225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.285",
+      "lon": "80.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිඅංග උතුර",
+      "en": "Dehianga North",
+      "slug": "dehianga-north-lk2136055"
+    },
+    "code": {
+      "id": "LK2136055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිඅංග දකුණ",
+      "en": "Dehianga South",
+      "slug": "dehianga-south-lk2136110"
+    },
+    "code": {
+      "id": "LK2136110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිදෙණිය නැ‍ගෙනහ",
+      "en": "Dehideniya East",
+      "slug": "dehideniya-east-lk2136405"
+    },
+    "code": {
+      "id": "LK2136405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.276",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිදෙණිය බටහිර",
+      "en": "Dehideniya West",
+      "slug": "dehideniya-west-lk2136265"
+    },
+    "code": {
+      "id": "LK2136265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිගම නැගෙනහිර",
+      "en": "Dehigama East",
+      "slug": "dehigama-east-lk2136095"
+    },
+    "code": {
+      "id": "LK2136095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිගම උතුර",
+      "en": "Dehigama North",
+      "slug": "dehigama-north-lk2136105"
+    },
+    "code": {
+      "id": "LK2136105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිගම දකුණ",
+      "en": "Dehigama South",
+      "slug": "dehigama-south-lk2136100"
+    },
+    "code": {
+      "id": "LK2136100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.292",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්දෙණිය",
+      "en": "Deldeniya",
+      "slug": "deldeniya-lk2136205"
+    },
+    "code": {
+      "id": "LK2136205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "80.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියපලාගොඩ",
+      "en": "Diyapalagoda",
+      "slug": "diyapalagoda-lk2136245"
+    },
+    "code": {
+      "id": "LK2136245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.286",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොළුව නැගෙනහිර",
+      "en": "Doluwa East",
+      "slug": "doluwa-east-lk2136145"
+    },
+    "code": {
+      "id": "LK2136145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.289",
+      "lon": "80.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොළුව බටහිර",
+      "en": "Doluwa West",
+      "slug": "doluwa-west-lk2136150"
+    },
+    "code": {
+      "id": "LK2136150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "80.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136430",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඒදඩුවාව නැගෙනහිර",
+      "en": "Edanduwawa East",
+      "slug": "edanduwawa-east-lk2136430"
+    },
+    "code": {
+      "id": "LK2136430",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136435",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඒදඩුවාව බටහිර",
+      "en": "Edanduwawa West",
+      "slug": "edanduwawa-west-lk2136435"
+    },
+    "code": {
+      "id": "LK2136435",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹිල්මීගම උතුර",
+      "en": "Embilmeegama North",
+      "slug": "embilmeegama-north-lk2136380"
+    },
+    "code": {
+      "id": "LK2136380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "80.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹිල්මීගම දකුණ",
+      "en": "Embilmeegama South",
+      "slug": "embilmeegama-south-lk2136445"
+    },
+    "code": {
+      "id": "LK2136445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගන්නෝරුව මධ්‍යම",
+      "en": "Gannoruwa Central",
+      "slug": "gannoruwa-central-lk2136260"
+    },
+    "code": {
+      "id": "LK2136260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගන්නෝරුව නැගෙනහිර",
+      "en": "Gannoruwa East",
+      "slug": "gannoruwa-east-lk2136415"
+    },
+    "code": {
+      "id": "LK2136415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20034"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "80.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගන්නෝරුව බටහිර",
+      "en": "Gannoruwa West",
+      "slug": "gannoruwa-west-lk2136090"
+    },
+    "code": {
+      "id": "LK2136090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.293",
+      "lon": "80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිරාගම",
+      "en": "Giragama",
+      "slug": "giragama-lk2136285"
+    },
+    "code": {
+      "id": "LK2136285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩිගමුව",
+      "en": "Godigamuwa",
+      "slug": "godigamuwa-lk2136175"
+    },
+    "code": {
+      "id": "LK2136175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20308"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝන්දෙණිය",
+      "en": "Gondeniya",
+      "slug": "gondeniya-lk2136185"
+    },
+    "code": {
+      "id": "LK2136185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.279",
+      "lon": "80.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝවින්දල",
+      "en": "Govindala",
+      "slug": "govindala-lk2136450"
+    },
+    "code": {
+      "id": "LK2136450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුරුගම",
+      "en": "Gurugama",
+      "slug": "gurugama-lk2136050"
+    },
+    "code": {
+      "id": "LK2136050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.3",
+      "lon": "80.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාලියද්ද",
+      "en": "Haliyadda",
+      "slug": "haliyadda-lk2136220"
+    },
+    "code": {
+      "id": "LK2136220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ අලගල්ල",
+      "en": "Ihala Alagalla",
+      "slug": "ihala-alagalla-lk2136170"
+    },
+    "code": {
+      "id": "LK2136170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71507"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ දොඩම්වල",
+      "en": "Ihala Dodamwala",
+      "slug": "ihala-dodamwala-lk2136120"
+    },
+    "code": {
+      "id": "LK2136120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.29",
+      "lon": "80.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කොබ්බෑකඩුව",
+      "en": "Ihala Kobbekaduwa",
+      "slug": "ihala-kobbekaduwa-lk2136065"
+    },
+    "code": {
+      "id": "LK2136065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.315",
+      "lon": "80.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉලුක්වත්ත",
+      "en": "Ilukwatta",
+      "slug": "ilukwatta-lk2136460"
+    },
+    "code": {
+      "id": "LK2136460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.26",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඹුල්මල්ගම",
+      "en": "Imbulmalgama",
+      "slug": "imbulmalgama-lk2136240"
+    },
+    "code": {
+      "id": "LK2136240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136470",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවත්ගම",
+      "en": "Kadawathgama",
+      "slug": "kadawathgama-lk2136470"
+    },
+    "code": {
+      "id": "LK2136470",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.255",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136475",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩුගන්නාව නගරය",
+      "en": "Kadugannawa Town",
+      "slug": "kadugannawa-town-lk2136475"
+    },
+    "code": {
+      "id": "LK2136475",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.259",
+      "lon": "80.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳංගම උතුර",
+      "en": "Kandangama North",
+      "slug": "kandangama-north-lk2136305"
+    },
+    "code": {
+      "id": "LK2136305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.267",
+      "lon": "80.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳංගම දකුණ",
+      "en": "Kandangama South",
+      "slug": "kandangama-south-lk2136360"
+    },
+    "code": {
+      "id": "LK2136360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුවරවත්ත",
+      "en": "Karuwalawatta",
+      "slug": "karuwalawatta-lk2136255"
+    },
+    "code": {
+      "id": "LK2136255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.288",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කවුඩුපන",
+      "en": "Kavudupana",
+      "slug": "kavudupana-lk2136215"
+    },
+    "code": {
+      "id": "LK2136215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.272",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දකඩුව",
+      "en": "Kendakaduwa",
+      "slug": "kendakaduwa-lk2136410"
+    },
+    "code": {
+      "id": "LK2136410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "80.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටකුඹුර",
+      "en": "Ketakumbura",
+      "slug": "ketakumbura-lk2136320"
+    },
+    "code": {
+      "id": "LK2136320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබත්කුඹුර නැ‍ග",
+      "en": "Kiribathkumbura East",
+      "slug": "kiribathkumbura-east-lk2136400"
+    },
+    "code": {
+      "id": "LK2136400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.273",
+      "lon": "80.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136440",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබත්කුඹුර බටහි",
+      "en": "Kiribathkumbura West",
+      "slug": "kiribathkumbura-west-lk2136440"
+    },
+    "code": {
+      "id": "LK2136440",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටිය වත්ත",
+      "en": "Kirimetiya Watta",
+      "slug": "kirimetiya-watta-lk2136010"
+    },
+    "code": {
+      "id": "LK2136010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොබ්බෑකඩුව",
+      "en": "Kobbekaduwa",
+      "slug": "kobbekaduwa-lk2136060"
+    },
+    "code": {
+      "id": "LK2136060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.308",
+      "lon": "80.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටබෝගොඩ",
+      "en": "Kotabogoda",
+      "slug": "kotabogoda-lk2136365"
+    },
+    "code": {
+      "id": "LK2136365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.267",
+      "lon": "80.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටලිගොඩ උතුර",
+      "en": "Kotaligoda North",
+      "slug": "kotaligoda-north-lk2136030"
+    },
+    "code": {
+      "id": "LK2136030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.289",
+      "lon": "80.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටලිගොඩ දකුණ",
+      "en": "Kotaligoda South",
+      "slug": "kotaligoda-south-lk2136155"
+    },
+    "code": {
+      "id": "LK2136155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.294",
+      "lon": "80.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාඔය",
+      "en": "Kudaoya",
+      "slug": "kudaoya-lk2136295"
+    },
+    "code": {
+      "id": "LK2136295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුවත්ත",
+      "en": "Kurunduwatta",
+      "slug": "kurunduwatta-lk2136300"
+    },
+    "code": {
+      "id": "LK2136300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136465",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩරන්ගොඩ",
+      "en": "Madarangoda",
+      "slug": "madarangoda-lk2136465"
+    },
+    "code": {
+      "id": "LK2136465",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "80.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදිලිගම",
+      "en": "Madiligama",
+      "slug": "madiligama-lk2136190"
+    },
+    "code": {
+      "id": "LK2136190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.28",
+      "lon": "80.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්ගම්මන",
+      "en": "Malgammana",
+      "slug": "malgammana-lk2136275"
+    },
+    "code": {
+      "id": "LK2136275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "80.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාළිගාතැන්න",
+      "en": "Maligathenna",
+      "slug": "maligathenna-lk2136315"
+    },
+    "code": {
+      "id": "LK2136315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.268",
+      "lon": "80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාමුඩවල",
+      "en": "Mamudawala",
+      "slug": "mamudawala-lk2136310"
+    },
+    "code": {
+      "id": "LK2136310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.267",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මංගලගම",
+      "en": "Mangalagama",
+      "slug": "mangalagama-lk2136250"
+    },
+    "code": {
+      "id": "LK2136250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.288",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැණික්දිවෙල",
+      "en": "Menikdiwela",
+      "slug": "menikdiwela-lk2136160"
+    },
+    "code": {
+      "id": "LK2136160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.289",
+      "lon": "80.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොලදණ්ඩ",
+      "en": "Moladanda",
+      "slug": "moladanda-lk2136280"
+    },
+    "code": {
+      "id": "LK2136280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.277",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොල්ල මහකන්ද",
+      "en": "Moragolla Mahakanda",
+      "slug": "moragolla-mahakanda-lk2136330"
+    },
+    "code": {
+      "id": "LK2136330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20308"
+    ],
+    "geo": {
+      "lat": "7.264",
+      "lon": "80.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොටාන දෙකිඳ",
+      "en": "Motana Dekinda",
+      "slug": "motana-dekinda-lk2136180"
+    },
+    "code": {
+      "id": "LK2136180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20308"
+    ],
+    "geo": {
+      "lat": "7.273",
+      "lon": "80.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදලිවත්ත",
+      "en": "Mudaliwatta",
+      "slug": "mudaliwatta-lk2136350"
+    },
+    "code": {
+      "id": "LK2136350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.258",
+      "lon": "80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුංවතුගොඩ",
+      "en": "Munwathugoda",
+      "slug": "munwathugoda-lk2136130"
+    },
+    "code": {
+      "id": "LK2136130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ දොඩම්වල",
+      "en": "Pahala Dodamwala",
+      "slug": "pahala-dodamwala-lk2136115"
+    },
+    "code": {
+      "id": "LK2136115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.29",
+      "lon": "80.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මුදලිවත්ත",
+      "en": "Pahala Mudaliwatta",
+      "slug": "pahala-mudaliwatta-lk2136345"
+    },
+    "code": {
+      "id": "LK2136345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ රත්මීවල",
+      "en": "Pahala Rathmeewala",
+      "slug": "pahala-rathmeewala-lk2136200"
+    },
+    "code": {
+      "id": "LK2136200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.276",
+      "lon": "80.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ යටිගම්මන",
+      "en": "Pahala Yatigammana",
+      "slug": "pahala-yatigammana-lk2136015"
+    },
+    "code": {
+      "id": "LK2136015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "80.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානබොක්ක",
+      "en": "Panabokka",
+      "slug": "panabokka-lk2136355"
+    },
+    "code": {
+      "id": "LK2136355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20300"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරකටවැල්ල",
+      "en": "Parakatawella",
+      "slug": "parakatawella-lk2136235"
+    },
+    "code": {
+      "id": "LK2136235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.28",
+      "lon": "80.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලව ඉහළමැද",
+      "en": "Pelawa Ihala Meda",
+      "slug": "pelawa-ihala-meda-lk2136080"
+    },
+    "code": {
+      "id": "LK2136080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලව ඉහළගම",
+      "en": "Pelawa Ihalagama",
+      "slug": "pelawa-ihalagama-lk2136070"
+    },
+    "code": {
+      "id": "LK2136070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෑලව පහළගම",
+      "en": "Pelawa Pahalagama",
+      "slug": "pelawa-pahalagama-lk2136085"
+    },
+    "code": {
+      "id": "LK2136085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලපිටිය",
+      "en": "Pilapitiya",
+      "slug": "pilapitiya-lk2136395"
+    },
+    "code": {
+      "id": "LK2136395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.277",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිළිමතලාව",
+      "en": "Pilimathalawa",
+      "slug": "pilimathalawa-lk2136455"
+    },
+    "code": {
+      "id": "LK2136455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "80.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොත්තපිටිය",
+      "en": "Pottepitiya",
+      "slug": "pottepitiya-lk2136165"
+    },
+    "code": {
+      "id": "LK2136165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.288",
+      "lon": "80.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රණවන උතුර",
+      "en": "Ranawana",
+      "slug": "ranawana-lk2136385"
+    },
+    "code": {
+      "id": "LK2136385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාගොඩ",
+      "en": "Siyambalagoda",
+      "slug": "siyambalagoda-lk2136230"
+    },
+    "code": {
+      "id": "LK2136230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.28",
+      "lon": "80.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සූරියගොඩ",
+      "en": "Sooriyagoda",
+      "slug": "sooriyagoda-lk2136270"
+    },
+    "code": {
+      "id": "LK2136270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20232"
+    ],
+    "geo": {
+      "lat": "7.284",
+      "lon": "80.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිස්මඩ",
+      "en": "Thismada",
+      "slug": "thismada-lk2136025"
+    },
+    "code": {
+      "id": "LK2136025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩඊරියගම නැගෙනහිර",
+      "en": "Uda Eriyagama East",
+      "slug": "uda-eriyagama-east-lk2136420"
+    },
+    "code": {
+      "id": "LK2136420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.27",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136425",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩඊරියගම බටහිර",
+      "en": "Uda Eriyagama West",
+      "slug": "uda-eriyagama-west-lk2136425"
+    },
+    "code": {
+      "id": "LK2136425",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20400"
+    ],
+    "geo": {
+      "lat": "7.269",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩරත්මීවල",
+      "en": "Udarathmeewala",
+      "slug": "udarathmeewala-lk2136195"
+    },
+    "code": {
+      "id": "LK2136195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.281",
+      "lon": "80.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩවෙල නාඩිතලාව",
+      "en": "Udawela Nadithalawa",
+      "slug": "udawela-nadithalawa-lk2136035"
+    },
+    "code": {
+      "id": "LK2136035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩවෙල පහළගම",
+      "en": "Udawela Pahalagama",
+      "slug": "udawela-pahalagama-lk2136125"
+    },
+    "code": {
+      "id": "LK2136125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "80.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩවෙල පල්ලේමඩිත්ත",
+      "en": "Udawela Pallemaditta",
+      "slug": "udawela-pallemaditta-lk2136040"
+    },
+    "code": {
+      "id": "LK2136040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරාපොල",
+      "en": "Urapola",
+      "slug": "urapola-lk2136370"
+    },
+    "code": {
+      "id": "LK2136370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20450"
+    ],
+    "geo": {
+      "lat": "7.263",
+      "lon": "80.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගම්පාය",
+      "en": "Walgampaya",
+      "slug": "walgampaya-lk2136135"
+    },
+    "code": {
+      "id": "LK2136135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.289",
+      "lon": "80.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගොව්වාගොඩ",
+      "en": "Walgowwagoda",
+      "slug": "walgowwagoda-lk2136210"
+    },
+    "code": {
+      "id": "LK2136210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වතුරකුඹුර",
+      "en": "Wathurakumbura",
+      "slug": "wathurakumbura-lk2136045"
+    },
+    "code": {
+      "id": "LK2136045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20465"
+    ],
+    "geo": {
+      "lat": "7.3",
+      "lon": "80.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙරළුගොල්ල",
+      "en": "Weralugolla",
+      "slug": "weralugolla-lk2136340"
+    },
+    "code": {
+      "id": "LK2136340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20308"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලතැන්න",
+      "en": "Yahalathenna",
+      "slug": "yahalathenna-lk2136075"
+    },
+    "code": {
+      "id": "LK2136075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20080"
+    ],
+    "geo": {
+      "lat": "7.314",
+      "lon": "80.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2136020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිගම්මන",
+      "en": "Yatigammana",
+      "slug": "yatigammana-lk2136020"
+    },
+    "code": {
+      "id": "LK2136020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2136",
+      "level": 3,
+      "name": {
+        "local": "යටිනුවර",
+        "en": "Yatinuwara",
+        "slug": "yatinuwara-lk2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2136",
+        "level": 3,
+        "name": {
+          "local": "යටිනුවර",
+          "en": "Yatinuwara",
+          "slug": "yatinuwara-lk2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20470"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

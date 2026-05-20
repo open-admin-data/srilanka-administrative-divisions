@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "LK4133020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි මධ්‍යම",
+      "en": "Ariyalai Center West",
+      "slug": "ariyalai-center-west-lk4133020"
+    },
+    "code": {
+      "id": "LK4133020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.663",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි මධ්‍යම",
+      "en": "Ariyalai Centre",
+      "slug": "ariyalai-centre-lk4133035"
+    },
+    "code": {
+      "id": "LK4133035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.663",
+      "lon": "80.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි මධ්‍යම",
+      "en": "Ariyalai Centre North",
+      "slug": "ariyalai-centre-north-lk4133030"
+    },
+    "code": {
+      "id": "LK4133030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.666",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි මධ්‍යම",
+      "en": "Ariyalai Centre South",
+      "slug": "ariyalai-centre-south-lk4133040"
+    },
+    "code": {
+      "id": "LK4133040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.659",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි නැගෙනහි",
+      "en": "Ariyalai East",
+      "slug": "ariyalai-east-lk4133010"
+    },
+    "code": {
+      "id": "LK4133010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.633",
+      "lon": "80.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි වයඹ",
+      "en": "Ariyalai North West",
+      "slug": "ariyalai-north-west-lk4133015"
+    },
+    "code": {
+      "id": "LK4133015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.666",
+      "lon": "80.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි නිරිත",
+      "en": "Ariyalai S. W. (East)",
+      "slug": "ariyalai-s-w-east-lk4133025"
+    },
+    "code": {
+      "id": "LK4133025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.658",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරියාලෙයි ගිනිකොන",
+      "en": "Ariyalai South West",
+      "slug": "ariyalai-south-west-lk4133005"
+    },
+    "code": {
+      "id": "LK4133005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.647",
+      "lon": "80.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අය්යනාර් කෝවිලඩි",
+      "en": "Iyanar Kovilady",
+      "slug": "iyanar-kovilady-lk4133045"
+    },
+    "code": {
+      "id": "LK4133045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.681",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්තර්මඩම් ඊසාන",
+      "en": "Kantharmadam North East",
+      "slug": "kantharmadam-north-east-lk4133075"
+    },
+    "code": {
+      "id": "LK4133075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.678",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්තර්මඩම් වයඹ",
+      "en": "Kantharmadam North West",
+      "slug": "kantharmadam-north-west-lk4133070"
+    },
+    "code": {
+      "id": "LK4133070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.681",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්තර්මඩම් ගිණිකො",
+      "en": "Kantharmadam South East",
+      "slug": "kantharmadam-south-east-lk4133085"
+    },
+    "code": {
+      "id": "LK4133085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.673",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්තර්මඩම් නිරිත",
+      "en": "Kantharmadam South West",
+      "slug": "kantharmadam-south-west-lk4133080"
+    },
+    "code": {
+      "id": "LK4133080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.676",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් මධ්‍යම නැ",
+      "en": "Kokuvil Centre East",
+      "slug": "kokuvil-centre-east-lk4133190"
+    },
+    "code": {
+      "id": "LK4133190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.697",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් මධ්‍යම බට",
+      "en": "Kokuvil Centre West",
+      "slug": "kokuvil-centre-west-lk4133200"
+    },
+    "code": {
+      "id": "LK4133200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.695",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් නැගෙනහිර",
+      "en": "Kokuvil East",
+      "slug": "kokuvil-east-lk4133170"
+    },
+    "code": {
+      "id": "LK4133170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.693",
+      "lon": "80.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් ඊසාන",
+      "en": "Kokuvil North East",
+      "slug": "kokuvil-north-east-lk4133165"
+    },
+    "code": {
+      "id": "LK4133165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.699",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් වයඹ",
+      "en": "Kokuvil North West",
+      "slug": "kokuvil-north-west-lk4133180"
+    },
+    "code": {
+      "id": "LK4133180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.701",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් ගිනිකොන",
+      "en": "Kokuvil South East",
+      "slug": "kokuvil-south-east-lk4133175"
+    },
+    "code": {
+      "id": "LK4133175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.69",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් නිරිත",
+      "en": "Kokuvil South West",
+      "slug": "kokuvil-south-west-lk4133195"
+    },
+    "code": {
+      "id": "LK4133195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.697",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොකුවිල් බටහිර",
+      "en": "Kokuvil West",
+      "slug": "kokuvil-west-lk4133185"
+    },
+    "code": {
+      "id": "LK4133185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.697",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් මධ්‍යම",
+      "en": "Kondavil Centre East",
+      "slug": "kondavil-centre-east-lk4133150"
+    },
+    "code": {
+      "id": "LK4133150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.709",
+      "lon": "80.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් මධ්‍යම",
+      "en": "Kondavil Centre West",
+      "slug": "kondavil-centre-west-lk4133145"
+    },
+    "code": {
+      "id": "LK4133145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.711",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් ඊසාන",
+      "en": "Kondavil North East",
+      "slug": "kondavil-north-east-lk4133155"
+    },
+    "code": {
+      "id": "LK4133155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.707",
+      "lon": "80.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් වයඹ",
+      "en": "Kondavil North West",
+      "slug": "kondavil-north-west-lk4133135"
+    },
+    "code": {
+      "id": "LK4133135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.713",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් ගිනිකො",
+      "en": "Kondavil South East",
+      "slug": "kondavil-south-east-lk4133160"
+    },
+    "code": {
+      "id": "LK4133160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.702",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝණ්ඩාවිල් නිරිත",
+      "en": "Kondavil South West",
+      "slug": "kondavil-south-west-lk4133140"
+    },
+    "code": {
+      "id": "LK4133140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.707",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලූර් උතුර",
+      "en": "Nallur North",
+      "slug": "nallur-north-lk4133090"
+    },
+    "code": {
+      "id": "LK4133090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.678",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලූර් රාජතානිය",
+      "en": "Nallur Rajathani",
+      "slug": "nallur-rajathani-lk4133095"
+    },
+    "code": {
+      "id": "LK4133095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.676",
+      "lon": "80.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලූර් දකුණ",
+      "en": "Nallur South",
+      "slug": "nallur-south-lk4133100"
+    },
+    "code": {
+      "id": "LK4133100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.671",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සංකිලියන් තෝප්පු",
+      "en": "Sangiliyan Thoppu",
+      "slug": "sangiliyan-thoppu-lk4133105"
+    },
+    "code": {
+      "id": "LK4133105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.674",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුනෙල්වේලි මධ්‍",
+      "en": "Thirunelvely Centre North",
+      "slug": "thirunelvely-centre-north-lk4133130"
+    },
+    "code": {
+      "id": "LK4133130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.692",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුනෙල්වේලි මධ්‍",
+      "en": "Thirunelvely Centre South",
+      "slug": "thirunelvely-centre-south-lk4133115"
+    },
+    "code": {
+      "id": "LK4133115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.685",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුනෙල්වේලි ඊසාන",
+      "en": "Thirunelvely North East",
+      "slug": "thirunelvely-north-east-lk4133125"
+    },
+    "code": {
+      "id": "LK4133125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.68",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුනෙල්වේලි ගිනි",
+      "en": "Thirunelvely South East",
+      "slug": "thirunelvely-south-east-lk4133120"
+    },
+    "code": {
+      "id": "LK4133120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.682",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුනෙල්වේලි බටහි",
+      "en": "Thirunelvely West",
+      "slug": "thirunelvely-west-lk4133110"
+    },
+    "code": {
+      "id": "LK4133110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.686",
+      "lon": "80.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නාර්පන්නයි ඊසා",
+      "en": "Vannarponnai N.E. (North)",
+      "slug": "vannarponnai-ne-north-lk4133060"
+    },
+    "code": {
+      "id": "LK4133060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.686",
+      "lon": "80.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීරාවියඩි",
+      "en": "Vannarponnai N.E. (South)",
+      "slug": "vannarponnai-ne-south-lk4133065"
+    },
+    "code": {
+      "id": "LK4133065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.677",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නාර්පන්නයි උතු",
+      "en": "Vannarponnai N.W. (North)",
+      "slug": "vannarponnai-nw-north-lk4133050"
+    },
+    "code": {
+      "id": "LK4133050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.689",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නාර්පන්නයි වයඹ",
+      "en": "Vannarponnai N.W. (West)",
+      "slug": "vannarponnai-nw-west-lk4133055"
+    },
+    "code": {
+      "id": "LK4133055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4133",
+      "level": 3,
+      "name": {
+        "local": "නල්ලූර්",
+        "en": "Nallur",
+        "slug": "nallur-lk4133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4133",
+        "level": 3,
+        "name": {
+          "local": "නල්ලූර්",
+          "en": "Nallur",
+          "slug": "nallur-lk4133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.691",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

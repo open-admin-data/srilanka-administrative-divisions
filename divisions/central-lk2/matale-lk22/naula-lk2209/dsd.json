@@ -1,0 +1,58 @@
+{
+  "id": "LK2209",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "නාඋල",
+    "en": "Naula",
+    "slug": "naula-lk2209"
+  },
+  "code": {
+    "id": "LK2209",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK22",
+    "level": 2,
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK22",
+      "level": 2,
+      "name": {
+        "local": "මාතලේ දිස්ත්‍රික්",
+        "en": "Matale",
+        "slug": "matale-lk22"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 52
+  },
+  "zip_codes": [
+    "21506"
+  ],
+  "geo": {
+    "lat": "7.701",
+    "lon": "80.695"
+  },
+  "metadata": {},
+  "source": {}
+}

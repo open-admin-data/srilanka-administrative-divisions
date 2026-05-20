@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "LK8109015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අග්ගලාඋල්පත",
+      "en": "Aggalaulpatha",
+      "slug": "aggalaulpatha-lk8109015"
+    },
+    "code": {
+      "id": "LK8109015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90017"
+    ],
+    "geo": {
+      "lat": "7.144",
+      "lon": "81.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුකඩුව",
+      "en": "Akurukaduwa",
+      "slug": "akurukaduwa-lk8109070"
+    },
+    "code": {
+      "id": "LK8109070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90014"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "81.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගොල්ල",
+      "en": "Balagolla",
+      "slug": "balagolla-lk8109010"
+    },
+    "code": {
+      "id": "LK8109010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90017"
+    ],
+    "geo": {
+      "lat": "7.169",
+      "lon": "81.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලලන්ද",
+      "en": "Ellanda",
+      "slug": "ellanda-lk8109055"
+    },
+    "code": {
+      "id": "LK8109055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90016"
+    ],
+    "geo": {
+      "lat": "7.102",
+      "lon": "81.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුකැටපිටිය",
+      "en": "Hunuketapitiya",
+      "slug": "hunuketapitiya-lk8109100"
+    },
+    "code": {
+      "id": "LK8109100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90014"
+    ],
+    "geo": {
+      "lat": "7.085",
+      "lon": "81.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුගහකඳුර",
+      "en": "Kalugahakandura",
+      "slug": "kalugahakandura-lk8109060"
+    },
+    "code": {
+      "id": "LK8109060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90546"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "81.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරමැටිය",
+      "en": "Karametiya",
+      "slug": "karametiya-lk8109005"
+    },
+    "code": {
+      "id": "LK8109005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90722"
+    ],
+    "geo": {
+      "lat": "7.196",
+      "lon": "81.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරඳගහමඩ",
+      "en": "Karandagahamada",
+      "slug": "karandagahamada-lk8109020"
+    },
+    "code": {
+      "id": "LK8109020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90017"
+    ],
+    "geo": {
+      "lat": "7.15",
+      "lon": "81.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටවත්ත",
+      "en": "Ketawatta",
+      "slug": "ketawatta-lk8109090"
+    },
+    "code": {
+      "id": "LK8109090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90016"
+    ],
+    "geo": {
+      "lat": "7.099",
+      "lon": "81.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහාන",
+      "en": "Kohana",
+      "slug": "kohana-lk8109085"
+    },
+    "code": {
+      "id": "LK8109085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90014"
+    ],
+    "geo": {
+      "lat": "7.103",
+      "lon": "81.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝමාරික",
+      "en": "Komarika",
+      "slug": "komarika-lk8109065"
+    },
+    "code": {
+      "id": "LK8109065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90546"
+    ],
+    "geo": {
+      "lat": "7.121",
+      "lon": "81.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහකිවුල",
+      "en": "Meegahakivula",
+      "slug": "meegahakivula-lk8109075"
+    },
+    "code": {
+      "id": "LK8109075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90017"
+    ],
+    "geo": {
+      "lat": "7.136",
+      "lon": "81.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරහෙල",
+      "en": "Morahela",
+      "slug": "morahela-lk8109095"
+    },
+    "code": {
+      "id": "LK8109095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90542"
+    ],
+    "geo": {
+      "lat": "7.08",
+      "lon": "81.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටමාරුව",
+      "en": "Pitamaruwa",
+      "slug": "pitamaruwa-lk8109045"
+    },
+    "code": {
+      "id": "LK8109045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90544"
+    ],
+    "geo": {
+      "lat": "7.108",
+      "lon": "81.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගහඅරාව",
+      "en": "Polgaha Arawa",
+      "slug": "polgaha-arawa-lk8109025"
+    },
+    "code": {
+      "id": "LK8109025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90546"
+    ],
+    "geo": {
+      "lat": "7.147",
+      "lon": "81.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත",
+      "en": "Polwatta",
+      "slug": "polwatta-lk8109030"
+    },
+    "code": {
+      "id": "LK8109030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90546"
+    ],
+    "geo": {
+      "lat": "7.136",
+      "lon": "81.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොබේරිය",
+      "en": "Roberiya",
+      "slug": "roberiya-lk8109040"
+    },
+    "code": {
+      "id": "LK8109040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90544"
+    ],
+    "geo": {
+      "lat": "7.131",
+      "lon": "81.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්දෙන",
+      "en": "Thaldena",
+      "slug": "thaldena-lk8109080"
+    },
+    "code": {
+      "id": "LK8109080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90014"
+    ],
+    "geo": {
+      "lat": "7.104",
+      "lon": "81.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටගොම්මන",
+      "en": "Watagommana",
+      "slug": "watagommana-lk8109035"
+    },
+    "code": {
+      "id": "LK8109035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90544"
+    ],
+    "geo": {
+      "lat": "7.13",
+      "lon": "81.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8109050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවේතැන්න",
+      "en": "Wewathenna",
+      "slug": "wewathenna-lk8109050"
+    },
+    "code": {
+      "id": "LK8109050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8109",
+      "level": 3,
+      "name": {
+        "local": "මීගහකිවුල",
+        "en": "Meegahakiula",
+        "slug": "meegahakiula-lk8109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8109",
+        "level": 3,
+        "name": {
+          "local": "මීගහකිවුල",
+          "en": "Meegahakiula",
+          "slug": "meegahakiula-lk8109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90544"
+    ],
+    "geo": {
+      "lat": "7.106",
+      "lon": "81.121"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

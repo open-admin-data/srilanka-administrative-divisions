@@ -1,0 +1,3447 @@
+[
+  {
+    "id": "LK3325155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අගලබඩ",
+      "en": "Agalabada",
+      "slug": "agalabada-lk3325155"
+    },
+    "code": {
+      "id": "LK3325155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.191",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටගස්ස",
+      "en": "Batagassa",
+      "slug": "batagassa-lk3325100"
+    },
+    "code": {
+      "id": "LK3325100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.205",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝවල උතුර",
+      "en": "Bowala North",
+      "slug": "bowala-north-lk3325085"
+    },
+    "code": {
+      "id": "LK3325085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.202",
+      "lon": "80.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝවල දකුණ",
+      "en": "Bowala South",
+      "slug": "bowala-south-lk3325160"
+    },
+    "code": {
+      "id": "LK3325160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.196",
+      "lon": "80.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝවල බටහිර",
+      "en": "Bowala West",
+      "slug": "bowala-west-lk3325090"
+    },
+    "code": {
+      "id": "LK3325090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.194",
+      "lon": "80.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දලුවක්ගොඩ",
+      "en": "Daluwakgoda",
+      "slug": "daluwakgoda-lk3325265"
+    },
+    "code": {
+      "id": "LK3325265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82416"
+    ],
+    "geo": {
+      "lat": "6.132",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිගහහේන",
+      "en": "Dehigahahena",
+      "slug": "dehigahahena-lk3325120"
+    },
+    "code": {
+      "id": "LK3325120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.206",
+      "lon": "80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩබැද්ද",
+      "en": "Egodabedda",
+      "slug": "egodabedda-lk3325145"
+    },
+    "code": {
+      "id": "LK3325145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.195",
+      "lon": "80.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇත්පිටිය",
+      "en": "Ethpitiya",
+      "slug": "ethpitiya-lk3325190"
+    },
+    "code": {
+      "id": "LK3325190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.179",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටිය නැගෙනහිර",
+      "en": "Galahitiya East",
+      "slug": "galahitiya-east-lk3325235"
+    },
+    "code": {
+      "id": "LK3325235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82462"
+    ],
+    "geo": {
+      "lat": "6.157",
+      "lon": "80.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටිය උතුර",
+      "en": "Galahitiya North",
+      "slug": "galahitiya-north-lk3325175"
+    },
+    "code": {
+      "id": "LK3325175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82462"
+    ],
+    "geo": {
+      "lat": "6.18",
+      "lon": "80.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටිය දකුණ",
+      "en": "Galahitiya South",
+      "slug": "galahitiya-south-lk3325230"
+    },
+    "code": {
+      "id": "LK3325230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82462"
+    ],
+    "geo": {
+      "lat": "6.17",
+      "lon": "80.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්වාඩිය",
+      "en": "Galwadiya",
+      "slug": "galwadiya-lk3325060"
+    },
+    "code": {
+      "id": "LK3325060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.229",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හග්ගිතකන්ද උතුර",
+      "en": "Haggitha Kanda North",
+      "slug": "haggitha-kanda-north-lk3325025"
+    },
+    "code": {
+      "id": "LK3325025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.222",
+      "lon": "80.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳුගල",
+      "en": "Handugala",
+      "slug": "handugala-lk3325135"
+    },
+    "code": {
+      "id": "LK3325135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.19",
+      "lon": "80.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරේවෙල",
+      "en": "Horewela",
+      "slug": "horewela-lk3325200"
+    },
+    "code": {
+      "id": "LK3325200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.184",
+      "lon": "80.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජූලම්පිටිය",
+      "en": "Julampitiya",
+      "slug": "julampitiya-lk3325070"
+    },
+    "code": {
+      "id": "LK3325070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.226",
+      "lon": "80.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැබැල්ලකැටිය",
+      "en": "Kebellaketiya",
+      "slug": "kebellaketiya-lk3325140"
+    },
+    "code": {
+      "id": "LK3325140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.185",
+      "lon": "80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකිරිඕබඩ",
+      "en": "Kekiriobada",
+      "slug": "kekiriobada-lk3325150"
+    },
+    "code": {
+      "id": "LK3325150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.192",
+      "lon": "80.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෑරදෙනිය",
+      "en": "Keredeniya",
+      "slug": "keredeniya-lk3325020"
+    },
+    "code": {
+      "id": "LK3325020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.229",
+      "lon": "80.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහොලාන",
+      "en": "Koholana",
+      "slug": "koholana-lk3325240"
+    },
+    "code": {
+      "id": "LK3325240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝංකරහේන",
+      "en": "Konkarahena",
+      "slug": "konkarahena-lk3325030"
+    },
+    "code": {
+      "id": "LK3325030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.231",
+      "lon": "80.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාපිටකන්ද",
+      "en": "Mapitakanda",
+      "slug": "mapitakanda-lk3325035"
+    },
+    "code": {
+      "id": "LK3325035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.212",
+      "lon": "80.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මතුවකන්ද",
+      "en": "Mathuwakanda",
+      "slug": "mathuwakanda-lk3325130"
+    },
+    "code": {
+      "id": "LK3325130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.193",
+      "lon": "80.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම්ගොඩ",
+      "en": "Medagamgoda",
+      "slug": "medagamgoda-lk3325210"
+    },
+    "code": {
+      "id": "LK3325210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.173",
+      "lon": "80.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතවෙල ඉහළ",
+      "en": "Muruthawela Ihala",
+      "slug": "muruthawela-ihala-lk3325165"
+    },
+    "code": {
+      "id": "LK3325165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.191",
+      "lon": "80.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතවෙල පහළ",
+      "en": "Muruthawela Pahala",
+      "slug": "muruthawela-pahala-lk3325170"
+    },
+    "code": {
+      "id": "LK3325170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.192",
+      "lon": "80.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නමනැලිය",
+      "en": "Namaneliya",
+      "slug": "namaneliya-lk3325045"
+    },
+    "code": {
+      "id": "LK3325045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.211",
+      "lon": "80.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕමාර නැගෙනහිර",
+      "en": "Omara East",
+      "slug": "omara-east-lk3325180"
+    },
+    "code": {
+      "id": "LK3325180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82462"
+    ],
+    "geo": {
+      "lat": "6.178",
+      "lon": "80.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕමාර බටහිර",
+      "en": "Omara West",
+      "slug": "omara-west-lk3325185"
+    },
+    "code": {
+      "id": "LK3325185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.176",
+      "lon": "80.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළඕබඩ",
+      "en": "Pahala Obada",
+      "slug": "pahala-obada-lk3325080"
+    },
+    "code": {
+      "id": "LK3325080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.205",
+      "lon": "80.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළවත්ත",
+      "en": "Pahalawatta",
+      "slug": "pahalawatta-lk3325105"
+    },
+    "code": {
+      "id": "LK3325105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.212",
+      "lon": "80.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලෙජූලම්පිටිය",
+      "en": "Palle Julampitiya",
+      "slug": "palle-julampitiya-lk3325075"
+    },
+    "code": {
+      "id": "LK3325075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.219",
+      "lon": "80.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාතේගම",
+      "en": "Pathegama",
+      "slug": "pathegama-lk3325110"
+    },
+    "code": {
+      "id": "LK3325110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.207",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිස්සුබැද්ද",
+      "en": "Pissubedda",
+      "slug": "pissubedda-lk3325205"
+    },
+    "code": {
+      "id": "LK3325205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.178",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රඳනිආර",
+      "en": "Radani Ara",
+      "slug": "radani-ara-lk3325040"
+    },
+    "code": {
+      "id": "LK3325040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.204",
+      "lon": "80.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රම්මල",
+      "en": "Rammala",
+      "slug": "rammala-lk3325005"
+    },
+    "code": {
+      "id": "LK3325005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81612"
+    ],
+    "geo": {
+      "lat": "6.248",
+      "lon": "80.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුතන්ත්‍රිකන්ද",
+      "en": "Saputhanthirikanda",
+      "slug": "saputhanthirikanda-lk3325010"
+    },
+    "code": {
+      "id": "LK3325010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81615"
+    ],
+    "geo": {
+      "lat": "6.236",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලපත්කන්ද",
+      "en": "Thalapathkanda",
+      "slug": "thalapathkanda-lk3325115"
+    },
+    "code": {
+      "id": "LK3325115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.219",
+      "lon": "80.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩජූලම්පිටිය",
+      "en": "Uda Julampitiya",
+      "slug": "uda-julampitiya-lk3325065"
+    },
+    "code": {
+      "id": "LK3325065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.235",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩහගොඩ",
+      "en": "Udahagoda",
+      "slug": "udahagoda-lk3325050"
+    },
+    "code": {
+      "id": "LK3325050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.215",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදිපොල",
+      "en": "Veedipola",
+      "slug": "veedipola-lk3325125"
+    },
+    "code": {
+      "id": "LK3325125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81326"
+    ],
+    "geo": {
+      "lat": "6.202",
+      "lon": "80.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල නැගෙනහි",
+      "en": "Walasmulla East",
+      "slug": "walasmulla-east-lk3325245"
+    },
+    "code": {
+      "id": "LK3325245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.154",
+      "lon": "80.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල ඉහළ",
+      "en": "Walasmulla Ihala",
+      "slug": "walasmulla-ihala-lk3325220"
+    },
+    "code": {
+      "id": "LK3325220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල උතුර",
+      "en": "Walasmulla North",
+      "slug": "walasmulla-north-lk3325250"
+    },
+    "code": {
+      "id": "LK3325250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල පහළ",
+      "en": "Walasmulla Pahala",
+      "slug": "walasmulla-pahala-lk3325225"
+    },
+    "code": {
+      "id": "LK3325225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල දකුණ",
+      "en": "Walasmulla South",
+      "slug": "walasmulla-south-lk3325260"
+    },
+    "code": {
+      "id": "LK3325260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.151",
+      "lon": "80.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්මුල්ල බටහිර",
+      "en": "Walasmulla West",
+      "slug": "walasmulla-west-lk3325255"
+    },
+    "code": {
+      "id": "LK3325255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.155",
+      "lon": "80.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාපිටිය",
+      "en": "Warapitiya",
+      "slug": "warapitiya-lk3325015"
+    },
+    "code": {
+      "id": "LK3325015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.22",
+      "lon": "80.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තෙහේන්ගොඩ",
+      "en": "Wattehengoda",
+      "slug": "wattehengoda-lk3325195"
+    },
+    "code": {
+      "id": "LK3325195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.184",
+      "lon": "80.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදිකන්ද",
+      "en": "Weedikanda",
+      "slug": "weedikanda-lk3325055"
+    },
+    "code": {
+      "id": "LK3325055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82252"
+    ],
+    "geo": {
+      "lat": "6.218",
+      "lon": "80.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙළඳගොඩ",
+      "en": "Welandagoda",
+      "slug": "welandagoda-lk3325095"
+    },
+    "code": {
+      "id": "LK3325095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.204",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහල්මුල්ල",
+      "en": "Yahalmulla",
+      "slug": "yahalmulla-lk3325215"
+    },
+    "code": {
+      "id": "LK3325215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3325",
+      "level": 3,
+      "name": {
+        "local": "වලස්මුල්ල",
+        "en": "Walasmulla",
+        "slug": "walasmulla-lk3325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3325",
+        "level": 3,
+        "name": {
+          "local": "වලස්මුල්ල",
+          "en": "Walasmulla",
+          "slug": "walasmulla-lk3325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.675"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

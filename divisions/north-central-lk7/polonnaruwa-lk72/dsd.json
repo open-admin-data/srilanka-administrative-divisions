@@ -1,0 +1,408 @@
+[
+  {
+    "id": "LK7212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දිඹුලාගල",
+      "en": "Dimbulagala",
+      "slug": "dimbulagala-lk7212"
+    },
+    "code": {
+      "id": "LK7212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 56
+    },
+    "zip_codes": [
+      "51002"
+    ],
+    "geo": {
+      "lat": "7.81",
+      "lon": "81.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇලහැර",
+      "en": "Elahera",
+      "slug": "elahera-lk7218"
+    },
+    "code": {
+      "id": "LK7218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "51244"
+    ],
+    "geo": {
+      "lat": "7.829",
+      "lon": "80.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හිඟුරක්ගොඩ",
+      "en": "Higurakgoda",
+      "slug": "higurakgoda-lk7203"
+    },
+    "code": {
+      "id": "LK7203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 53
+    },
+    "zip_codes": [
+      "51410"
+    ],
+    "geo": {
+      "lat": "8.143",
+      "lon": "80.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ලංකාපුර",
+      "en": "Lankapura",
+      "slug": "lankapura-lk7209"
+    },
+    "code": {
+      "id": "LK7209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "51042"
+    ],
+    "geo": {
+      "lat": "8.062",
+      "lon": "81.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මැදිරිගිරිය",
+      "en": "Medirigiriya",
+      "slug": "medirigiriya-lk7206"
+    },
+    "code": {
+      "id": "LK7206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 45
+    },
+    "zip_codes": [
+      "31304"
+    ],
+    "geo": {
+      "lat": "8.193",
+      "lon": "81.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තමන්කඩුව",
+      "en": "Thamankaduwa",
+      "slug": "thamankaduwa-lk7215"
+    },
+    "code": {
+      "id": "LK7215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 55
+    },
+    "zip_codes": [
+      "51000"
+    ],
+    "geo": {
+      "lat": "7.868",
+      "lon": "80.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7210",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිකන්ද",
+      "en": "Welikanda",
+      "slug": "welikanda-lk7210"
+    },
+    "code": {
+      "id": "LK7210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK72",
+        "level": 2,
+        "name": {
+          "local": "පොළොන්නරුව දිස්ත්",
+          "en": "Polonnaruwa",
+          "slug": "polonnaruwa-lk72"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "51070"
+    ],
+    "geo": {
+      "lat": "8.06",
+      "lon": "81.228"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

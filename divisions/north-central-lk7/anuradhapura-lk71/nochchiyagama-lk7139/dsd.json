@@ -1,0 +1,58 @@
+{
+  "id": "LK7139",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "නොච්චියාගම",
+    "en": "Nochchiyagama",
+    "slug": "nochchiyagama-lk7139"
+  },
+  "code": {
+    "id": "LK7139",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK71",
+    "level": 2,
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 36
+  },
+  "zip_codes": [
+    "50200"
+  ],
+  "geo": {
+    "lat": "8.351",
+    "lon": "80.118"
+  },
+  "metadata": {},
+  "source": {}
+}

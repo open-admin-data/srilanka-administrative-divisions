@@ -1,0 +1,58 @@
+{
+  "id": "LK7212",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දිඹුලාගල",
+    "en": "Dimbulagala",
+    "slug": "dimbulagala-lk7212"
+  },
+  "code": {
+    "id": "LK7212",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK72",
+    "level": 2,
+    "name": {
+      "local": "පොළොන්නරුව දිස්ත්",
+      "en": "Polonnaruwa",
+      "slug": "polonnaruwa-lk72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 56
+  },
+  "zip_codes": [
+    "51002"
+  ],
+  "geo": {
+    "lat": "7.81",
+    "lon": "81.105"
+  },
+  "metadata": {},
+  "source": {}
+}

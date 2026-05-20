@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "LK8112030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බදුළුඔය නැගෙනහිර",
+      "en": "Baduluoya East",
+      "slug": "baduluoya-east-lk8112030"
+    },
+    "code": {
+      "id": "LK8112030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.156",
+      "lon": "81.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බදුළුඔය බටහිර",
+      "en": "Baduluoya West",
+      "slug": "baduluoya-west-lk8112010"
+    },
+    "code": {
+      "id": "LK8112010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20986"
+    ],
+    "geo": {
+      "lat": "7.189",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරාමඩ",
+      "en": "Beramada",
+      "slug": "beramada-lk8112095"
+    },
+    "code": {
+      "id": "LK8112095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90066"
+    ],
+    "geo": {
+      "lat": "7.056",
+      "lon": "80.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගහකුඹුර",
+      "en": "Bogahakumbura",
+      "slug": "bogahakumbura-lk8112090"
+    },
+    "code": {
+      "id": "LK8112090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.08",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොකන්ඔරුව",
+      "en": "Bokanoruwa",
+      "slug": "bokanoruwa-lk8112125"
+    },
+    "code": {
+      "id": "LK8112125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90065"
+    ],
+    "geo": {
+      "lat": "7.042",
+      "lon": "80.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපිටිය",
+      "en": "Bopitiya",
+      "slug": "bopitiya-lk8112085"
+    },
+    "code": {
+      "id": "LK8112085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.079",
+      "lon": "80.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්කුඹුර",
+      "en": "Dikkumbura",
+      "slug": "dikkumbura-lk8112075"
+    },
+    "code": {
+      "id": "LK8112075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලඋඩ",
+      "en": "Galauda",
+      "slug": "galauda-lk8112120"
+    },
+    "code": {
+      "id": "LK8112120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90065"
+    ],
+    "geo": {
+      "lat": "7.037",
+      "lon": "80.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝඩුන්න",
+      "en": "Godunna",
+      "slug": "godunna-lk8112100"
+    },
+    "code": {
+      "id": "LK8112100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "80.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාපත්ගමුව",
+      "en": "Hapathgamuwa",
+      "slug": "hapathgamuwa-lk8112080"
+    },
+    "code": {
+      "id": "LK8112080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.075",
+      "lon": "80.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැවන්දාන",
+      "en": "Hevandana",
+      "slug": "hevandana-lk8112020"
+    },
+    "code": {
+      "id": "LK8112020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20986"
+    ],
+    "geo": {
+      "lat": "7.206",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දකැපූඋල්පත",
+      "en": "Kandakepoo Ulpotha",
+      "slug": "kandakepoo-ulpotha-lk8112015"
+    },
+    "code": {
+      "id": "LK8112015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20986"
+    ],
+    "geo": {
+      "lat": "7.202",
+      "lon": "81.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දකැටිය",
+      "en": "Kandaketiya",
+      "slug": "kandaketiya-lk8112035"
+    },
+    "code": {
+      "id": "LK8112035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.169",
+      "lon": "81.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිවෙහෙර",
+      "en": "Kirivehera",
+      "slug": "kirivehera-lk8112050"
+    },
+    "code": {
+      "id": "LK8112050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.152",
+      "lon": "81.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිවුලේගෙදර",
+      "en": "Kivulegedara",
+      "slug": "kivulegedara-lk8112045"
+    },
+    "code": {
+      "id": "LK8112045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.152",
+      "lon": "80.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහකැලේ",
+      "en": "Mahakele",
+      "slug": "mahakele-lk8112005"
+    },
+    "code": {
+      "id": "LK8112005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20983"
+    ],
+    "geo": {
+      "lat": "7.196",
+      "lon": "80.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහතැන්න",
+      "en": "Mahathenna",
+      "slug": "mahathenna-lk8112025"
+    },
+    "code": {
+      "id": "LK8112025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.183",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලියද්ද",
+      "en": "Maliyadda",
+      "slug": "maliyadda-lk8112060"
+    },
+    "code": {
+      "id": "LK8112060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90020"
+    ],
+    "geo": {
+      "lat": "7.11",
+      "lon": "81.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුඩගමුව",
+      "en": "Mudagamuwa",
+      "slug": "mudagamuwa-lk8112070"
+    },
+    "code": {
+      "id": "LK8112070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90020"
+    ],
+    "geo": {
+      "lat": "7.118",
+      "lon": "80.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගල",
+      "en": "Narangala",
+      "slug": "narangala-lk8112130"
+    },
+    "code": {
+      "id": "LK8112130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90061"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "80.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේවෙල",
+      "en": "Pallewela",
+      "slug": "pallewela-lk8112065"
+    },
+    "code": {
+      "id": "LK8112065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.129",
+      "lon": "80.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලාකුඹුර",
+      "en": "Thalakumbura",
+      "slug": "thalakumbura-lk8112115"
+    },
+    "code": {
+      "id": "LK8112115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90065"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "80.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තැටිල්ල",
+      "en": "Thetilla",
+      "slug": "thetilla-lk8112110"
+    },
+    "code": {
+      "id": "LK8112110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90066"
+    ],
+    "geo": {
+      "lat": "7.05",
+      "lon": "80.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාසනාගම",
+      "en": "Wasanagama",
+      "slug": "wasanagama-lk8112105"
+    },
+    "code": {
+      "id": "LK8112105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90067"
+    ],
+    "geo": {
+      "lat": "7.069",
+      "lon": "80.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙලඔය",
+      "en": "Welaoya",
+      "slug": "welaoya-lk8112040"
+    },
+    "code": {
+      "id": "LK8112040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20965"
+    ],
+    "geo": {
+      "lat": "7.174",
+      "lon": "80.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8112055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවතැන්න",
+      "en": "Wewathenna",
+      "slug": "wewathenna-lk8112055"
+    },
+    "code": {
+      "id": "LK8112055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8112",
+      "level": 3,
+      "name": {
+        "local": "කන්දෙකැටිය",
+        "en": "Kandeketiya",
+        "slug": "kandeketiya-lk8112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8112",
+        "level": 3,
+        "name": {
+          "local": "කන්දෙකැටිය",
+          "en": "Kandeketiya",
+          "slug": "kandeketiya-lk8112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90020"
+    ],
+    "geo": {
+      "lat": "7.129",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

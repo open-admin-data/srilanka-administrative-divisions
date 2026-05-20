@@ -1,0 +1,31 @@
+{
+  "id": "LK4",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "උතුරු පළාත",
+    "en": "Northern",
+    "slug": "northern-lk4"
+  },
+  "code": {
+    "id": "LK4",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "gnd": 921,
+    "dsd": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.18",
+    "lon": "80.481"
+  },
+  "metadata": {},
+  "source": {}
+}

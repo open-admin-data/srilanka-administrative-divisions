@@ -1,0 +1,50 @@
+{
+  "id": "LK12",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "ගම්පහ දිස්ත්‍රික්",
+    "en": "Gampaha",
+    "slug": "gampaha-lk12"
+  },
+  "code": {
+    "id": "LK12",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK1",
+    "level": 1,
+    "name": {
+      "local": "බස්නාහිර පළාත",
+      "en": "Western",
+      "slug": "western-lk1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 13,
+    "gnd": 1177
+  },
+  "zip_codes": [
+    "11040"
+  ],
+  "geo": {
+    "lat": "7.119",
+    "lon": "80.021"
+  },
+  "metadata": {},
+  "source": {}
+}

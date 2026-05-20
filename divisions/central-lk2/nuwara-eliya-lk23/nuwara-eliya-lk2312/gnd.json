@@ -1,0 +1,2472 @@
+[
+  {
+    "id": "LK2312305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹේවෙල",
+      "en": "Ambewela",
+      "slug": "ambewela-lk2312305"
+    },
+    "code": {
+      "id": "LK2312305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22212"
+    ],
+    "geo": {
+      "lat": "6.887",
+      "lon": "80.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරකැලේ",
+      "en": "Bambarakele",
+      "slug": "bambarakele-lk2312065"
+    },
+    "code": {
+      "id": "LK2312065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.992",
+      "lon": "80.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බංගලාහත",
+      "en": "Bangalahatha",
+      "slug": "bangalahatha-lk2312030"
+    },
+    "code": {
+      "id": "LK2312030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22090"
+    ],
+    "geo": {
+      "lat": "6.956",
+      "lon": "80.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුළුඇල",
+      "en": "Bulu Ela",
+      "slug": "bulu-ela-lk2312185"
+    },
+    "code": {
+      "id": "LK2312185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.959",
+      "lon": "80.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොන්කෝඩියා",
+      "en": "Concordia",
+      "slug": "concordia-lk2312045"
+    },
+    "code": {
+      "id": "LK2312045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "6.997",
+      "lon": "80.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පාලම",
+      "en": "Galpalama",
+      "slug": "galpalama-lk2312190"
+    },
+    "code": {
+      "id": "LK2312190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "6.976",
+      "lon": "80.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරඩිහෙල",
+      "en": "Goredihela",
+      "slug": "goredihela-lk2312210"
+    },
+    "code": {
+      "id": "LK2312210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.931",
+      "lon": "80.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාවාඑළිය නැගෙනහිර",
+      "en": "Hawaeliya East",
+      "slug": "hawaeliya-east-lk2312060"
+    },
+    "code": {
+      "id": "LK2312060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.978",
+      "lon": "80.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාවාඑළිය උතුර",
+      "en": "Hawaeliya North",
+      "slug": "hawaeliya-north-lk2312175"
+    },
+    "code": {
+      "id": "LK2312175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.986",
+      "lon": "80.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාවාඑළිය බටහිර",
+      "en": "Hawaeliya West",
+      "slug": "hawaeliya-west-lk2312180"
+    },
+    "code": {
+      "id": "LK2312180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.987",
+      "lon": "80.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයලංකා",
+      "en": "Jayalanka",
+      "slug": "jayalanka-lk2312195"
+    },
+    "code": {
+      "id": "LK2312195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "7.009",
+      "lon": "80.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලාපුර",
+      "en": "Kalapura",
+      "slug": "kalapura-lk2312080"
+    },
+    "code": {
+      "id": "LK2312080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "80.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුකැලේ",
+      "en": "Kalukele",
+      "slug": "kalukele-lk2312230"
+    },
+    "code": {
+      "id": "LK2312230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.951",
+      "lon": "80.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳපොල",
+      "en": "Kandapola",
+      "slug": "kandapola-lk2312050"
+    },
+    "code": {
+      "id": "LK2312050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "80.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳපොල මධ්‍යම",
+      "en": "Kandapola Central",
+      "slug": "kandapola-central-lk2312055"
+    },
+    "code": {
+      "id": "LK2312055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "6.99",
+      "lon": "80.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳපොල නැගෙනහිර",
+      "en": "Kandapola East",
+      "slug": "kandapola-east-lk2312200"
+    },
+    "code": {
+      "id": "LK2312200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90226"
+    ],
+    "geo": {
+      "lat": "6.973",
+      "lon": "80.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලේගාල",
+      "en": "Kelegala",
+      "slug": "kelegala-lk2312225"
+    },
+    "code": {
+      "id": "LK2312225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.956",
+      "lon": "80.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටිය",
+      "en": "Kirimetiya",
+      "slug": "kirimetiya-lk2312250"
+    },
+    "code": {
+      "id": "LK2312250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22090"
+    ],
+    "geo": {
+      "lat": "6.921",
+      "lon": "80.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගස්තොට",
+      "en": "Magasthota",
+      "slug": "magasthota-lk2312235"
+    },
+    "code": {
+      "id": "LK2312235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "80.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගොඩ",
+      "en": "Magoda",
+      "slug": "magoda-lk2312290"
+    },
+    "code": {
+      "id": "LK2312290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.927",
+      "lon": "80.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීපිළිමාන",
+      "en": "Meepilimana",
+      "slug": "meepilimana-lk2312300"
+    },
+    "code": {
+      "id": "LK2312300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90362"
+    ],
+    "geo": {
+      "lat": "6.924",
+      "lon": "80.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිහිඳුපුර",
+      "en": "Mihindupura",
+      "slug": "mihindupura-lk2312295"
+    },
+    "code": {
+      "id": "LK2312295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.935",
+      "lon": "80.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නානුඔය",
+      "en": "Nanuoya",
+      "slug": "nanuoya-lk2312155"
+    },
+    "code": {
+      "id": "LK2312155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.934",
+      "lon": "80.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුවරඑළිය මධ්‍යම",
+      "en": "Nuwara Eliya Central",
+      "slug": "nuwara-eliya-central-lk2312170"
+    },
+    "code": {
+      "id": "LK2312170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "80.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුවරඑළිය",
+      "en": "Nuwaraeliya",
+      "slug": "nuwaraeliya-lk2312165"
+    },
+    "code": {
+      "id": "LK2312165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.981",
+      "lon": "80.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නුවරඑළිය බටහිර",
+      "en": "Nuwaraeliya West",
+      "slug": "nuwaraeliya-west-lk2312070"
+    },
+    "code": {
+      "id": "LK2312070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.964",
+      "lon": "80.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාක්",
+      "en": "Park",
+      "slug": "park-lk2312040"
+    },
+    "code": {
+      "id": "LK2312040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22220"
+    ],
+    "geo": {
+      "lat": "7.002",
+      "lon": "80.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිපොල",
+      "en": "Pattipola",
+      "slug": "pattipola-lk2312310"
+    },
+    "code": {
+      "id": "LK2312310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90168"
+    ],
+    "geo": {
+      "lat": "6.828",
+      "lon": "80.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පීඩෘ",
+      "en": "Pedro",
+      "slug": "pedro-lk2312205"
+    },
+    "code": {
+      "id": "LK2312205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.978",
+      "lon": "80.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරකුම්පුර",
+      "en": "Perakumpura",
+      "slug": "perakumpura-lk2312245"
+    },
+    "code": {
+      "id": "LK2312245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.914",
+      "lon": "80.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්නගිරිය",
+      "en": "Rathnagiriya",
+      "slug": "rathnagiriya-lk2312140"
+    },
+    "code": {
+      "id": "LK2312140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22090"
+    ],
+    "geo": {
+      "lat": "6.932",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රුවන්එළිය",
+      "en": "Ruwaneliya",
+      "slug": "ruwaneliya-lk2312240"
+    },
+    "code": {
+      "id": "LK2312240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "80.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සඳතැන්න",
+      "en": "Sandathenna",
+      "slug": "sandathenna-lk2312220"
+    },
+    "code": {
+      "id": "LK2312220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "80.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීතාඑළිය",
+      "en": "Seethaeliya",
+      "slug": "seethaeliya-lk2312215"
+    },
+    "code": {
+      "id": "LK2312215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.942",
+      "lon": "80.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ශාන්තිපුර",
+      "en": "Shanthipura",
+      "slug": "shanthipura-lk2312075"
+    },
+    "code": {
+      "id": "LK2312075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22120"
+    ],
+    "geo": {
+      "lat": "6.982",
+      "lon": "80.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමර්සෙට්",
+      "en": "Summerset",
+      "slug": "summerset-lk2312150"
+    },
+    "code": {
+      "id": "LK2312150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22090"
+    ],
+    "geo": {
+      "lat": "6.937",
+      "lon": "80.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ටොප්පාස්",
+      "en": "Toppass",
+      "slug": "toppass-lk2312035"
+    },
+    "code": {
+      "id": "LK2312035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "7.001",
+      "lon": "80.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වින්ඩිකෝනර්",
+      "en": "Windicorner",
+      "slug": "windicorner-lk2312160"
+    },
+    "code": {
+      "id": "LK2312160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2312",
+      "level": 3,
+      "name": {
+        "local": "නුවර එළිය",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2312",
+        "level": 3,
+        "name": {
+          "local": "නුවර එළිය",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22200"
+    ],
+    "geo": {
+      "lat": "6.945",
+      "lon": "80.77"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

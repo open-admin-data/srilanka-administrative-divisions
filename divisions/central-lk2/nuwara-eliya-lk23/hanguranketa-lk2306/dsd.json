@@ -1,0 +1,58 @@
+{
+  "id": "LK2306",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "හගුරන්කේත",
+    "en": "Hanguranketa",
+    "slug": "hanguranketa-lk2306"
+  },
+  "code": {
+    "id": "LK2306",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK23",
+    "level": 2,
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 79
+  },
+  "zip_codes": [
+    "20722"
+  ],
+  "geo": {
+    "lat": "7.175",
+    "lon": "80.791"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "LK6212040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුවැව",
+      "en": "Amunuwewa",
+      "slug": "amunuwewa-lk6212040"
+    },
+    "code": {
+      "id": "LK6212040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.981",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෙදරවැව",
+      "en": "Gedarawewa",
+      "slug": "gedarawewa-lk6212075"
+    },
+    "code": {
+      "id": "LK6212075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "7.984",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඟිනිමිටිය නැගෙනහ",
+      "en": "Inginimitiya East",
+      "slug": "inginimitiya-east-lk6212085"
+    },
+    "code": {
+      "id": "LK6212085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61514"
+    ],
+    "geo": {
+      "lat": "7.952",
+      "lon": "80.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඟිනිමිටිය බටහිර",
+      "en": "Inginimitiya West",
+      "slug": "inginimitiya-west-lk6212090"
+    },
+    "code": {
+      "id": "LK6212090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61514"
+    ],
+    "geo": {
+      "lat": "7.963",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලේවැව",
+      "en": "Kelewewa",
+      "slug": "kelewewa-lk6212055"
+    },
+    "code": {
+      "id": "LK6212055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.969",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටියාව",
+      "en": "Kirimetiyawa",
+      "slug": "kirimetiyawa-lk6212020"
+    },
+    "code": {
+      "id": "LK6212020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "8.012",
+      "lon": "80.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්කඩවල",
+      "en": "Konkadawala",
+      "slug": "konkadawala-lk6212095"
+    },
+    "code": {
+      "id": "LK6212095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61514"
+    ],
+    "geo": {
+      "lat": "7.967",
+      "lon": "80.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුළුවැව",
+      "en": "Kuruluwewa",
+      "slug": "kuruluwewa-lk6212045"
+    },
+    "code": {
+      "id": "LK6212045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.983",
+      "lon": "80.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහඅන්දරවැව",
+      "en": "Maha Andarawewa",
+      "slug": "maha-andarawewa-lk6212015"
+    },
+    "code": {
+      "id": "LK6212015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "8.009",
+      "lon": "80.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහමැද්දෑව",
+      "en": "Mahameddewa",
+      "slug": "mahameddewa-lk6212005"
+    },
+    "code": {
+      "id": "LK6212005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61516"
+    ],
+    "geo": {
+      "lat": "8.056",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මියැල්ලෑව",
+      "en": "Miyellewa",
+      "slug": "miyellewa-lk6212025"
+    },
+    "code": {
+      "id": "LK6212025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "8.017",
+      "lon": "80.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගහවැව",
+      "en": "Moragahawewa",
+      "slug": "moragahawewa-lk6212010"
+    },
+    "code": {
+      "id": "LK6212010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "8.05",
+      "lon": "80.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලේගම",
+      "en": "Mullegama",
+      "slug": "mullegama-lk6212065"
+    },
+    "code": {
+      "id": "LK6212065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "7.984",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රඹකනයාගම",
+      "en": "Rambakanayagama",
+      "slug": "rambakanayagama-lk6212080"
+    },
+    "code": {
+      "id": "LK6212080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "7.985",
+      "lon": "80.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමෘද්ධිගම",
+      "en": "Samurdhigama",
+      "slug": "samurdhigama-lk6212035"
+    },
+    "code": {
+      "id": "LK6212035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61516"
+    ],
+    "geo": {
+      "lat": "8.028",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මැන්නාවැටිය",
+      "en": "Thammennawetiya",
+      "slug": "thammennawetiya-lk6212030"
+    },
+    "code": {
+      "id": "LK6212030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61516"
+    ],
+    "geo": {
+      "lat": "8.013",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තරණගහවැව",
+      "en": "Tharanagahawewa",
+      "slug": "tharanagahawewa-lk6212050"
+    },
+    "code": {
+      "id": "LK6212050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.972",
+      "lon": "80.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙලේවැව උතුර",
+      "en": "Welewewa North",
+      "slug": "welewewa-north-lk6212060"
+    },
+    "code": {
+      "id": "LK6212060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.974",
+      "lon": "80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙලේවැව දකුණ",
+      "en": "Welewewa South",
+      "slug": "welewewa-south-lk6212070"
+    },
+    "code": {
+      "id": "LK6212070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6212",
+      "level": 3,
+      "name": {
+        "local": "නවගත්තේගම",
+        "en": "Nawagattegama",
+        "slug": "nawagattegama-lk6212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6212",
+        "level": 3,
+        "name": {
+          "local": "නවගත්තේගම",
+          "en": "Nawagattegama",
+          "slug": "nawagattegama-lk6212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61512"
+    ],
+    "geo": {
+      "lat": "7.972",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

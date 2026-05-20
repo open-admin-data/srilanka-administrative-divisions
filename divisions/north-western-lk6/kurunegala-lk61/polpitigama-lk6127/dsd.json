@@ -1,0 +1,58 @@
+{
+  "id": "LK6127",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "පොල්පිතිගම",
+    "en": "Polpitigama",
+    "slug": "polpitigama-lk6127"
+  },
+  "code": {
+    "id": "LK6127",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 82
+  },
+  "zip_codes": [
+    "60622"
+  ],
+  "geo": {
+    "lat": "7.822",
+    "lon": "80.421"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK5234",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ඉරක්කාමම්",
+    "en": "Irakkamam",
+    "slug": "irakkamam-lk5234"
+  },
+  "code": {
+    "id": "LK5234",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK52",
+    "level": 2,
+    "name": {
+      "local": "අම්පාර දිස්ත්‍රික",
+      "en": "Ampara",
+      "slug": "ampara-lk52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 12
+  },
+  "zip_codes": [
+    "32000"
+  ],
+  "geo": {
+    "lat": "7.244",
+    "lon": "81.717"
+  },
+  "metadata": {},
+  "source": {}
+}

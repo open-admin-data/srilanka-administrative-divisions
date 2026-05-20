@@ -1,0 +1,814 @@
+[
+  {
+    "id": "LK1333",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අගලවත්ත",
+      "en": "Agalawatta",
+      "slug": "agalawatta-lk1333"
+    },
+    "code": {
+      "id": "LK1333",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 34
+    },
+    "zip_codes": [
+      "12222"
+    ],
+    "geo": {
+      "lat": "6.508",
+      "lon": "80.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බණ්ඩාරගම",
+      "en": "Bandaragama",
+      "slug": "bandaragama-lk1306"
+    },
+    "code": {
+      "id": "LK1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 59
+    },
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.723",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1324",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බේරුවල",
+      "en": "Beruwala",
+      "slug": "beruwala-lk1324"
+    },
+    "code": {
+      "id": "LK1324",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 82
+    },
+    "zip_codes": [
+      "12050"
+    ],
+    "geo": {
+      "lat": "6.491",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1312",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බුලත්සිංහල",
+      "en": "Bulathsinhala",
+      "slug": "bulathsinhala-lk1312"
+    },
+    "code": {
+      "id": "LK1312",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 54
+    },
+    "zip_codes": [
+      "12300"
+    ],
+    "geo": {
+      "lat": "6.646",
+      "lon": "80.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දොඩංගොඩ",
+      "en": "Dodangoda",
+      "slug": "dodangoda-lk1327"
+    },
+    "code": {
+      "id": "LK1327",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 45
+    },
+    "zip_codes": [
+      "12025"
+    ],
+    "geo": {
+      "lat": "6.559",
+      "lon": "80.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1309",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හොරණ",
+      "en": "Horana",
+      "slug": "horana-lk1309"
+    },
+    "code": {
+      "id": "LK1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 61
+    },
+    "zip_codes": [
+      "12418"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "80.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1310",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉංගිරිය",
+      "en": "Ingiriya",
+      "slug": "ingiriya-lk1310"
+    },
+    "code": {
+      "id": "LK1310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "10526"
+    ],
+    "geo": {
+      "lat": "6.763",
+      "lon": "80.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1321",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කඵතර",
+      "en": "Kalutara",
+      "slug": "kalutara-lk1321"
+    },
+    "code": {
+      "id": "LK1321",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 87
+    },
+    "zip_codes": [
+      "12580"
+    ],
+    "geo": {
+      "lat": "6.621",
+      "lon": "79.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1315",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මදුරාවෙල",
+      "en": "Madurawala",
+      "slug": "madurawala-lk1315"
+    },
+    "code": {
+      "id": "LK1315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "12320"
+    ],
+    "geo": {
+      "lat": "6.653",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1330",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මතුගම",
+      "en": "Matugama",
+      "slug": "matugama-lk1330"
+    },
+    "code": {
+      "id": "LK1330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 57
+    },
+    "zip_codes": [
+      "12106"
+    ],
+    "geo": {
+      "lat": "6.495",
+      "lon": "80.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1318",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මිල්ලනිය",
+      "en": "Millaniya",
+      "slug": "millaniya-lk1318"
+    },
+    "code": {
+      "id": "LK1318",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "12416"
+    ],
+    "geo": {
+      "lat": "6.655",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1336",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පාලින්දනුවර",
+      "en": "Palindanuwara",
+      "slug": "palindanuwara-lk1336"
+    },
+    "code": {
+      "id": "LK1336",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 43
+    },
+    "zip_codes": [
+      "12234"
+    ],
+    "geo": {
+      "lat": "6.509",
+      "lon": "80.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පානදුර",
+      "en": "Panadura",
+      "slug": "panadura-lk1303"
+    },
+    "code": {
+      "id": "LK1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 72
+    },
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.713",
+      "lon": "79.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලල්ලාවිට",
+      "en": "Walallawita",
+      "slug": "walallawita-lk1339"
+    },
+    "code": {
+      "id": "LK1339",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 60
+    },
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.398",
+      "lon": "80.196"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

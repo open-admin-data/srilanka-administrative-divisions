@@ -1,0 +1,847 @@
+[
+  {
+    "id": "LK1131030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තිඩිය උතුර",
+      "en": "Attidiya North",
+      "slug": "attidiya-north-lk1131030"
+    },
+    "code": {
+      "id": "LK1131030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තිඩිය දකුණ",
+      "en": "Attidiya South",
+      "slug": "attidiya-south-lk1131035"
+    },
+    "code": {
+      "id": "LK1131035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.825",
+      "lon": "79.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳවල",
+      "en": "Kandawala",
+      "slug": "kandawala-lk1131065"
+    },
+    "code": {
+      "id": "LK1131065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.819",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකුරුඳුවත්ත",
+      "en": "Katukurunduwatta",
+      "slug": "katukurunduwatta-lk1131025"
+    },
+    "code": {
+      "id": "LK1131025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.835",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර කව්ඩාන",
+      "en": "Kawdana West",
+      "slug": "kawdana-west-lk1131010"
+    },
+    "code": {
+      "id": "LK1131010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.844",
+      "lon": "79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්කිස්ස",
+      "en": "Mount Lavinia",
+      "slug": "mount-lavinia-lk1131005"
+    },
+    "code": {
+      "id": "LK1131005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.839",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිරිවෙන",
+      "en": "Piriwena",
+      "slug": "piriwena-lk1131040"
+    },
+    "code": {
+      "id": "LK1131040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.825",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මලාන නැගෙනහිර",
+      "en": "Rathmalana East",
+      "slug": "rathmalana-east-lk1131060"
+    },
+    "code": {
+      "id": "LK1131060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.812",
+      "lon": "79.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මලාන බටහිර",
+      "en": "Rathmalana West",
+      "slug": "rathmalana-west-lk1131055"
+    },
+    "code": {
+      "id": "LK1131055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.81",
+      "lon": "79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විහාර",
+      "en": "Vihara",
+      "slug": "vihara-lk1131050"
+    },
+    "code": {
+      "id": "LK1131050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.82",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටරප්පල",
+      "en": "Watarappala",
+      "slug": "watarappala-lk1131015"
+    },
+    "code": {
+      "id": "LK1131015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.84",
+      "lon": "79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වතුමුල්ල",
+      "en": "Wathumulla",
+      "slug": "wathumulla-lk1131020"
+    },
+    "code": {
+      "id": "LK1131020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.833",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1131045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙඩිකන්ද",
+      "en": "Wedikanda",
+      "slug": "wedikanda-lk1131045"
+    },
+    "code": {
+      "id": "LK1131045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1131",
+      "level": 3,
+      "name": {
+        "local": "රත්මලාන",
+        "en": "Ratmalana",
+        "slug": "ratmalana-lk1131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1131",
+        "level": 3,
+        "name": {
+          "local": "රත්මලාන",
+          "en": "Ratmalana",
+          "slug": "ratmalana-lk1131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.825",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

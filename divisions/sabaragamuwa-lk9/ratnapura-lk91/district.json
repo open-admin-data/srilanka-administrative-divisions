@@ -1,0 +1,50 @@
+{
+  "id": "LK91",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "රත්නපුර දිස්ත්‍රි",
+    "en": "Ratnapura",
+    "slug": "ratnapura-lk91"
+  },
+  "code": {
+    "id": "LK91",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK9",
+    "level": 1,
+    "name": {
+      "local": "සබරගමුව පළාත",
+      "en": "Sabaragamuwa",
+      "slug": "sabaragamuwa-lk9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 18,
+    "gnd": 575
+  },
+  "zip_codes": [
+    "70150"
+  ],
+  "geo": {
+    "lat": "6.58",
+    "lon": "80.59"
+  },
+  "metadata": {},
+  "source": {}
+}

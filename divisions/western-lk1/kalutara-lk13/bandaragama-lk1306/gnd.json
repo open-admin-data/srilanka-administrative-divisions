@@ -1,0 +1,3837 @@
+[
+  {
+    "id": "LK1306030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලෝතියාව",
+      "en": "Alothiyawa",
+      "slug": "alothiyawa-lk1306030"
+    },
+    "code": {
+      "id": "LK1306030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුබෝමුල්ල නැගෙනහ",
+      "en": "Alubomulla East",
+      "slug": "alubomulla-east-lk1306075"
+    },
+    "code": {
+      "id": "LK1306075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.71",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුබෝමුල්ල බටහිර",
+      "en": "Alubomulla West",
+      "slug": "alubomulla-west-lk1306135"
+    },
+    "code": {
+      "id": "LK1306135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.711",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්ගම",
+      "en": "Aluthgama",
+      "slug": "aluthgama-lk1306025"
+    },
+    "code": {
+      "id": "LK1306025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.731",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අටුලුගම නැගෙනහිර",
+      "en": "Atulugama East",
+      "slug": "atulugama-east-lk1306250"
+    },
+    "code": {
+      "id": "LK1306250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.702",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අටුලුගම බටහිර",
+      "en": "Atulugama West",
+      "slug": "atulugama-west-lk1306265"
+    },
+    "code": {
+      "id": "LK1306265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බමුණුමුල්ල",
+      "en": "Bamunumulla",
+      "slug": "bamunumulla-lk1306275"
+    },
+    "code": {
+      "id": "LK1306275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12414"
+    ],
+    "geo": {
+      "lat": "6.686",
+      "lon": "79.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බමුණුමුල්ල (මුස්ලි",
+      "en": "Bamunumulla (Muslim)",
+      "slug": "bamunumulla-muslim-lk1306270"
+    },
+    "code": {
+      "id": "LK1306270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12414"
+    ],
+    "geo": {
+      "lat": "6.691",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩාරගම",
+      "en": "Bandaragama",
+      "slug": "bandaragama-lk1306195"
+    },
+    "code": {
+      "id": "LK1306195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.71",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩාරගම නැගෙනහිර",
+      "en": "Bandaragama East",
+      "slug": "bandaragama-east-lk1306190"
+    },
+    "code": {
+      "id": "LK1306190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.711",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩාරගම බටහිර",
+      "en": "Bandaragama West",
+      "slug": "bandaragama-west-lk1306235"
+    },
+    "code": {
+      "id": "LK1306235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.705",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටදොඹතුඩුව",
+      "en": "Batadombathuduwa",
+      "slug": "batadombathuduwa-lk1306095"
+    },
+    "code": {
+      "id": "LK1306095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.712",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගහවත්ත",
+      "en": "Bogahawatta",
+      "slug": "bogahawatta-lk1306290"
+    },
+    "code": {
+      "id": "LK1306290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.694",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොල්ගොඩ",
+      "en": "Bolgoda",
+      "slug": "bolgoda-lk1306205"
+    },
+    "code": {
+      "id": "LK1306205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.706",
+      "lon": "79.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිගනතුඩුව",
+      "en": "Diganathuduwa",
+      "slug": "diganathuduwa-lk1306220"
+    },
+    "code": {
+      "id": "LK1306220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එපිටමුල්ල",
+      "en": "Epitamulla",
+      "slug": "epitamulla-lk1306280"
+    },
+    "code": {
+      "id": "LK1306280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.699",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ගේමංඩිය",
+      "en": "Galgemandiya",
+      "slug": "galgemandiya-lk1306260"
+    },
+    "code": {
+      "id": "LK1306260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්මන්පිල",
+      "en": "Gammanpila",
+      "slug": "gammanpila-lk1306065"
+    },
+    "code": {
+      "id": "LK1306065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.729",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගැලනිගම",
+      "en": "Gelanigama",
+      "slug": "gelanigama-lk1306160"
+    },
+    "code": {
+      "id": "LK1306160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.718",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඹුල්ඉහ",
+      "en": "Imbulliha",
+      "slug": "imbulliha-lk1306215"
+    },
+    "code": {
+      "id": "LK1306215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.703",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඹුරුගොඩ නැගෙනහිර",
+      "en": "Kamburugoda East",
+      "slug": "kamburugoda-east-lk1306150"
+    },
+    "code": {
+      "id": "LK1306150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.718",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඹුරුගොඩ බටහිර",
+      "en": "Kamburugoda West",
+      "slug": "kamburugoda-west-lk1306145"
+    },
+    "code": {
+      "id": "LK1306145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.719",
+      "lon": "79.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඳෙල්පිටිය නැගෙන",
+      "en": "Kidelpitiya East",
+      "slug": "kidelpitiya-east-lk1306010"
+    },
+    "code": {
+      "id": "LK1306010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "79.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඳෙල්පිටිය බටහිර",
+      "en": "Kidelpitiya West",
+      "slug": "kidelpitiya-west-lk1306005"
+    },
+    "code": {
+      "id": "LK1306005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.753",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිම්මන්තුඩාව",
+      "en": "Kimmanthudawa",
+      "slug": "kimmanthudawa-lk1306295"
+    },
+    "code": {
+      "id": "LK1306295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.692",
+      "lon": "80.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලමැදිරිය උතුර",
+      "en": "Kolamediriya North",
+      "slug": "kolamediriya-north-lk1306185"
+    },
+    "code": {
+      "id": "LK1306185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.704",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරාවල",
+      "en": "Korawala",
+      "slug": "korawala-lk1306285"
+    },
+    "code": {
+      "id": "LK1306285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12414"
+    ],
+    "geo": {
+      "lat": "6.691",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොතලාවල",
+      "en": "Kothalawala",
+      "slug": "kothalawala-lk1306050"
+    },
+    "code": {
+      "id": "LK1306050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.728",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩා අරුග්ගොඩ නැගෙ",
+      "en": "Kuda Aruggoda East",
+      "slug": "kuda-aruggoda-east-lk1306080"
+    },
+    "code": {
+      "id": "LK1306080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.718",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩා අරුග්ගොඩ බටහි",
+      "en": "Kuda Aruggoda West",
+      "slug": "kuda-aruggoda-west-lk1306090"
+    },
+    "code": {
+      "id": "LK1306090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.719",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදුපිටිය",
+      "en": "Madupitiya",
+      "slug": "madupitiya-lk1306225"
+    },
+    "code": {
+      "id": "LK1306225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ අරුග්ගොඩ",
+      "en": "Maha Aruggoda",
+      "slug": "maha-aruggoda-lk1306085"
+    },
+    "code": {
+      "id": "LK1306085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.733",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහබෙල්ලන",
+      "en": "Mahabellana",
+      "slug": "mahabellana-lk1306210"
+    },
+    "code": {
+      "id": "LK1306210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.698",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවිල",
+      "en": "Mahavila",
+      "slug": "mahavila-lk1306125"
+    },
+    "code": {
+      "id": "LK1306125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.706",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත",
+      "en": "Mahawatta",
+      "slug": "mahawatta-lk1306230"
+    },
+    "code": {
+      "id": "LK1306230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම",
+      "en": "Medagama",
+      "slug": "medagama-lk1306070"
+    },
+    "code": {
+      "id": "LK1306070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.727",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිස්වත්ත",
+      "en": "Miriswatta",
+      "slug": "miriswatta-lk1306100"
+    },
+    "code": {
+      "id": "LK1306100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.711",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිව්ඩාව",
+      "en": "Newdawa",
+      "slug": "newdawa-lk1306020"
+    },
+    "code": {
+      "id": "LK1306020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.733",
+      "lon": "79.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පමුණුගම",
+      "en": "Pamunugama",
+      "slug": "pamunugama-lk1306130"
+    },
+    "code": {
+      "id": "LK1306130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.704",
+      "lon": "79.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාපේ",
+      "en": "Panape",
+      "slug": "panape-lk1306255"
+    },
+    "code": {
+      "id": "LK1306255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.7",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිංවල නැගෙනහිර",
+      "en": "Pinwala East",
+      "slug": "pinwala-east-lk1306110"
+    },
+    "code": {
+      "id": "LK1306110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.715",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිංවල බටහිර",
+      "en": "Pinwala West",
+      "slug": "pinwala-west-lk1306115"
+    },
+    "code": {
+      "id": "LK1306115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.715",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රයිගම නැගෙනහිර",
+      "en": "Raigama East",
+      "slug": "raigama-east-lk1306175"
+    },
+    "code": {
+      "id": "LK1306175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.71",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රයිගම උතුර",
+      "en": "Raigama North",
+      "slug": "raigama-north-lk1306180"
+    },
+    "code": {
+      "id": "LK1306180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.725",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රයිගම දකුණ",
+      "en": "Raigama South",
+      "slug": "raigama-south-lk1306165"
+    },
+    "code": {
+      "id": "LK1306165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12534"
+    ],
+    "geo": {
+      "lat": "6.711",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රයිගම බටහිර",
+      "en": "Raigama West",
+      "slug": "raigama-west-lk1306170"
+    },
+    "code": {
+      "id": "LK1306170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12404"
+    ],
+    "geo": {
+      "lat": "6.727",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රඹුක්කන උතුර",
+      "en": "Rambukkana North",
+      "slug": "rambukkana-north-lk1306140"
+    },
+    "code": {
+      "id": "LK1306140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.713",
+      "lon": "79.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රඹුක්කන දකුණ",
+      "en": "Rambukkana South",
+      "slug": "rambukkana-south-lk1306200"
+    },
+    "code": {
+      "id": "LK1306200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.708",
+      "lon": "79.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රේරුකාන",
+      "en": "Rerukana",
+      "slug": "rerukana-lk1306040"
+    },
+    "code": {
+      "id": "LK1306040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.737",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමරනායකපුර",
+      "en": "Samaranayakapura",
+      "slug": "samaranayakapura-lk1306045"
+    },
+    "code": {
+      "id": "LK1306045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12404"
+    ],
+    "geo": {
+      "lat": "6.74",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සේනපුර",
+      "en": "Senapura",
+      "slug": "senapura-lk1306015"
+    },
+    "code": {
+      "id": "LK1306015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.747",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදාගම නැගෙනහිර",
+      "en": "Veedagama East",
+      "slug": "veedagama-east-lk1306055"
+    },
+    "code": {
+      "id": "LK1306055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.726",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදාගම බටහිර",
+      "en": "Veedagama West",
+      "slug": "veedagama-west-lk1306155"
+    },
+    "code": {
+      "id": "LK1306155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.717",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගම උතුර",
+      "en": "Walgama North",
+      "slug": "walgama-north-lk1306035"
+    },
+    "code": {
+      "id": "LK1306035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.739",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්ගම දකුණ",
+      "en": "Walgama South",
+      "slug": "walgama-south-lk1306060"
+    },
+    "code": {
+      "id": "LK1306060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.731",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වඳුරමුල්ල නැගෙනහි",
+      "en": "Wanduramulla East",
+      "slug": "wanduramulla-east-lk1306120"
+    },
+    "code": {
+      "id": "LK1306120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.715",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වඳුරමුල්ල බටහිර",
+      "en": "Wanduramulla West",
+      "slug": "wanduramulla-west-lk1306105"
+    },
+    "code": {
+      "id": "LK1306105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.714",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑවිට",
+      "en": "Wevita",
+      "slug": "wevita-lk1306245"
+    },
+    "code": {
+      "id": "LK1306245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.7",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1306240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටියන",
+      "en": "Yatiyana",
+      "slug": "yatiyana-lk1306240"
+    },
+    "code": {
+      "id": "LK1306240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1306",
+      "level": 3,
+      "name": {
+        "local": "බණ්ඩාරගම",
+        "en": "Bandaragama",
+        "slug": "bandaragama-lk1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1306",
+        "level": 3,
+        "name": {
+          "local": "බණ්ඩාරගම",
+          "en": "Bandaragama",
+          "slug": "bandaragama-lk1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12530"
+    ],
+    "geo": {
+      "lat": "6.694",
+      "lon": "79.98"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

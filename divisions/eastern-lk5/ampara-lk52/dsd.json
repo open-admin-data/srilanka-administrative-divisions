@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "LK5233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අඩ්ඩාලච්චේන",
+      "en": "Addalaichenai",
+      "slug": "addalaichenai-lk5233"
+    },
+    "code": {
+      "id": "LK5233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "32350"
+    ],
+    "geo": {
+      "lat": "7.263",
+      "lon": "81.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5236",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අක්කරපත්තුව",
+      "en": "Akkaraipattu",
+      "slug": "akkaraipattu-lk5236"
+    },
+    "code": {
+      "id": "LK5236",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "32400"
+    ],
+    "geo": {
+      "lat": "7.207",
+      "lon": "81.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5239",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අලයාඩිවෙම්බු",
+      "en": "Alayadivembu",
+      "slug": "alayadivembu-lk5239"
+    },
+    "code": {
+      "id": "LK5239",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 22
+    },
+    "zip_codes": [
+      "32415"
+    ],
+    "geo": {
+      "lat": "7.175",
+      "lon": "81.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අම්පාර",
+      "en": "Ampara",
+      "slug": "ampara-lk5215"
+    },
+    "code": {
+      "id": "LK5215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 22
+    },
+    "zip_codes": [
+      "32031"
+    ],
+    "geo": {
+      "lat": "7.274",
+      "lon": "81.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5242",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දමන",
+      "en": "Damana",
+      "slug": "damana-lk5242"
+    },
+    "code": {
+      "id": "LK5242",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "32022"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "81.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දෙහිඅත්තකණ්ඩිය",
+      "en": "Dehiattakandiya",
+      "slug": "dehiattakandiya-lk5203"
+    },
+    "code": {
+      "id": "LK5203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 13
+    },
+    "zip_codes": [
+      "21552"
+    ],
+    "geo": {
+      "lat": "7.62",
+      "lon": "81.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5234",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉරක්කාමම්",
+      "en": "Irakkamam",
+      "slug": "irakkamam-lk5234"
+    },
+    "code": {
+      "id": "LK5234",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 12
+    },
+    "zip_codes": [
+      "32000"
+    ],
+    "geo": {
+      "lat": "7.244",
+      "lon": "81.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කල්මුනේ",
+      "en": "Kalmunai",
+      "slug": "kalmunai-lk5221"
+    },
+    "code": {
+      "id": "LK5221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 58
+    },
+    "zip_codes": [
+      "32314"
+    ],
+    "geo": {
+      "lat": "7.426",
+      "lon": "81.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කරෙයිතිවු",
+      "en": "Karaitivu",
+      "slug": "karaitivu-lk5227"
+    },
+    "code": {
+      "id": "LK5227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "32200"
+    ],
+    "geo": {
+      "lat": "7.374",
+      "lon": "81.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5251",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ලාහුගල",
+      "en": "Lahugala",
+      "slug": "lahugala-lk5251"
+    },
+    "code": {
+      "id": "LK5251",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 12
+    },
+    "zip_codes": [
+      "32508"
+    ],
+    "geo": {
+      "lat": "6.746",
+      "lon": "81.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහඔය",
+      "en": "Mahaoya",
+      "slug": "mahaoya-lk5209"
+    },
+    "code": {
+      "id": "LK5209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "32101"
+    ],
+    "geo": {
+      "lat": "7.548",
+      "lon": "81.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නවිදන්වැලි",
+      "en": "Navithanveli",
+      "slug": "navithanveli-lk5216"
+    },
+    "code": {
+      "id": "LK5216",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.422",
+      "lon": "81.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නීන්දවුර්",
+      "en": "Nintavur",
+      "slug": "nintavur-lk5230"
+    },
+    "code": {
+      "id": "LK5230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "32340"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "81.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පදියතලාව",
+      "en": "Padiyathalawa",
+      "slug": "padiyathalawa-lk5206"
+    },
+    "code": {
+      "id": "LK5206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "32100"
+    ],
+    "geo": {
+      "lat": "7.427",
+      "lon": "81.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5248",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පොතුවිල්",
+      "en": "Pottuvil",
+      "slug": "pottuvil-lk5248"
+    },
+    "code": {
+      "id": "LK5248",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 27
+    },
+    "zip_codes": [
+      "32500"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "81.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5225",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සයින්දමරුතු",
+      "en": "Sainthamaruthu",
+      "slug": "sainthamaruthu-lk5225"
+    },
+    "code": {
+      "id": "LK5225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "32200"
+    ],
+    "geo": {
+      "lat": "7.392",
+      "lon": "81.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සම්මන්තුරේ",
+      "en": "Sammanthurai",
+      "slug": "sammanthurai-lk5218"
+    },
+    "code": {
+      "id": "LK5218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "32198"
+    ],
+    "geo": {
+      "lat": "7.332",
+      "lon": "81.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තිරුක්කෝවිල්",
+      "en": "Tirukkovil",
+      "slug": "tirukkovil-lk5245"
+    },
+    "code": {
+      "id": "LK5245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 22
+    },
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.096",
+      "lon": "81.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "උහන",
+      "en": "Uhana",
+      "slug": "uhana-lk5212"
+    },
+    "code": {
+      "id": "LK5212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 55
+    },
+    "zip_codes": [
+      "32062"
+    ],
+    "geo": {
+      "lat": "7.399",
+      "lon": "81.604"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

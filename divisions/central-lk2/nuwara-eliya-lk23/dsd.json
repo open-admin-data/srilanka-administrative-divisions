@@ -1,0 +1,582 @@
+[
+  {
+    "id": "LK2315",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අඹගමුව",
+      "en": "Ambagamuwa Korale",
+      "slug": "ambagamuwa-korale-lk2315"
+    },
+    "code": {
+      "id": "LK2315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "22040"
+    ],
+    "geo": {
+      "lat": "6.951",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2306",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හගුරන්කේත",
+      "en": "Hanguranketa",
+      "slug": "hanguranketa-lk2306"
+    },
+    "code": {
+      "id": "LK2306",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 79
+    },
+    "zip_codes": [
+      "20722"
+    ],
+    "geo": {
+      "lat": "7.175",
+      "lon": "80.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2303",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොත්මලේ",
+      "en": "Kothmale East",
+      "slug": "kothmale-east-lk2303"
+    },
+    "code": {
+      "id": "LK2303",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "20590"
+    ],
+    "geo": {
+      "lat": "7.037",
+      "lon": "80.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2321",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොත්මලේ බටහිර",
+      "en": "Kothmale West",
+      "slug": "kothmale-west-lk2321"
+    },
+    "code": {
+      "id": "LK2321",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 49
+    },
+    "zip_codes": [
+      "22018"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2318",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මතුරට",
+      "en": "Mathurata",
+      "slug": "mathurata-lk2318"
+    },
+    "code": {
+      "id": "LK2318",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 52
+    },
+    "zip_codes": [
+      "20748"
+    ],
+    "geo": {
+      "lat": "7.089",
+      "lon": "80.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2309",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නිල්දණ්ඩාහින්න",
+      "en": "Nildandahinna",
+      "slug": "nildandahinna-lk2309"
+    },
+    "code": {
+      "id": "LK2309",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 63
+    },
+    "zip_codes": [
+      "22285"
+    ],
+    "geo": {
+      "lat": "7.089",
+      "lon": "80.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නෝර්වුඩ්",
+      "en": "Norwood",
+      "slug": "norwood-lk2330"
+    },
+    "code": {
+      "id": "LK2330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.856",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2312",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නුවර එළිය",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk2312"
+    },
+    "code": {
+      "id": "LK2312",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "22212"
+    ],
+    "geo": {
+      "lat": "6.898",
+      "lon": "80.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2327",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තලවාකැලේ",
+      "en": "Thalawakele",
+      "slug": "thalawakele-lk2327"
+    },
+    "code": {
+      "id": "LK2327",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 34
+    },
+    "zip_codes": [
+      "22090"
+    ],
+    "geo": {
+      "lat": "6.889",
+      "lon": "80.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2324",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලපනේ",
+      "en": "Walapane",
+      "slug": "walapane-lk2324"
+    },
+    "code": {
+      "id": "LK2324",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 62
+    },
+    "zip_codes": [
+      "20750"
+    ],
+    "geo": {
+      "lat": "7.088",
+      "lon": "80.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

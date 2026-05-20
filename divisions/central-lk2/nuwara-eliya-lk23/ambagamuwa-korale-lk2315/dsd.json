@@ -1,0 +1,58 @@
+{
+  "id": "LK2315",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "අඹගමුව",
+    "en": "Ambagamuwa Korale",
+    "slug": "ambagamuwa-korale-lk2315"
+  },
+  "code": {
+    "id": "LK2315",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK23",
+    "level": 2,
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 32
+  },
+  "zip_codes": [
+    "22040"
+  ],
+  "geo": {
+    "lat": "6.951",
+    "lon": "80.474"
+  },
+  "metadata": {},
+  "source": {}
+}

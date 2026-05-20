@@ -1,0 +1,3577 @@
+[
+  {
+    "id": "LK3315260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලන්තොට උතුර",
+      "en": "Ambalanthota North",
+      "slug": "ambalanthota-north-lk3315260"
+    },
+    "code": {
+      "id": "LK3315260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82100"
+    ],
+    "geo": {
+      "lat": "6.131",
+      "lon": "81.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලන්තොට දකුණ",
+      "en": "Ambalanthota South",
+      "slug": "ambalanthota-south-lk3315265"
+    },
+    "code": {
+      "id": "LK3315265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82100"
+    ],
+    "geo": {
+      "lat": "6.116",
+      "lon": "81.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බරවකුඹුක",
+      "en": "Barawakumbuka",
+      "slug": "barawakumbuka-lk3315010"
+    },
+    "code": {
+      "id": "LK3315010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82110"
+    ],
+    "geo": {
+      "lat": "6.229",
+      "lon": "80.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටඅත උතුර",
+      "en": "Bataatha North",
+      "slug": "bataatha-north-lk3315200"
+    },
+    "code": {
+      "id": "LK3315200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.116",
+      "lon": "80.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටඅත දකුණ",
+      "en": "Bataatha South",
+      "slug": "bataatha-south-lk3315205"
+    },
+    "code": {
+      "id": "LK3315205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.092",
+      "lon": "80.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැමිණියන්විල",
+      "en": "Beminiyanvila",
+      "slug": "beminiyanvila-lk3315140"
+    },
+    "code": {
+      "id": "LK3315140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.144",
+      "lon": "80.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලාන උතුර",
+      "en": "Bolana North",
+      "slug": "bolana-north-lk3315085"
+    },
+    "code": {
+      "id": "LK3315085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.165",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලාන දකුණ",
+      "en": "Bolana South",
+      "slug": "bolana-south-lk3315155"
+    },
+    "code": {
+      "id": "LK3315155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.153",
+      "lon": "81.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙනිය",
+      "en": "Deniya",
+      "slug": "deniya-lk3315125"
+    },
+    "code": {
+      "id": "LK3315125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.136",
+      "lon": "80.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එක්කස්ස",
+      "en": "Ekkassa",
+      "slug": "ekkassa-lk3315240"
+    },
+    "code": {
+      "id": "LK3315240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.123",
+      "lon": "80.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලේගොඩ නැගෙනහිර",
+      "en": "Elegoda East",
+      "slug": "elegoda-east-lk3315135"
+    },
+    "code": {
+      "id": "LK3315135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.137",
+      "lon": "80.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලේගොඩ බටහිර",
+      "en": "Elegoda West",
+      "slug": "elegoda-west-lk3315130"
+    },
+    "code": {
+      "id": "LK3315130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.147",
+      "lon": "80.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරමිණියාය",
+      "en": "Eraminiyaya",
+      "slug": "eraminiyaya-lk3315115"
+    },
+    "code": {
+      "id": "LK3315115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82220"
+    ],
+    "geo": {
+      "lat": "6.147",
+      "lon": "80.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇත්බටුව",
+      "en": "Ethbatuwa",
+      "slug": "ethbatuwa-lk3315105"
+    },
+    "code": {
+      "id": "LK3315105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.165",
+      "lon": "80.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩකොග්ගල්ල",
+      "en": "Godakoggalla",
+      "slug": "godakoggalla-lk3315070"
+    },
+    "code": {
+      "id": "LK3315070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.202",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳුන්කටුව",
+      "en": "Handunkatuwa",
+      "slug": "handunkatuwa-lk3315040"
+    },
+    "code": {
+      "id": "LK3315040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.177",
+      "lon": "80.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාතාගල",
+      "en": "Hathagala",
+      "slug": "hathagala-lk3315210"
+    },
+    "code": {
+      "id": "LK3315210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.096",
+      "lon": "80.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැඩවින්න",
+      "en": "Hedavinna",
+      "slug": "hedavinna-lk3315050"
+    },
+    "code": {
+      "id": "LK3315050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.177",
+      "lon": "80.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුංගම",
+      "en": "Hungama",
+      "slug": "hungama-lk3315195"
+    },
+    "code": {
+      "id": "LK3315195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.108",
+      "lon": "80.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළගම",
+      "en": "Ihalagama",
+      "slug": "ihalagama-lk3315120"
+    },
+    "code": {
+      "id": "LK3315120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.132",
+      "lon": "80.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජංසගම",
+      "en": "Jansagama",
+      "slug": "jansagama-lk3315090"
+    },
+    "code": {
+      "id": "LK3315090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.166",
+      "lon": "80.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිවුල උතුර",
+      "en": "Kivula North",
+      "slug": "kivula-north-lk3315220"
+    },
+    "code": {
+      "id": "LK3315220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.115",
+      "lon": "80.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිවුල දකුණ",
+      "en": "Kivula South",
+      "slug": "kivula-south-lk3315215"
+    },
+    "code": {
+      "id": "LK3315215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.105",
+      "lon": "80.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොග්ගල්ල",
+      "en": "Koggalla",
+      "slug": "koggalla-lk3315075"
+    },
+    "code": {
+      "id": "LK3315075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82102"
+    ],
+    "geo": {
+      "lat": "6.186",
+      "lon": "81.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාබෝලාන",
+      "en": "Kudabolana",
+      "slug": "kudabolana-lk3315160"
+    },
+    "code": {
+      "id": "LK3315160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82102"
+    ],
+    "geo": {
+      "lat": "6.145",
+      "lon": "81.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලියන්ගස්තොට",
+      "en": "Liyangasthota",
+      "slug": "liyangasthota-lk3315020"
+    },
+    "code": {
+      "id": "LK3315020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82110"
+    ],
+    "geo": {
+      "lat": "6.222",
+      "lon": "80.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණම උතුර",
+      "en": "Lunama North",
+      "slug": "lunama-north-lk3315225"
+    },
+    "code": {
+      "id": "LK3315225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.116",
+      "lon": "80.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණම දකුණ",
+      "en": "Lunama South",
+      "slug": "lunama-south-lk3315230"
+    },
+    "code": {
+      "id": "LK3315230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහජඳුර",
+      "en": "Mahajandura",
+      "slug": "mahajandura-lk3315035"
+    },
+    "code": {
+      "id": "LK3315035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.187",
+      "lon": "80.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්පෙත්තාව",
+      "en": "Malpettawa",
+      "slug": "malpettawa-lk3315250"
+    },
+    "code": {
+      "id": "LK3315250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.122",
+      "lon": "81.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාමඩල උතුර",
+      "en": "Mamadala North",
+      "slug": "mamadala-north-lk3315100"
+    },
+    "code": {
+      "id": "LK3315100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.164",
+      "lon": "80.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාමඩල දකුණ",
+      "en": "Mamadala South",
+      "slug": "mamadala-south-lk3315095"
+    },
+    "code": {
+      "id": "LK3315095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.159",
+      "lon": "80.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිණිඇතිලිය",
+      "en": "Miniethiliya",
+      "slug": "miniethiliya-lk3315180"
+    },
+    "code": {
+      "id": "LK3315180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.125",
+      "lon": "80.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොදරපිලිවල",
+      "en": "Modara Piliwala",
+      "slug": "modara-piliwala-lk3315080"
+    },
+    "code": {
+      "id": "LK3315080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82102"
+    ],
+    "geo": {
+      "lat": "6.174",
+      "lon": "81.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුලන",
+      "en": "Mulana",
+      "slug": "mulana-lk3315110"
+    },
+    "code": {
+      "id": "LK3315110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82220"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරවැසිහේන",
+      "en": "Murawesihena",
+      "slug": "murawesihena-lk3315030"
+    },
+    "code": {
+      "id": "LK3315030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.2",
+      "lon": "80.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෝනගම",
+      "en": "Nonagama",
+      "slug": "nonagama-lk3315235"
+    },
+    "code": {
+      "id": "LK3315235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.106",
+      "lon": "80.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලෙගම",
+      "en": "Pallegama",
+      "slug": "pallegama-lk3315190"
+    },
+    "code": {
+      "id": "LK3315190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.121",
+      "lon": "80.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගහගොඩැල්ල",
+      "en": "Palugaha Godella",
+      "slug": "palugaha-godella-lk3315165"
+    },
+    "code": {
+      "id": "LK3315165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.135",
+      "lon": "81.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිංගම",
+      "en": "Pingama",
+      "slug": "pingama-lk3315185"
+    },
+    "code": {
+      "id": "LK3315185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82120"
+    ],
+    "geo": {
+      "lat": "6.132",
+      "lon": "80.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොලියර්වත්ත",
+      "en": "Poliyarwatta",
+      "slug": "poliyarwatta-lk3315065"
+    },
+    "code": {
+      "id": "LK3315065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.185",
+      "lon": "81.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුහුල්යාය",
+      "en": "Puhulyaya",
+      "slug": "puhulyaya-lk3315255"
+    },
+    "code": {
+      "id": "LK3315255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82100"
+    ],
+    "geo": {
+      "lat": "6.13",
+      "lon": "81.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුංචිහේනයාගම",
+      "en": "Punchihenayagama",
+      "slug": "punchihenayagama-lk3315060"
+    },
+    "code": {
+      "id": "LK3315060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.187",
+      "lon": "80.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිදියගම",
+      "en": "Ridiyagama",
+      "slug": "ridiyagama-lk3315055"
+    },
+    "code": {
+      "id": "LK3315055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.181",
+      "lon": "80.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොටවල",
+      "en": "Rotawala",
+      "slug": "rotawala-lk3315170"
+    },
+    "code": {
+      "id": "LK3315170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.135",
+      "lon": "80.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොටේ",
+      "en": "Rote",
+      "slug": "rote-lk3315045"
+    },
+    "code": {
+      "id": "LK3315045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.188",
+      "lon": "80.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාකොටේ",
+      "en": "Siyambalakote",
+      "slug": "siyambalakote-lk3315005"
+    },
+    "code": {
+      "id": "LK3315005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82110"
+    ],
+    "geo": {
+      "lat": "6.225",
+      "lon": "80.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාලිගල",
+      "en": "Thaligala",
+      "slug": "thaligala-lk3315015"
+    },
+    "code": {
+      "id": "LK3315015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82110"
+    ],
+    "geo": {
+      "lat": "6.217",
+      "lon": "80.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවාලුවිල",
+      "en": "Thawaluvila",
+      "slug": "thawaluvila-lk3315275"
+    },
+    "code": {
+      "id": "LK3315275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82100"
+    ],
+    "geo": {
+      "lat": "6.113",
+      "lon": "81.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උහපිටගොඩ",
+      "en": "Uhapitagoda",
+      "slug": "uhapitagoda-lk3315175"
+    },
+    "code": {
+      "id": "LK3315175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.126",
+      "lon": "80.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලවෙවත්ත නැගෙනහිර",
+      "en": "Walawewatta East",
+      "slug": "walawewatta-east-lk3315150"
+    },
+    "code": {
+      "id": "LK3315150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.151",
+      "lon": "81.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලවෙවත්ත බටහිර",
+      "en": "Walawewatta West",
+      "slug": "walawewatta-west-lk3315145"
+    },
+    "code": {
+      "id": "LK3315145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82106"
+    ],
+    "geo": {
+      "lat": "6.147",
+      "lon": "80.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාඳුරුප්ප",
+      "en": "Wanduruppa",
+      "slug": "wanduruppa-lk3315270"
+    },
+    "code": {
+      "id": "LK3315270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82100"
+    ],
+    "geo": {
+      "lat": "6.114",
+      "lon": "81.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිපටන්විල",
+      "en": "Welipatanvila",
+      "slug": "welipatanvila-lk3315245"
+    },
+    "code": {
+      "id": "LK3315245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82108"
+    ],
+    "geo": {
+      "lat": "6.108",
+      "lon": "80.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3315025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැටිය",
+      "en": "Wetiya",
+      "slug": "wetiya-lk3315025"
+    },
+    "code": {
+      "id": "LK3315025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3315",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්තොට",
+        "en": "Ambalantota",
+        "slug": "ambalantota-lk3315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      },
+      {
+        "id": "LK3315",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්තොට",
+          "en": "Ambalantota",
+          "slug": "ambalantota-lk3315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82300"
+    ],
+    "geo": {
+      "lat": "6.205",
+      "lon": "80.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

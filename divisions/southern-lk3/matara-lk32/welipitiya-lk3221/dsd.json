@@ -1,0 +1,58 @@
+{
+  "id": "LK3221",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වැලිපිටිය",
+    "en": "Welipitiya",
+    "slug": "welipitiya-lk3221"
+  },
+  "code": {
+    "id": "LK3221",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK32",
+    "level": 2,
+    "name": {
+      "local": "මාතර දිස්ත්‍රික්ක",
+      "en": "Matara",
+      "slug": "matara-lk32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK32",
+      "level": 2,
+      "name": {
+        "local": "මාතර දිස්ත්‍රික්ක",
+        "en": "Matara",
+        "slug": "matara-lk32"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 38
+  },
+  "zip_codes": [
+    "81722"
+  ],
+  "geo": {
+    "lat": "6.017",
+    "lon": "80.453"
+  },
+  "metadata": {},
+  "source": {}
+}

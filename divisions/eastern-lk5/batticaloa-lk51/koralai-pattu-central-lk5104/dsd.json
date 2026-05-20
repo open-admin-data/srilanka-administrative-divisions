@@ -1,0 +1,58 @@
+{
+  "id": "LK5104",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කෝරලේපත්තු මධ්‍යම",
+    "en": "Koralai Pattu Central",
+    "slug": "koralai-pattu-central-lk5104"
+  },
+  "code": {
+    "id": "LK5104",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK51",
+    "level": 2,
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 14
+  },
+  "zip_codes": [
+    "30420"
+  ],
+  "geo": {
+    "lat": "7.934",
+    "lon": "81.513"
+  },
+  "metadata": {},
+  "source": {}
+}

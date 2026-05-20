@@ -1,0 +1,58 @@
+{
+  "id": "LK4509",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කරච්චි",
+    "en": "Karachchi",
+    "slug": "karachchi-lk4509"
+  },
+  "code": {
+    "id": "LK4509",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK45",
+    "level": 2,
+    "name": {
+      "local": "කිලිනොච්චි දිස්ත්",
+      "en": "Kilinochchi",
+      "slug": "kilinochchi-lk45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK45",
+      "level": 2,
+      "name": {
+        "local": "කිලිනොච්චි දිස්ත්",
+        "en": "Kilinochchi",
+        "slug": "kilinochchi-lk45"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 42
+  },
+  "zip_codes": [
+    "42000"
+  ],
+  "geo": {
+    "lat": "9.352",
+    "lon": "80.356"
+  },
+  "metadata": {},
+  "source": {}
+}

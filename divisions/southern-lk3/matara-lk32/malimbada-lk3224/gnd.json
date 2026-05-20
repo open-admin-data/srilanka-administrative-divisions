@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "LK3224080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුගොඩ නැගෙනහිර",
+      "en": "Akurugoda East",
+      "slug": "akurugoda-east-lk3224080"
+    },
+    "code": {
+      "id": "LK3224080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.009",
+      "lon": "80.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුගොඩ උතුර",
+      "en": "Akurugoda North",
+      "slug": "akurugoda-north-lk3224075"
+    },
+    "code": {
+      "id": "LK3224075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුගොඩ දකුණ",
+      "en": "Akurugoda South",
+      "slug": "akurugoda-south-lk3224125"
+    },
+    "code": {
+      "id": "LK3224125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6",
+      "lon": "80.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරුගොඩ බටහිර",
+      "en": "Akurugoda West",
+      "slug": "akurugoda-west-lk3224130"
+    },
+    "code": {
+      "id": "LK3224130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.002",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දම්පැල්ල",
+      "en": "Dampella",
+      "slug": "dampella-lk3224030"
+    },
+    "code": {
+      "id": "LK3224030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.043",
+      "lon": "80.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ගිරිය",
+      "en": "Elgiriya",
+      "slug": "elgiriya-lk3224005"
+    },
+    "code": {
+      "id": "LK3224005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.055",
+      "lon": "80.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පමුණ",
+      "en": "Galpamuna",
+      "slug": "galpamuna-lk3224120"
+    },
+    "code": {
+      "id": "LK3224120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.001",
+      "lon": "80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගොඩ නැගෙනහිර",
+      "en": "Horagoda East",
+      "slug": "horagoda-east-lk3224035"
+    },
+    "code": {
+      "id": "LK3224035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.048",
+      "lon": "80.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගොඩ දකුණ",
+      "en": "Horagoda South",
+      "slug": "horagoda-south-lk3224045"
+    },
+    "code": {
+      "id": "LK3224045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.039",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගොඩ බටහිර",
+      "en": "Horagoda West",
+      "slug": "horagoda-west-lk3224040"
+    },
+    "code": {
+      "id": "LK3224040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.037",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කද්දුව",
+      "en": "Kadduwa",
+      "slug": "kadduwa-lk3224025"
+    },
+    "code": {
+      "id": "LK3224025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.038",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩුකන්න",
+      "en": "Kadukanna",
+      "slug": "kadukanna-lk3224050"
+    },
+    "code": {
+      "id": "LK3224050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.028",
+      "lon": "80.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවන්ගොඩ",
+      "en": "Katuwangoda",
+      "slug": "katuwangoda-lk3224100"
+    },
+    "code": {
+      "id": "LK3224100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.021",
+      "lon": "80.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකුණවෙල",
+      "en": "Kekunawela",
+      "slug": "kekunawela-lk3224020"
+    },
+    "code": {
+      "id": "LK3224020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.052",
+      "lon": "80.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටිමුල්ල උතු",
+      "en": "Kirimetimulla North",
+      "slug": "kirimetimulla-north-lk3224090"
+    },
+    "code": {
+      "id": "LK3224090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.02",
+      "lon": "80.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටිමුල්ල දකු",
+      "en": "Kirimetimulla South",
+      "slug": "kirimetimulla-south-lk3224085"
+    },
+    "code": {
+      "id": "LK3224085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිම්බඩ නැගෙනහිර",
+      "en": "Malimbada East",
+      "slug": "malimbada-east-lk3224105"
+    },
+    "code": {
+      "id": "LK3224105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.002",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිම්බඩ උතුර",
+      "en": "Malimbada North",
+      "slug": "malimbada-north-lk3224110"
+    },
+    "code": {
+      "id": "LK3224110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිම්බඩ දකුණ",
+      "en": "Malimbada South",
+      "slug": "malimbada-south-lk3224115"
+    },
+    "code": {
+      "id": "LK3224115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "5.999",
+      "lon": "80.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිම්බඩ බටහිර",
+      "en": "Malimbada West",
+      "slug": "malimbada-west-lk3224095"
+    },
+    "code": {
+      "id": "LK3224095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.013",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරගොඩ",
+      "en": "Maragoda",
+      "slug": "maragoda-lk3224015"
+    },
+    "code": {
+      "id": "LK3224015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.053",
+      "lon": "80.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාපේ",
+      "en": "Nape",
+      "slug": "nape-lk3224070"
+    },
+    "code": {
+      "id": "LK3224070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.029",
+      "lon": "80.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කියාඬුව",
+      "en": "Pahala Kiyaduwa",
+      "slug": "pahala-kiyaduwa-lk3224010"
+    },
+    "code": {
+      "id": "LK3224010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.058",
+      "lon": "80.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුල්තානාගොඩ නැගෙන",
+      "en": "Sulthanagoda East",
+      "slug": "sulthanagoda-east-lk3224140"
+    },
+    "code": {
+      "id": "LK3224140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "5.988",
+      "lon": "80.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුල්තානාගොඩ දකුණ",
+      "en": "Sulthanagoda South",
+      "slug": "sulthanagoda-south-lk3224145"
+    },
+    "code": {
+      "id": "LK3224145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81051"
+    ],
+    "geo": {
+      "lat": "5.975",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුල්තානාගොඩ බටහිර",
+      "en": "Sulthanagoda West",
+      "slug": "sulthanagoda-west-lk3224135"
+    },
+    "code": {
+      "id": "LK3224135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81051"
+    ],
+    "geo": {
+      "lat": "5.985",
+      "lon": "80.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලිජ්ජවිල",
+      "en": "Thelijjavila",
+      "slug": "thelijjavila-lk3224065"
+    },
+    "code": {
+      "id": "LK3224065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.022",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උනින්දුවෙල",
+      "en": "Uninduwela",
+      "slug": "uninduwela-lk3224060"
+    },
+    "code": {
+      "id": "LK3224060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "6.027",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3224055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙළඳගොඩ",
+      "en": "Welandagoda",
+      "slug": "welandagoda-lk3224055"
+    },
+    "code": {
+      "id": "LK3224055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3224",
+      "level": 3,
+      "name": {
+        "local": "මාලිම්බඩ",
+        "en": "Malimbada",
+        "slug": "malimbada-lk3224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3224",
+        "level": 3,
+        "name": {
+          "local": "මාලිම්බඩ",
+          "en": "Malimbada",
+          "slug": "malimbada-lk3224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81722"
+    ],
+    "geo": {
+      "lat": "6.036",
+      "lon": "80.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,847 @@
+[
+  {
+    "id": "LK5139007",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "",
+      "en": "",
+      "slug": "-lk5139007"
+    },
+    "code": {
+      "id": "LK5139007",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.78",
+      "lon": "81.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 01",
+      "en": "Eravur 01",
+      "slug": "eravur-01-lk5139050"
+    },
+    "code": {
+      "id": "LK5139050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.774",
+      "lon": "81.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 01 A",
+      "en": "Eravur 01A",
+      "slug": "eravur-01a-lk5139055"
+    },
+    "code": {
+      "id": "LK5139055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.771",
+      "lon": "81.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 01 B",
+      "en": "Eravur 01B",
+      "slug": "eravur-01b-lk5139045"
+    },
+    "code": {
+      "id": "LK5139045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.775",
+      "lon": "81.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 02",
+      "en": "Eravur 02",
+      "slug": "eravur-02-lk5139025"
+    },
+    "code": {
+      "id": "LK5139025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.777",
+      "lon": "81.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 02 A",
+      "en": "Eravur 02A",
+      "slug": "eravur-02a-lk5139040"
+    },
+    "code": {
+      "id": "LK5139040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.774",
+      "lon": "81.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 02 B",
+      "en": "Eravur 02B",
+      "slug": "eravur-02b-lk5139030"
+    },
+    "code": {
+      "id": "LK5139030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.78",
+      "lon": "81.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 02 C",
+      "en": "Eravur 02C",
+      "slug": "eravur-02c-lk5139035"
+    },
+    "code": {
+      "id": "LK5139035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.777",
+      "lon": "81.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 03",
+      "en": "Eravur 03",
+      "slug": "eravur-03-lk5139015"
+    },
+    "code": {
+      "id": "LK5139015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.781",
+      "lon": "81.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 3 A",
+      "en": "Eravur 03A",
+      "slug": "eravur-03a-lk5139020"
+    },
+    "code": {
+      "id": "LK5139020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.779",
+      "lon": "81.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 06",
+      "en": "Eravur 06",
+      "slug": "eravur-06-lk5139070"
+    },
+    "code": {
+      "id": "LK5139070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.774",
+      "lon": "81.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 06 A",
+      "en": "Eravur 06A",
+      "slug": "eravur-06a-lk5139060"
+    },
+    "code": {
+      "id": "LK5139060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.773",
+      "lon": "81.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරාවුර් 06 D",
+      "en": "Eravur 06D",
+      "slug": "eravur-06d-lk5139065"
+    },
+    "code": {
+      "id": "LK5139065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5139",
+      "level": 3,
+      "name": {
+        "local": "එරාවූර් නගර",
+        "en": "Eravur Town",
+        "slug": "eravur-town-lk5139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      },
+      {
+        "id": "LK5139",
+        "level": 3,
+        "name": {
+          "local": "එරාවූර් නගර",
+          "en": "Eravur Town",
+          "slug": "eravur-town-lk5139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.774",
+      "lon": "81.604"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

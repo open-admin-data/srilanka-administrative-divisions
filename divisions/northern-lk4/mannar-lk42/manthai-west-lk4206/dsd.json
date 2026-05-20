@@ -1,0 +1,58 @@
+{
+  "id": "LK4206",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාන්තෛ බටහිර",
+    "en": "Manthai West",
+    "slug": "manthai-west-lk4206"
+  },
+  "code": {
+    "id": "LK4206",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK42",
+    "level": 2,
+    "name": {
+      "local": "මන්නාරම දිස්ත්‍රි",
+      "en": "Mannar",
+      "slug": "mannar-lk42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK42",
+      "level": 2,
+      "name": {
+        "local": "මන්නාරම දිස්ත්‍රි",
+        "en": "Mannar",
+        "slug": "mannar-lk42"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 36
+  },
+  "zip_codes": [
+    "41000"
+  ],
+  "geo": {
+    "lat": "9.038",
+    "lon": "80.122"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK1306",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "බණ්ඩාරගම",
+    "en": "Bandaragama",
+    "slug": "bandaragama-lk1306"
+  },
+  "code": {
+    "id": "LK1306",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK13",
+    "level": 2,
+    "name": {
+      "local": "කඵතර දිස්ත්‍රික්ක",
+      "en": "Kalutara",
+      "slug": "kalutara-lk13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 59
+  },
+  "zip_codes": [
+    "12530"
+  ],
+  "geo": {
+    "lat": "6.723",
+    "lon": "79.985"
+  },
+  "metadata": {},
+  "source": {}
+}

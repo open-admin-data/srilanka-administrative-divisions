@@ -1,0 +1,58 @@
+{
+  "id": "LK5127",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාන්මුනේ පත්තු",
+    "en": "Manmunai Pattu",
+    "slug": "manmunai-pattu-lk5127"
+  },
+  "code": {
+    "id": "LK5127",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK51",
+    "level": 2,
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 28
+  },
+  "zip_codes": [
+    "30158"
+  ],
+  "geo": {
+    "lat": "7.637",
+    "lon": "81.759"
+  },
+  "metadata": {},
+  "source": {}
+}

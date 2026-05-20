@@ -1,0 +1,58 @@
+{
+  "id": "LK8133",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "බණ්ඩාරවෙල",
+    "en": "Bandarawela",
+    "slug": "bandarawela-lk8133"
+  },
+  "code": {
+    "id": "LK8133",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK81",
+    "level": 2,
+    "name": {
+      "local": "බදුල්ල දිස්ත්‍රික",
+      "en": "Badulla",
+      "slug": "badulla-lk81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 35
+  },
+  "zip_codes": [
+    "90112"
+  ],
+  "geo": {
+    "lat": "6.833",
+    "lon": "81.021"
+  },
+  "metadata": {},
+  "source": {}
+}

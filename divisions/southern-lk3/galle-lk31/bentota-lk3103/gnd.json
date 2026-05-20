@@ -1,0 +1,3317 @@
+[
+  {
+    "id": "LK3103155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකාඩෙ‍ගොඩ",
+      "en": "Akadegoda",
+      "slug": "akadegoda-lk3103155"
+    },
+    "code": {
+      "id": "LK3103155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.365",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගාගොඩ",
+      "en": "Angagoda",
+      "slug": "angagoda-lk3103035"
+    },
+    "code": {
+      "id": "LK3103035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.419",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අතුරුවැල්ල",
+      "en": "Athuruwella",
+      "slug": "athuruwella-lk3103060"
+    },
+    "code": {
+      "id": "LK3103060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.395",
+      "lon": "80.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝධිමළුව",
+      "en": "Bodhimaluwa",
+      "slug": "bodhimaluwa-lk3103025"
+    },
+    "code": {
+      "id": "LK3103025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.424",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙද්දුව",
+      "en": "Dedduwa",
+      "slug": "dedduwa-lk3103055"
+    },
+    "code": {
+      "id": "LK3103055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.406",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්කබලගොඩ",
+      "en": "Delkabalagoda",
+      "slug": "delkabalagoda-lk3103250"
+    },
+    "code": {
+      "id": "LK3103250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80352"
+    ],
+    "geo": {
+      "lat": "6.354",
+      "lon": "80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඹගහවත්ත",
+      "en": "Dombagahawatta",
+      "slug": "dombagahawatta-lk3103150"
+    },
+    "code": {
+      "id": "LK3103150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.374",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෝපේ",
+      "en": "Dope",
+      "slug": "dope-lk3103030"
+    },
+    "code": {
+      "id": "LK3103030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.417",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලකාක",
+      "en": "Elakaka",
+      "slug": "elakaka-lk3103105"
+    },
+    "code": {
+      "id": "LK3103105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80506"
+    ],
+    "geo": {
+      "lat": "6.4",
+      "lon": "80.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටවලවත්ත නැගෙනහිර",
+      "en": "Etawalawatta East",
+      "slug": "etawalawatta-east-lk3103145"
+    },
+    "code": {
+      "id": "LK3103145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.371",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටවලවත්ත බටහිර",
+      "en": "Etawalawatta West",
+      "slug": "etawalawatta-west-lk3103140"
+    },
+    "code": {
+      "id": "LK3103140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.373",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුංගාගොඩ",
+      "en": "Ethungagoda",
+      "slug": "ethungagoda-lk3103110"
+    },
+    "code": {
+      "id": "LK3103110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.391",
+      "lon": "80.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගම",
+      "en": "Galagama",
+      "slug": "galagama-lk3103070"
+    },
+    "code": {
+      "id": "LK3103070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.388",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්බඩ",
+      "en": "Galbada",
+      "slug": "galbada-lk3103065"
+    },
+    "code": {
+      "id": "LK3103065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.389",
+      "lon": "80.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්තුඩුව",
+      "en": "Galthuduwa",
+      "slug": "galthuduwa-lk3103175"
+    },
+    "code": {
+      "id": "LK3103175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.382",
+      "lon": "80.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනගලපුර",
+      "en": "Gonagalapura",
+      "slug": "gonagalapura-lk3103115"
+    },
+    "code": {
+      "id": "LK3103115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80506"
+    ],
+    "geo": {
+      "lat": "6.384",
+      "lon": "80.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබක්කල",
+      "en": "Habakkala",
+      "slug": "habakkala-lk3103135"
+    },
+    "code": {
+      "id": "LK3103135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.368",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබුරුගල",
+      "en": "Haburugala",
+      "slug": "haburugala-lk3103085"
+    },
+    "code": {
+      "id": "LK3103085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80506"
+    ],
+    "geo": {
+      "lat": "6.406",
+      "lon": "80.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිපන්වත්ත",
+      "en": "Hipanwatta",
+      "slug": "hipanwatta-lk3103255"
+    },
+    "code": {
+      "id": "LK3103255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80352"
+    ],
+    "geo": {
+      "lat": "6.341",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුංගන්තොට වඩුමුල්",
+      "en": "Hunganthota Wadumulla",
+      "slug": "hunganthota-wadumulla-lk3103050"
+    },
+    "code": {
+      "id": "LK3103050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.418",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මාලාවල",
+      "en": "Ihala Malawala",
+      "slug": "ihala-malawala-lk3103230"
+    },
+    "code": {
+      "id": "LK3103230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.372",
+      "lon": "80.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහගල්ල",
+      "en": "Kahagalla",
+      "slug": "kahagalla-lk3103045"
+    },
+    "code": {
+      "id": "LK3103045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.413",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහවෙගම්මැද්ද",
+      "en": "Kahawegammedda",
+      "slug": "kahawegammedda-lk3103160"
+    },
+    "code": {
+      "id": "LK3103160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.362",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කයිකාවල",
+      "en": "Kaikawala",
+      "slug": "kaikawala-lk3103130"
+    },
+    "code": {
+      "id": "LK3103130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.375",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙමුල්ල",
+      "en": "Kandemulla",
+      "slug": "kandemulla-lk3103170"
+    },
+    "code": {
+      "id": "LK3103170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.357",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොළණිය",
+      "en": "Kolaniya",
+      "slug": "kolaniya-lk3103180"
+    },
+    "code": {
+      "id": "LK3103180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.373",
+      "lon": "80.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝම්මල",
+      "en": "Kommala",
+      "slug": "kommala-lk3103020"
+    },
+    "code": {
+      "id": "LK3103020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.43",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටුවබැන්දහේන",
+      "en": "Kotuwabendahena",
+      "slug": "kotuwabendahena-lk3103235"
+    },
+    "code": {
+      "id": "LK3103235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.378",
+      "lon": "80.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩා ඌරගහ",
+      "en": "Kuda Uragaha",
+      "slug": "kuda-uragaha-lk3103240"
+    },
+    "code": {
+      "id": "LK3103240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80352"
+    ],
+    "geo": {
+      "lat": "6.366",
+      "lon": "80.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ ඌරගහ",
+      "en": "Maha Uragaha",
+      "slug": "maha-uragaha-lk3103245"
+    },
+    "code": {
+      "id": "LK3103245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80352"
+    ],
+    "geo": {
+      "lat": "6.357",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගොඩ",
+      "en": "Mahagoda",
+      "slug": "mahagoda-lk3103195"
+    },
+    "code": {
+      "id": "LK3103195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.389",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවිල නැගෙනහිර",
+      "en": "Mahavila East",
+      "slug": "mahavila-east-lk3103210"
+    },
+    "code": {
+      "id": "LK3103210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.392",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවිල බටහිර",
+      "en": "Mahavila West",
+      "slug": "mahavila-west-lk3103205"
+    },
+    "code": {
+      "id": "LK3103205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.383",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලවල",
+      "en": "Malawala",
+      "slug": "malawala-lk3103225"
+    },
+    "code": {
+      "id": "LK3103225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.382",
+      "lon": "80.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිස්වත්ත",
+      "en": "Miriswatta",
+      "slug": "miriswatta-lk3103185"
+    },
+    "code": {
+      "id": "LK3103185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.38",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොඩ",
+      "en": "Moragoda",
+      "slug": "moragoda-lk3103215"
+    },
+    "code": {
+      "id": "LK3103215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.394",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලේගොඩ",
+      "en": "Mullegoda",
+      "slug": "mullegoda-lk3103075"
+    },
+    "code": {
+      "id": "LK3103075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.389",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔලගන්දූව",
+      "en": "Olaganduwa",
+      "slug": "olaganduwa-lk3103120"
+    },
+    "code": {
+      "id": "LK3103120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.379",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහුරුමුල්ල",
+      "en": "Pahurumulla",
+      "slug": "pahurumulla-lk3103005"
+    },
+    "code": {
+      "id": "LK3103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.431",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලේකුඹුර",
+      "en": "Pilekumbura",
+      "slug": "pilekumbura-lk3103200"
+    },
+    "code": {
+      "id": "LK3103200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.371",
+      "lon": "80.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්තොටුවිල",
+      "en": "Ranthotuvila",
+      "slug": "ranthotuvila-lk3103220"
+    },
+    "code": {
+      "id": "LK3103220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.388",
+      "lon": "80.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහරූපාගම",
+      "en": "Sinharoopagama",
+      "slug": "sinharoopagama-lk3103010"
+    },
+    "code": {
+      "id": "LK3103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.425",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුරියගම",
+      "en": "Sooriyagama",
+      "slug": "sooriyagama-lk3103080"
+    },
+    "code": {
+      "id": "LK3103080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80506"
+    ],
+    "geo": {
+      "lat": "6.395",
+      "lon": "80.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොටකනත්ත",
+      "en": "Thotakanatta",
+      "slug": "thotakanatta-lk3103100"
+    },
+    "code": {
+      "id": "LK3103100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12090"
+    ],
+    "geo": {
+      "lat": "6.403",
+      "lon": "80.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුන්දූව නැගෙනහිර",
+      "en": "Thunduwa East",
+      "slug": "thunduwa-east-lk3103095"
+    },
+    "code": {
+      "id": "LK3103095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12090"
+    ],
+    "geo": {
+      "lat": "6.41",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුන්දූව බටහිර",
+      "en": "Thunduwa West",
+      "slug": "thunduwa-west-lk3103090"
+    },
+    "code": {
+      "id": "LK3103090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80506"
+    ],
+    "geo": {
+      "lat": "6.408",
+      "lon": "80.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වියන්දූව",
+      "en": "Viyandoowa",
+      "slug": "viyandoowa-lk3103190"
+    },
+    "code": {
+      "id": "LK3103190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.393",
+      "lon": "80.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරාහේන",
+      "en": "Warahena",
+      "slug": "warahena-lk3103040"
+    },
+    "code": {
+      "id": "LK3103040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.408",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරකාමුල්ල",
+      "en": "Warakamulla",
+      "slug": "warakamulla-lk3103165"
+    },
+    "code": {
+      "id": "LK3103165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80510"
+    ],
+    "geo": {
+      "lat": "6.36",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාලේගම",
+      "en": "Yalegama",
+      "slug": "yalegama-lk3103125"
+    },
+    "code": {
+      "id": "LK3103125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80502"
+    ],
+    "geo": {
+      "lat": "6.382",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාත්‍රාමුල්ල",
+      "en": "Yathramulla",
+      "slug": "yathramulla-lk3103015"
+    },
+    "code": {
+      "id": "LK3103015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3103",
+      "level": 3,
+      "name": {
+        "local": "බෙන්තොට",
+        "en": "Bentota",
+        "slug": "bentota-lk3103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3103",
+        "level": 3,
+        "name": {
+          "local": "බෙන්තොට",
+          "en": "Bentota",
+          "slug": "bentota-lk3103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80500"
+    ],
+    "geo": {
+      "lat": "6.432",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

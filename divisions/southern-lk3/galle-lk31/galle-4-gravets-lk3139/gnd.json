@@ -1,0 +1,3252 @@
+[
+  {
+    "id": "LK3139105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටගන්විල",
+      "en": "Bataganvila",
+      "slug": "bataganvila-lk3139105"
+    },
+    "code": {
+      "id": "LK3139105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.052",
+      "lon": "80.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපෙ නැගෙනහිර",
+      "en": "Bope East",
+      "slug": "bope-east-lk3139050"
+    },
+    "code": {
+      "id": "LK3139050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.052",
+      "lon": "80.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපෙ උතුර",
+      "en": "Bope North",
+      "slug": "bope-north-lk3139045"
+    },
+    "code": {
+      "id": "LK3139045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.057",
+      "lon": "80.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපෙ බටහිර",
+      "en": "Bope West",
+      "slug": "bope-west-lk3139120"
+    },
+    "code": {
+      "id": "LK3139120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.05",
+      "lon": "80.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චීන කොරටුව",
+      "en": "Cheena Koratuwa",
+      "slug": "cheena-koratuwa-lk3139225"
+    },
+    "code": {
+      "id": "LK3139225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.033",
+      "lon": "80.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඩල්ල නැගෙනහිර",
+      "en": "Dadalla East",
+      "slug": "dadalla-east-lk3139130"
+    },
+    "code": {
+      "id": "LK3139130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.051",
+      "lon": "80.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඩල්ල බටහිර",
+      "en": "Dadalla West",
+      "slug": "dadalla-west-lk3139135"
+    },
+    "code": {
+      "id": "LK3139135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.051",
+      "lon": "80.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දංගෙදර",
+      "en": "Dangedara East",
+      "slug": "dangedara-east-lk3139095"
+    },
+    "code": {
+      "id": "LK3139095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.05",
+      "lon": "80.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දංගෙදර බටහිර",
+      "en": "Dangedara West",
+      "slug": "dangedara-west-lk3139100"
+    },
+    "code": {
+      "id": "LK3139100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.053",
+      "lon": "80.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙද්දුගොඩ උතුර",
+      "en": "Deddugoda North",
+      "slug": "deddugoda-north-lk3139070"
+    },
+    "code": {
+      "id": "LK3139070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.063",
+      "lon": "80.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙද්දුගොඩ දකුණ",
+      "en": "Deddugoda South",
+      "slug": "deddugoda-south-lk3139075"
+    },
+    "code": {
+      "id": "LK3139075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.061",
+      "lon": "80.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙවට",
+      "en": "Dewata",
+      "slug": "dewata-lk3139250"
+    },
+    "code": {
+      "id": "LK3139250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80600"
+    ],
+    "geo": {
+      "lat": "6.031",
+      "lon": "80.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවාතුර",
+      "en": "Dewathura",
+      "slug": "dewathura-lk3139240"
+    },
+    "code": {
+      "id": "LK3139240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.038",
+      "lon": "80.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇත්තිලිගොඩ දකුණ",
+      "en": "Ettiligoda South",
+      "slug": "ettiligoda-south-lk3139185"
+    },
+    "code": {
+      "id": "LK3139185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80046"
+    ],
+    "geo": {
+      "lat": "6.047",
+      "lon": "80.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටුව",
+      "en": "Fort",
+      "slug": "fort-lk3139230"
+    },
+    "code": {
+      "id": "LK3139230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.027",
+      "lon": "80.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්වඩුගොඩ",
+      "en": "Galwadugoda",
+      "slug": "galwadugoda-lk3139110"
+    },
+    "code": {
+      "id": "LK3139110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.048",
+      "lon": "80.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිංතොට නැගෙනහිර",
+      "en": "Ginthota East",
+      "slug": "ginthota-east-lk3139035"
+    },
+    "code": {
+      "id": "LK3139035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.054",
+      "lon": "80.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිංතොට බටහිර",
+      "en": "Ginthota West",
+      "slug": "ginthota-west-lk3139030"
+    },
+    "code": {
+      "id": "LK3139030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.06",
+      "lon": "80.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුවැල්ල",
+      "en": "Kaluwella",
+      "slug": "kaluwella-lk3139220"
+    },
+    "code": {
+      "id": "LK3139220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.035",
+      "lon": "80.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙවත්ත",
+      "en": "Kandewatta",
+      "slug": "kandewatta-lk3139160"
+    },
+    "code": {
+      "id": "LK3139160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.041",
+      "lon": "80.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුගොඩ",
+      "en": "Katugoda",
+      "slug": "katugoda-lk3139245"
+    },
+    "code": {
+      "id": "LK3139245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80600"
+    ],
+    "geo": {
+      "lat": "6.035",
+      "lon": "80.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගහ",
+      "en": "Kongaha",
+      "slug": "kongaha-lk3139205"
+    },
+    "code": {
+      "id": "LK3139205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.044",
+      "lon": "80.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹල්වැල්ල උතුර",
+      "en": "Kumbalwella North",
+      "slug": "kumbalwella-north-lk3139055"
+    },
+    "code": {
+      "id": "LK3139055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.057",
+      "lon": "80.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹල්වැල්ල දකුණ",
+      "en": "Kumbalwella South",
+      "slug": "kumbalwella-south-lk3139145"
+    },
+    "code": {
+      "id": "LK3139145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.046",
+      "lon": "80.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුවත්ත",
+      "en": "Kurunduwatta",
+      "slug": "kurunduwatta-lk3139020"
+    },
+    "code": {
+      "id": "LK3139020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.072",
+      "lon": "80.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩපාතල",
+      "en": "Madapathala",
+      "slug": "madapathala-lk3139170"
+    },
+    "code": {
+      "id": "LK3139170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.045",
+      "lon": "80.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩවලමුල්ල උතුර",
+      "en": "Madawalamulla North",
+      "slug": "madawalamulla-north-lk3139060"
+    },
+    "code": {
+      "id": "LK3139060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.058",
+      "lon": "80.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩවලමුල්ල දකුණ",
+      "en": "Madawalamulla South",
+      "slug": "madawalamulla-south-lk3139065"
+    },
+    "code": {
+      "id": "LK3139065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.059",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගාල්ල",
+      "en": "Magalla",
+      "slug": "magalla-lk3139235"
+    },
+    "code": {
+      "id": "LK3139235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.036",
+      "lon": "80.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ හපුගල",
+      "en": "Maha Hapugala",
+      "slug": "maha-hapugala-lk3139015"
+    },
+    "code": {
+      "id": "LK3139015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.076",
+      "lon": "80.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහමෝදර",
+      "en": "Mahamodara",
+      "slug": "mahamodara-lk3139150"
+    },
+    "code": {
+      "id": "LK3139150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.04",
+      "lon": "80.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාඉ‍ටිපේ",
+      "en": "Maitipe",
+      "slug": "maitipe-lk3139080"
+    },
+    "code": {
+      "id": "LK3139080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80046"
+    ],
+    "geo": {
+      "lat": "6.06",
+      "lon": "80.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මකුළුව",
+      "en": "Makuluwa",
+      "slug": "makuluwa-lk3139190"
+    },
+    "code": {
+      "id": "LK3139190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.043",
+      "lon": "80.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලිගස්පේ",
+      "en": "Maligaspe",
+      "slug": "maligaspe-lk3139090"
+    },
+    "code": {
+      "id": "LK3139090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.053",
+      "lon": "80.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිලිද්දුව",
+      "en": "Milidduwa",
+      "slug": "milidduwa-lk3139180"
+    },
+    "code": {
+      "id": "LK3139180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.048",
+      "lon": "80.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිනුවන්ගොඩ",
+      "en": "Minuwangoda",
+      "slug": "minuwangoda-lk3139215"
+    },
+    "code": {
+      "id": "LK3139215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.039",
+      "lon": "80.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔසනාගොඩ",
+      "en": "Osanagoda",
+      "slug": "osanagoda-lk3139155"
+    },
+    "code": {
+      "id": "LK3139155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.04",
+      "lon": "80.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙට්ටිගලවත්ත",
+      "en": "Pettigalawatta",
+      "slug": "pettigalawatta-lk3139195"
+    },
+    "code": {
+      "id": "LK3139195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.038",
+      "lon": "80.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පියදිගම",
+      "en": "Piyadigama",
+      "slug": "piyadigama-lk3139040"
+    },
+    "code": {
+      "id": "LK3139040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.061",
+      "lon": "80.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොකුණවත්ත",
+      "en": "Pokunawatta",
+      "slug": "pokunawatta-lk3139175"
+    },
+    "code": {
+      "id": "LK3139175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.047",
+      "lon": "80.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිච්මන්ඩ්කන්ද",
+      "en": "Richmond Kanda",
+      "slug": "richmond-kanda-lk3139115"
+    },
+    "code": {
+      "id": "LK3139115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.052",
+      "lon": "80.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සංඝමිත්තපුර",
+      "en": "Sanghamittapura",
+      "slug": "sanghamittapura-lk3139165"
+    },
+    "code": {
+      "id": "LK3139165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.045",
+      "lon": "80.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාගහවත්ත",
+      "en": "Siyambalagahawatta",
+      "slug": "siyambalagahawatta-lk3139125"
+    },
+    "code": {
+      "id": "LK3139125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.047",
+      "lon": "80.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලාපිටිය",
+      "en": "Thalapitiya",
+      "slug": "thalapitiya-lk3139200"
+    },
+    "code": {
+      "id": "LK3139200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.041",
+      "lon": "80.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උක්වත්ත නැගෙනහිර",
+      "en": "Ukwatta East",
+      "slug": "ukwatta-east-lk3139005"
+    },
+    "code": {
+      "id": "LK3139005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80042"
+    ],
+    "geo": {
+      "lat": "6.085",
+      "lon": "80.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උක්වත්ත බටහිර",
+      "en": "Ukwatta West",
+      "slug": "ukwatta-west-lk3139010"
+    },
+    "code": {
+      "id": "LK3139010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80270"
+    ],
+    "geo": {
+      "lat": "6.082",
+      "lon": "80.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලව්වත්ත",
+      "en": "Walawwatta",
+      "slug": "walawwatta-lk3139140"
+    },
+    "code": {
+      "id": "LK3139140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.047",
+      "lon": "80.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිපත",
+      "en": "Welipatha",
+      "slug": "welipatha-lk3139085"
+    },
+    "code": {
+      "id": "LK3139085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80044"
+    ],
+    "geo": {
+      "lat": "6.066",
+      "lon": "80.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිපිටිමෝදර",
+      "en": "Welipitimodara",
+      "slug": "welipitimodara-lk3139025"
+    },
+    "code": {
+      "id": "LK3139025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80280"
+    ],
+    "geo": {
+      "lat": "6.065",
+      "lon": "80.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිවත්ත",
+      "en": "Weliwatta",
+      "slug": "weliwatta-lk3139210"
+    },
+    "code": {
+      "id": "LK3139210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3139",
+      "level": 3,
+      "name": {
+        "local": "කඩවත්සතර",
+        "en": "Galle 4 Gravets",
+        "slug": "galle-4-gravets-lk3139"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3139",
+        "level": 3,
+        "name": {
+          "local": "කඩවත්සතර",
+          "en": "Galle 4 Gravets",
+          "slug": "galle-4-gravets-lk3139"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.038",
+      "lon": "80.219"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

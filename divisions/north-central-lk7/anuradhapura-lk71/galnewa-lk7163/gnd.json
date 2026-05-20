@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "LK7163040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුල්නෑව",
+      "en": "Bulnewa",
+      "slug": "bulnewa-lk7163040"
+    },
+    "code": {
+      "id": "LK7163040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.047",
+      "lon": "80.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්නෑව නගරය",
+      "en": "Galnewa Town",
+      "slug": "galnewa-town-lk7163085"
+    },
+    "code": {
+      "id": "LK7163085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.041",
+      "lon": "80.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්නෑවගම",
+      "en": "Galnewagama",
+      "slug": "galnewagama-lk7163080"
+    },
+    "code": {
+      "id": "LK7163080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.029",
+      "lon": "80.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳුන්ගම",
+      "en": "Hadungama",
+      "slug": "hadungama-lk7163095"
+    },
+    "code": {
+      "id": "LK7163095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.013",
+      "lon": "80.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙළබොදුගම",
+      "en": "Helabodugama",
+      "slug": "helabodugama-lk7163030"
+    },
+    "code": {
+      "id": "LK7163030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.048",
+      "lon": "80.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කලන්කුට්ටිය",
+      "en": "Ihala Kalankuttiya",
+      "slug": "ihala-kalankuttiya-lk7163055"
+    },
+    "code": {
+      "id": "LK7163055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50174"
+    ],
+    "geo": {
+      "lat": "8.055",
+      "lon": "80.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදවච්චිය",
+      "en": "Kala - Medawachchiya",
+      "slug": "kala-medawachchiya-lk7163105"
+    },
+    "code": {
+      "id": "LK7163105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "8.011",
+      "lon": "80.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්ලංචිය",
+      "en": "Kallanchiya",
+      "slug": "kallanchiya-lk7163115"
+    },
+    "code": {
+      "id": "LK7163115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.986",
+      "lon": "80.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙගම",
+      "en": "Kandegama",
+      "slug": "kandegama-lk7163135"
+    },
+    "code": {
+      "id": "LK7163135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50184"
+    ],
+    "geo": {
+      "lat": "7.966",
+      "lon": "80.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුලේගම",
+      "en": "Kandulegama",
+      "slug": "kandulegama-lk7163140"
+    },
+    "code": {
+      "id": "LK7163140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.96",
+      "lon": "80.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුළුගමුව",
+      "en": "Kandulugamuwa",
+      "slug": "kandulugamuwa-lk7163145"
+    },
+    "code": {
+      "id": "LK7163145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.974",
+      "lon": "80.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරුවලගස්වැව",
+      "en": "Karuwalagaswewa",
+      "slug": "karuwalagaswewa-lk7163020"
+    },
+    "code": {
+      "id": "LK7163020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50284"
+    ],
+    "geo": {
+      "lat": "8.07",
+      "lon": "80.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කත්තරගම",
+      "en": "Kattaragama",
+      "slug": "kattaragama-lk7163035"
+    },
+    "code": {
+      "id": "LK7163035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.035",
+      "lon": "80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුක්වැව",
+      "en": "Kumbukwewa",
+      "slug": "kumbukwewa-lk7163110"
+    },
+    "code": {
+      "id": "LK7163110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "8.001",
+      "lon": "80.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලෝලුගස්වැව",
+      "en": "Lolugaswewa",
+      "slug": "lolugaswewa-lk7163070"
+    },
+    "code": {
+      "id": "LK7163070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "8.032",
+      "lon": "80.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්බලිගල",
+      "en": "Malbaligala",
+      "slug": "malbaligala-lk7163090"
+    },
+    "code": {
+      "id": "LK7163090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.031",
+      "lon": "80.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිදෙල්ලෑව",
+      "en": "Midellewa",
+      "slug": "midellewa-lk7163050"
+    },
+    "code": {
+      "id": "LK7163050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50174"
+    ],
+    "geo": {
+      "lat": "8.053",
+      "lon": "80.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුස්නව",
+      "en": "Musnawa",
+      "slug": "musnawa-lk7163100"
+    },
+    "code": {
+      "id": "LK7163100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "8.004",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාමල්ගමුව",
+      "en": "Namalgamuwa",
+      "slug": "namalgamuwa-lk7163005"
+    },
+    "code": {
+      "id": "LK7163005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50176"
+    ],
+    "geo": {
+      "lat": "8.077",
+      "lon": "80.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෑගම",
+      "en": "Negama",
+      "slug": "negama-lk7163120"
+    },
+    "code": {
+      "id": "LK7163120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.979",
+      "lon": "80.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕබඩයාගම",
+      "en": "Obadayagama",
+      "slug": "obadayagama-lk7163010"
+    },
+    "code": {
+      "id": "LK7163010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50176"
+    ],
+    "geo": {
+      "lat": "8.077",
+      "lon": "80.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔටුනුපැලැදිගම",
+      "en": "Otunupelandigama",
+      "slug": "otunupelandigama-lk7163015"
+    },
+    "code": {
+      "id": "LK7163015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50174"
+    ],
+    "geo": {
+      "lat": "8.071",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කලන්කුට්ටිය",
+      "en": "Pahala Kalankuttiya",
+      "slug": "pahala-kalankuttiya-lk7163060"
+    },
+    "code": {
+      "id": "LK7163060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50174"
+    ],
+    "geo": {
+      "lat": "8.061",
+      "lon": "80.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටියේයාය",
+      "en": "Pitiye Yaya",
+      "slug": "pitiye-yaya-lk7163075"
+    },
+    "code": {
+      "id": "LK7163075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.022",
+      "lon": "80.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දකුණු සියඹලන්ගමුව",
+      "en": "Siyambalangamuwa South",
+      "slug": "siyambalangamuwa-south-lk7163150"
+    },
+    "code": {
+      "id": "LK7163150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.955",
+      "lon": "80.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලෑව",
+      "en": "Siyambalewa",
+      "slug": "siyambalewa-lk7163065"
+    },
+    "code": {
+      "id": "LK7163065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "8.02",
+      "lon": "80.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොරණේගම",
+      "en": "Thorane Gama",
+      "slug": "thorane-gama-lk7163045"
+    },
+    "code": {
+      "id": "LK7163045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.053",
+      "lon": "80.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්ගල හල්මිල්ලෑව",
+      "en": "Usgala Halmillawewa",
+      "slug": "usgala-halmillawewa-lk7163025"
+    },
+    "code": {
+      "id": "LK7163025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50284"
+    ],
+    "geo": {
+      "lat": "8.066",
+      "lon": "80.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙරුංකුලම",
+      "en": "Verunkulama",
+      "slug": "verunkulama-lk7163125"
+    },
+    "code": {
+      "id": "LK7163125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50180"
+    ],
+    "geo": {
+      "lat": "7.99",
+      "lon": "80.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7163130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලස්වැව",
+      "en": "Walaswewa",
+      "slug": "walaswewa-lk7163130"
+    },
+    "code": {
+      "id": "LK7163130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7163",
+      "level": 3,
+      "name": {
+        "local": "ගල්නෑව",
+        "en": "Galnewa",
+        "slug": "galnewa-lk7163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7163",
+        "level": 3,
+        "name": {
+          "local": "ගල්නෑව",
+          "en": "Galnewa",
+          "slug": "galnewa-lk7163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50170"
+    ],
+    "geo": {
+      "lat": "8.004",
+      "lon": "80.504"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

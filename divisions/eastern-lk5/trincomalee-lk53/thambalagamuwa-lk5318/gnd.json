@@ -1,0 +1,782 @@
+[
+  {
+    "id": "LK5318005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්මැටියාව උතුර",
+      "en": "Galmetiyawa North",
+      "slug": "galmetiyawa-north-lk5318005"
+    },
+    "code": {
+      "id": "LK5318005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.539",
+      "lon": "81.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්මැටියාව දකුණ",
+      "en": "Galmetiyawa South",
+      "slug": "galmetiyawa-south-lk5318050"
+    },
+    "code": {
+      "id": "LK5318050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50008"
+    ],
+    "geo": {
+      "lat": "8.458",
+      "lon": "81.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොවිල්අඩි",
+      "en": "Kovil Kudiyiruppu",
+      "slug": "kovil-kudiyiruppu-lk5318035"
+    },
+    "code": {
+      "id": "LK5318035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.478",
+      "lon": "81.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීරානගර්",
+      "en": "Meeranagar",
+      "slug": "meeranagar-lk5318025"
+    },
+    "code": {
+      "id": "LK5318025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.479",
+      "lon": "81.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිපොතාන",
+      "en": "Mollipothana",
+      "slug": "mollipothana-lk5318055"
+    },
+    "code": {
+      "id": "LK5318055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50008"
+    ],
+    "geo": {
+      "lat": "8.431",
+      "lon": "81.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිපොතාන නැගෙන",
+      "en": "Mollipothana East",
+      "slug": "mollipothana-east-lk5318060"
+    },
+    "code": {
+      "id": "LK5318060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50008"
+    ],
+    "geo": {
+      "lat": "8.433",
+      "lon": "81.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිපොතාන උතුර",
+      "en": "Mollipothana North",
+      "slug": "mollipothana-north-lk5318045"
+    },
+    "code": {
+      "id": "LK5318045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50008"
+    ],
+    "geo": {
+      "lat": "8.448",
+      "lon": "81.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලම්පටාරු",
+      "en": "Palampoddaru",
+      "slug": "palampoddaru-lk5318010"
+    },
+    "code": {
+      "id": "LK5318010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.518",
+      "lon": "81.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොක්කුරුණි",
+      "en": "Pokkuruni",
+      "slug": "pokkuruni-lk5318020"
+    },
+    "code": {
+      "id": "LK5318020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.492",
+      "lon": "81.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුදුකුඩියිරුප්පු",
+      "en": "Puthukudiyirippu",
+      "slug": "puthukudiyirippu-lk5318015"
+    },
+    "code": {
+      "id": "LK5318015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.499",
+      "lon": "81.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරාජ්නගර්",
+      "en": "Sirajnagar",
+      "slug": "sirajnagar-lk5318030"
+    },
+    "code": {
+      "id": "LK5318030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50008"
+    ],
+    "geo": {
+      "lat": "8.457",
+      "lon": "81.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5318040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹලගමුව",
+      "en": "Thampalagauwa",
+      "slug": "thampalagauwa-lk5318040"
+    },
+    "code": {
+      "id": "LK5318040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5318",
+      "level": 3,
+      "name": {
+        "local": "තඹලගමුව",
+        "en": "Thambalagamuwa",
+        "slug": "thambalagamuwa-lk5318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5318",
+        "level": 3,
+        "name": {
+          "local": "තඹලගමුව",
+          "en": "Thambalagamuwa",
+          "slug": "thambalagamuwa-lk5318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31046"
+    ],
+    "geo": {
+      "lat": "8.483",
+      "lon": "81.127"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

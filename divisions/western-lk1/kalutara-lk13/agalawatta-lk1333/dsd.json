@@ -1,0 +1,58 @@
+{
+  "id": "LK1333",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "අගලවත්ත",
+    "en": "Agalawatta",
+    "slug": "agalawatta-lk1333"
+  },
+  "code": {
+    "id": "LK1333",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK13",
+    "level": 2,
+    "name": {
+      "local": "කඵතර දිස්ත්‍රික්ක",
+      "en": "Kalutara",
+      "slug": "kalutara-lk13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 34
+  },
+  "zip_codes": [
+    "12222"
+  ],
+  "geo": {
+    "lat": "6.508",
+    "lon": "80.171"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK1218",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වත්තල",
+    "en": "Wattala",
+    "slug": "wattala-lk1218"
+  },
+  "code": {
+    "id": "LK1218",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK12",
+    "level": 2,
+    "name": {
+      "local": "ගම්පහ දිස්ත්‍රික්",
+      "en": "Gampaha",
+      "slug": "gampaha-lk12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 46
+  },
+  "zip_codes": [
+    "11324"
+  ],
+  "geo": {
+    "lat": "7.041",
+    "lon": "79.872"
+  },
+  "metadata": {},
+  "source": {}
+}

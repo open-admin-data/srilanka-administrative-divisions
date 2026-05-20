@@ -1,0 +1,930 @@
+[
+  {
+    "id": "LK6224",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ආණමඩුව",
+      "en": "Anamaduwa",
+      "slug": "anamaduwa-lk6224"
+    },
+    "code": {
+      "id": "LK6224",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "61500"
+    ],
+    "geo": {
+      "lat": "7.894",
+      "lon": "80.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ආරච්චිකට්ටුව",
+      "en": "Arachchikattuwa",
+      "slug": "arachchikattuwa-lk6230"
+    },
+    "code": {
+      "id": "LK6230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "61280"
+    ],
+    "geo": {
+      "lat": "7.675",
+      "lon": "79.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හලාවත",
+      "en": "Chilaw",
+      "slug": "chilaw-lk6233"
+    },
+    "code": {
+      "id": "LK6233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 49
+    },
+    "zip_codes": [
+      "61018"
+    ],
+    "geo": {
+      "lat": "7.572",
+      "lon": "79.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6248",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දංකොටුව",
+      "en": "Dankotuwa",
+      "slug": "dankotuwa-lk6248"
+    },
+    "code": {
+      "id": "LK6248",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "61136"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කල්පිටිය",
+      "en": "Kalpitiya",
+      "slug": "kalpitiya-lk6203"
+    },
+    "code": {
+      "id": "LK6203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "61360"
+    ],
+    "geo": {
+      "lat": "8.156",
+      "lon": "79.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කරුවලගස්වැව",
+      "en": "Karuwalagaswewa",
+      "slug": "karuwalagaswewa-lk6209"
+    },
+    "code": {
+      "id": "LK6209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "61312"
+    ],
+    "geo": {
+      "lat": "8.124",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6236",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාදම්පෙ",
+      "en": "Madampe",
+      "slug": "madampe-lk6236"
+    },
+    "code": {
+      "id": "LK6236",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 49
+    },
+    "zip_codes": [
+      "61233"
+    ],
+    "geo": {
+      "lat": "7.529",
+      "lon": "79.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහකුඹුක්කඩවල",
+      "en": "Mahakumbukkadawala",
+      "slug": "mahakumbukkadawala-lk6221"
+    },
+    "code": {
+      "id": "LK6221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "61272"
+    ],
+    "geo": {
+      "lat": "7.873",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6239",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහවැව",
+      "en": "Mahawewa",
+      "slug": "mahawewa-lk6239"
+    },
+    "code": {
+      "id": "LK6239",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "51416"
+    ],
+    "geo": {
+      "lat": "7.464",
+      "lon": "79.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මුන්දලම",
+      "en": "Mundel",
+      "slug": "mundel-lk6218"
+    },
+    "code": {
+      "id": "LK6218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "61266"
+    ],
+    "geo": {
+      "lat": "7.846",
+      "lon": "79.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6242",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නාත්තන්ඩිය",
+      "en": "Nattandiya",
+      "slug": "nattandiya-lk6242"
+    },
+    "code": {
+      "id": "LK6242",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "61154"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නවගත්තේගම",
+      "en": "Nawagattegama",
+      "slug": "nawagattegama-lk6212"
+    },
+    "code": {
+      "id": "LK6212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 19
+    },
+    "zip_codes": [
+      "61520"
+    ],
+    "geo": {
+      "lat": "8.008",
+      "lon": "80.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පල්ලම",
+      "en": "Pallama",
+      "slug": "pallama-lk6227"
+    },
+    "code": {
+      "id": "LK6227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 18
+    },
+    "zip_codes": [
+      "61040"
+    ],
+    "geo": {
+      "lat": "7.706",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පුත්තලම",
+      "en": "Puttalam",
+      "slug": "puttalam-lk6215"
+    },
+    "code": {
+      "id": "LK6215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 22
+    },
+    "zip_codes": [
+      "61300"
+    ],
+    "geo": {
+      "lat": "8.022",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වනාතවිල්ලුව",
+      "en": "Vanathavilluwa",
+      "slug": "vanathavilluwa-lk6206"
+    },
+    "code": {
+      "id": "LK6206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "61360"
+    ],
+    "geo": {
+      "lat": "8.325",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වෙන්නප්පුව",
+      "en": "Wennappuwa",
+      "slug": "wennappuwa-lk6245"
+    },
+    "code": {
+      "id": "LK6245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 52
+    },
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "79.853"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "LK4312",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වෙන්ගලචෙඩ්ඩිකුලම",
+    "en": "Vengalacheddikulam",
+    "slug": "vengalacheddikulam-lk4312"
+  },
+  "code": {
+    "id": "LK4312",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK43",
+    "level": 2,
+    "name": {
+      "local": "වවුනියා දිස්ත්‍රි",
+      "en": "Vavuniya",
+      "slug": "vavuniya-lk43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK43",
+      "level": 2,
+      "name": {
+        "local": "වවුනියා දිස්ත්‍රි",
+        "en": "Vavuniya",
+        "slug": "vavuniya-lk43"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 20
+  },
+  "zip_codes": [
+    "50506"
+  ],
+  "geo": {
+    "lat": "8.686",
+    "lon": "80.297"
+  },
+  "metadata": {},
+  "source": {}
+}

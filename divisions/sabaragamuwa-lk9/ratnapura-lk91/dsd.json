@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "LK9130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අයගම",
+      "en": "Ayagama",
+      "slug": "ayagama-lk9130"
+    },
+    "code": {
+      "id": "LK9130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 21
+    },
+    "zip_codes": [
+      "70021"
+    ],
+    "geo": {
+      "lat": "6.643",
+      "lon": "80.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බලංගොඩ",
+      "en": "Balangoda",
+      "slug": "balangoda-lk9118"
+    },
+    "code": {
+      "id": "LK9118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 41
+    },
+    "zip_codes": [
+      "70127"
+    ],
+    "geo": {
+      "lat": "6.659",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇහැලියගොඩ",
+      "en": "Eheliyagoda",
+      "slug": "eheliyagoda-lk9103"
+    },
+    "code": {
+      "id": "LK9103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "70604"
+    ],
+    "geo": {
+      "lat": "6.842",
+      "lon": "80.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇලපාත",
+      "en": "Elapatha",
+      "slug": "elapatha-lk9127"
+    },
+    "code": {
+      "id": "LK9127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "70032"
+    ],
+    "geo": {
+      "lat": "6.662",
+      "lon": "80.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9148",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇඹිලිපිටිය",
+      "en": "Embilipitiya",
+      "slug": "embilipitiya-lk9148"
+    },
+    "code": {
+      "id": "LK9148",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "70250"
+    ],
+    "geo": {
+      "lat": "6.36",
+      "lon": "80.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගොඩකවෙල",
+      "en": "Godakawela",
+      "slug": "godakawela-lk9142"
+    },
+    "code": {
+      "id": "LK9142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.509",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉඹුල්පේ",
+      "en": "Imbulpe",
+      "slug": "imbulpe-lk9115"
+    },
+    "code": {
+      "id": "LK9115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 50
+    },
+    "zip_codes": [
+      "70140"
+    ],
+    "geo": {
+      "lat": "6.712",
+      "lon": "80.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කහවත්ත",
+      "en": "Kahawattha",
+      "slug": "kahawattha-lk9139"
+    },
+    "code": {
+      "id": "LK9139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 21
+    },
+    "zip_codes": [
+      "70156"
+    ],
+    "geo": {
+      "lat": "6.523",
+      "lon": "80.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කලවාන",
+      "en": "Kalawana",
+      "slug": "kalawana-lk9133"
+    },
+    "code": {
+      "id": "LK9133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "70459"
+    ],
+    "geo": {
+      "lat": "6.475",
+      "lon": "80.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කල්තොට",
+      "en": "Kalthota",
+      "slug": "kalthota-lk9154"
+    },
+    "code": {
+      "id": "LK9154",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 12
+    },
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.601",
+      "lon": "80.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කිරිඇල්ල",
+      "en": "Kiriella",
+      "slug": "kiriella-lk9109"
+    },
+    "code": {
+      "id": "LK9109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 17
+    },
+    "zip_codes": [
+      "70480"
+    ],
+    "geo": {
+      "lat": "6.76",
+      "lon": "80.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9151",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොලොන්න",
+      "en": "Kolonna",
+      "slug": "kolonna-lk9151"
+    },
+    "code": {
+      "id": "LK9151",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 29
+    },
+    "zip_codes": [
+      "70350"
+    ],
+    "geo": {
+      "lat": "6.383",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කුරුවිට",
+      "en": "Kuruvita",
+      "slug": "kuruvita-lk9106"
+    },
+    "code": {
+      "id": "LK9106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "70500"
+    ],
+    "geo": {
+      "lat": "6.789",
+      "lon": "80.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නිවිතිගල",
+      "en": "Nivithigala",
+      "slug": "nivithigala-lk9136"
+    },
+    "code": {
+      "id": "LK9136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 24
+    },
+    "zip_codes": [
+      "70404"
+    ],
+    "geo": {
+      "lat": "6.556",
+      "lon": "80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඕපනායක",
+      "en": "Opanayake",
+      "slug": "opanayake-lk9121"
+    },
+    "code": {
+      "id": "LK9121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "70080"
+    ],
+    "geo": {
+      "lat": "6.607",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පැල්මඩුල්ල",
+      "en": "Pelmadulla",
+      "slug": "pelmadulla-lk9124"
+    },
+    "code": {
+      "id": "LK9124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 37
+    },
+    "zip_codes": [
+      "70056"
+    ],
+    "geo": {
+      "lat": "6.639",
+      "lon": "80.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රත්නපුර",
+      "en": "Ratnapura",
+      "slug": "ratnapura-lk9112"
+    },
+    "code": {
+      "id": "LK9112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 53
+    },
+    "zip_codes": [
+      "70005"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිගෙපොල",
+      "en": "Weligepola",
+      "slug": "weligepola-lk9145"
+    },
+    "code": {
+      "id": "LK9145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK91",
+      "level": 2,
+      "name": {
+        "local": "රත්නපුර දිස්ත්‍රි",
+        "en": "Ratnapura",
+        "slug": "ratnapura-lk91"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.542",
+      "lon": "80.726"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

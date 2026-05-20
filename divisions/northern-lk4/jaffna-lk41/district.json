@@ -1,0 +1,50 @@
+{
+  "id": "LK41",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "යාපනය දිස්ත්‍රික්",
+    "en": "Jaffna",
+    "slug": "jaffna-lk41"
+  },
+  "code": {
+    "id": "LK41",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK4",
+    "level": 1,
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 15,
+    "gnd": 436
+  },
+  "zip_codes": [
+    "40000"
+  ],
+  "geo": {
+    "lat": "9.644",
+    "lon": "79.908"
+  },
+  "metadata": {},
+  "source": {}
+}

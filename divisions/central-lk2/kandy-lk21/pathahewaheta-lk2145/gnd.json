@@ -1,0 +1,4747 @@
+[
+  {
+    "id": "LK2145095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංකෙලිපිටිය",
+      "en": "Ankelipitiya",
+      "slug": "ankelipitiya-lk2145095"
+    },
+    "code": {
+      "id": "LK2145095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20206"
+    ],
+    "geo": {
+      "lat": "7.237",
+      "lon": "80.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටගල්ල",
+      "en": "Batagalla",
+      "slug": "batagalla-lk2145100"
+    },
+    "code": {
+      "id": "LK2145100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20206"
+    ],
+    "geo": {
+      "lat": "7.247",
+      "lon": "80.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බව්ලාන",
+      "en": "Bawlana",
+      "slug": "bawlana-lk2145315"
+    },
+    "code": {
+      "id": "LK2145315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.214",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලෑපේ",
+      "en": "Bolepa",
+      "slug": "bolepa-lk2145210"
+    },
+    "code": {
+      "id": "LK2145210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90104"
+    ],
+    "geo": {
+      "lat": "7.235",
+      "lon": "80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බූටාවත්ත උතුර",
+      "en": "Bootawatta North",
+      "slug": "bootawatta-north-lk2145085"
+    },
+    "code": {
+      "id": "LK2145085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.243",
+      "lon": "80.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බූටාවත්ත දකුණ",
+      "en": "Bootawatta South",
+      "slug": "bootawatta-south-lk2145190"
+    },
+    "code": {
+      "id": "LK2145190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.236",
+      "lon": "80.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපිටිය",
+      "en": "Bopitiya",
+      "slug": "bopitiya-lk2145350"
+    },
+    "code": {
+      "id": "LK2145350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.197",
+      "lon": "80.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දමුණුගොල්ල",
+      "en": "Damunugolla",
+      "slug": "damunugolla-lk2145230"
+    },
+    "code": {
+      "id": "LK2145230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.225",
+      "lon": "80.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුල්මුරේ",
+      "en": "Doolmure",
+      "slug": "doolmure-lk2145080"
+    },
+    "code": {
+      "id": "LK2145080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "80.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලිකේවෙල",
+      "en": "Elikewela",
+      "slug": "elikewela-lk2145280"
+    },
+    "code": {
+      "id": "LK2145280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.215",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුල්ගම නැගෙනහිර",
+      "en": "Ethulgama East",
+      "slug": "ethulgama-east-lk2145105"
+    },
+    "code": {
+      "id": "LK2145105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20206"
+    ],
+    "geo": {
+      "lat": "7.243",
+      "lon": "80.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුල්ගම උතුර",
+      "en": "Ethulgama North",
+      "slug": "ethulgama-north-lk2145110"
+    },
+    "code": {
+      "id": "LK2145110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.245",
+      "lon": "80.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුල්ගම දකුණ",
+      "en": "Ethulgama South",
+      "slug": "ethulgama-south-lk2145155"
+    },
+    "code": {
+      "id": "LK2145155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.234",
+      "lon": "80.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතුල්ගම බටහිර",
+      "en": "Ethulgama West",
+      "slug": "ethulgama-west-lk2145150"
+    },
+    "code": {
+      "id": "LK2145150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගොඩ",
+      "en": "Galagoda",
+      "slug": "galagoda-lk2145300"
+    },
+    "code": {
+      "id": "LK2145300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.209",
+      "lon": "80.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගාල්තැන්න",
+      "en": "Galthenna",
+      "slug": "galthenna-lk2145010"
+    },
+    "code": {
+      "id": "LK2145010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20160"
+    ],
+    "geo": {
+      "lat": "7.256",
+      "lon": "80.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩලවෙල",
+      "en": "Godalawela",
+      "slug": "godalawela-lk2145205"
+    },
+    "code": {
+      "id": "LK2145205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.237",
+      "lon": "80.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩමුන්න නැගෙනහිර",
+      "en": "Godamunna East",
+      "slug": "godamunna-east-lk2145250"
+    },
+    "code": {
+      "id": "LK2145250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.225",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩමුන්න බටහිර",
+      "en": "Godamunna West",
+      "slug": "godamunna-west-lk2145195"
+    },
+    "code": {
+      "id": "LK2145195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.227",
+      "lon": "80.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩම්පිටිය",
+      "en": "Godompitiya",
+      "slug": "godompitiya-lk2145030"
+    },
+    "code": {
+      "id": "LK2145030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20260"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුතලේ එ‍ගොඩගම",
+      "en": "Haputhale Egodagama",
+      "slug": "haputhale-egodagama-lk2145160"
+    },
+    "code": {
+      "id": "LK2145160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20206"
+    ],
+    "geo": {
+      "lat": "7.237",
+      "lon": "80.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුතලේ පල්ලේගම",
+      "en": "Haputhale Pallegama",
+      "slug": "haputhale-pallegama-lk2145175"
+    },
+    "code": {
+      "id": "LK2145175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20204"
+    ],
+    "geo": {
+      "lat": "7.232",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුතලේ උඩගම",
+      "en": "Haputhale Udagama",
+      "slug": "haputhale-udagama-lk2145165"
+    },
+    "code": {
+      "id": "LK2145165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20206"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හාරගම",
+      "en": "Haragama",
+      "slug": "haragama-lk2145065"
+    },
+    "code": {
+      "id": "LK2145065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90104"
+    ],
+    "geo": {
+      "lat": "7.249",
+      "lon": "80.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේවාවිස්ස නැගෙනහි",
+      "en": "Hewavissa East",
+      "slug": "hewavissa-east-lk2145305"
+    },
+    "code": {
+      "id": "LK2145305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.208",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේවාවිස්ස බටහිර",
+      "en": "Hewavissa West",
+      "slug": "hewavissa-west-lk2145310"
+    },
+    "code": {
+      "id": "LK2145310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.211",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිප්පොල",
+      "en": "Hippola",
+      "slug": "hippola-lk2145035"
+    },
+    "code": {
+      "id": "LK2145035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.252",
+      "lon": "80.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහඹිලිය",
+      "en": "Kahambiliyawa",
+      "slug": "kahambiliyawa-lk2145360"
+    },
+    "code": {
+      "id": "LK2145360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.192",
+      "lon": "80.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දේවෙල",
+      "en": "Kandewela",
+      "slug": "kandewela-lk2145275"
+    },
+    "code": {
+      "id": "LK2145275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.219",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුලියද්ද නැගෙනහි",
+      "en": "Kapuliyadda East",
+      "slug": "kapuliyadda-east-lk2145070"
+    },
+    "code": {
+      "id": "LK2145070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90104"
+    ],
+    "geo": {
+      "lat": "7.242",
+      "lon": "80.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුලියද්ද බටහිර",
+      "en": "Kapuliyadda West",
+      "slug": "kapuliyadda-west-lk2145075"
+    },
+    "code": {
+      "id": "LK2145075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.239",
+      "lon": "80.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැතිගන්නාවෙල",
+      "en": "Kethigannawela",
+      "slug": "kethigannawela-lk2145290"
+    },
+    "code": {
+      "id": "LK2145290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.218",
+      "lon": "80.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිවනාගොඩ",
+      "en": "Kiriwanagoda",
+      "slug": "kiriwanagoda-lk2145325"
+    },
+    "code": {
+      "id": "LK2145325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.203",
+      "lon": "80.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්සින්න",
+      "en": "Kossinna",
+      "slug": "kossinna-lk2145040"
+    },
+    "code": {
+      "id": "LK2145040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20189"
+    ],
+    "geo": {
+      "lat": "7.261",
+      "lon": "80.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලෑටියගොල්ල",
+      "en": "Letiyagolla",
+      "slug": "letiyagolla-lk2145255"
+    },
+    "code": {
+      "id": "LK2145255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20204"
+    ],
+    "geo": {
+      "lat": "7.224",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරස්සන",
+      "en": "Marassana",
+      "slug": "marassana-lk2145235"
+    },
+    "code": {
+      "id": "LK2145235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.224",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදදෙණිය",
+      "en": "Medadeniya",
+      "slug": "medadeniya-lk2145240"
+    },
+    "code": {
+      "id": "LK2145240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම පල්ලේගම",
+      "en": "Medagama Pallegama",
+      "slug": "medagama-pallegama-lk2145270"
+    },
+    "code": {
+      "id": "LK2145270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.222",
+      "lon": "80.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම උඩගම",
+      "en": "Medagama Udagama",
+      "slug": "medagama-udagama-lk2145265"
+    },
+    "code": {
+      "id": "LK2145265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20430"
+    ],
+    "geo": {
+      "lat": "7.206",
+      "lon": "80.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීරුප්ප",
+      "en": "Meeruppa",
+      "slug": "meeruppa-lk2145285"
+    },
+    "code": {
+      "id": "LK2145285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.217",
+      "lon": "80.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොණරංගල",
+      "en": "Monarangala",
+      "slug": "monarangala-lk2145020"
+    },
+    "code": {
+      "id": "LK2145020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20260"
+    ],
+    "geo": {
+      "lat": "7.257",
+      "lon": "80.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොල්ල",
+      "en": "Moragolla",
+      "slug": "moragolla-lk2145170"
+    },
+    "code": {
+      "id": "LK2145170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20204"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගස්තැන්න",
+      "en": "Narangasthenna",
+      "slug": "narangasthenna-lk2145200"
+    },
+    "code": {
+      "id": "LK2145200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.235",
+      "lon": "80.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීලවල",
+      "en": "Neelawala",
+      "slug": "neelawala-lk2145365"
+    },
+    "code": {
+      "id": "LK2145365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.19",
+      "lon": "80.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැහිනිවෙල",
+      "en": "Nehiniwela",
+      "slug": "nehiniwela-lk2145025"
+    },
+    "code": {
+      "id": "LK2145025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20260"
+    ],
+    "geo": {
+      "lat": "7.252",
+      "lon": "80.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ නුගලියද්ද",
+      "en": "Nugaliyadda Ihala",
+      "slug": "nugaliyadda-ihala-lk2145180"
+    },
+    "code": {
+      "id": "LK2145180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20204"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ නුගලියද්ද",
+      "en": "Nugaliyadda Pahala",
+      "slug": "nugaliyadda-pahala-lk2145185"
+    },
+    "code": {
+      "id": "LK2145185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20214"
+    ],
+    "geo": {
+      "lat": "7.231",
+      "lon": "80.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔළුවාවත්ත",
+      "en": "Oluwawatta",
+      "slug": "oluwawatta-lk2145320"
+    },
+    "code": {
+      "id": "LK2145320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.203",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාතමයිලපිටිය උතුර",
+      "en": "Pathamailapitiya North",
+      "slug": "pathamailapitiya-north-lk2145220"
+    },
+    "code": {
+      "id": "LK2145220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "80.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාතමයිලපිටිය දකුණ",
+      "en": "Pathamailapitiya South",
+      "slug": "pathamailapitiya-south-lk2145215"
+    },
+    "code": {
+      "id": "LK2145215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90104"
+    ],
+    "geo": {
+      "lat": "7.235",
+      "lon": "80.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නගොල්ල",
+      "en": "Pinnagolla",
+      "slug": "pinnagolla-lk2145055"
+    },
+    "code": {
+      "id": "LK2145055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "80.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූලියද්ද",
+      "en": "Pooliyadda",
+      "slug": "pooliyadda-lk2145145"
+    },
+    "code": {
+      "id": "LK2145145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "80.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොත්ගොඩ",
+      "en": "Pothgoda",
+      "slug": "pothgoda-lk2145355"
+    },
+    "code": {
+      "id": "LK2145355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.198",
+      "lon": "80.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුස්සතැන්න",
+      "en": "Pussathenna",
+      "slug": "pussathenna-lk2145050"
+    },
+    "code": {
+      "id": "LK2145050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.258",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රටේමුල්ල",
+      "en": "Ratemulla",
+      "slug": "ratemulla-lk2145140"
+    },
+    "code": {
+      "id": "LK2145140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.24",
+      "lon": "80.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහාරගම",
+      "en": "Singharagama",
+      "slug": "singharagama-lk2145060"
+    },
+    "code": {
+      "id": "LK2145060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90104"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "80.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ශ්‍රියාගම",
+      "en": "Sriyagama",
+      "slug": "sriyagama-lk2145260"
+    },
+    "code": {
+      "id": "LK2145260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20204"
+    ],
+    "geo": {
+      "lat": "7.22",
+      "lon": "80.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලාතුඔය නැගෙනහිර",
+      "en": "Thalathuoya East",
+      "slug": "thalathuoya-east-lk2145090"
+    },
+    "code": {
+      "id": "LK2145090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.248",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "‍තලාතුඔය බටහිර",
+      "en": "Thalathuoya West",
+      "slug": "thalathuoya-west-lk2145045"
+    },
+    "code": {
+      "id": "LK2145045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20200"
+    ],
+    "geo": {
+      "lat": "7.255",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩමයිලපිටිය උතුර",
+      "en": "Udamailapitiya North",
+      "slug": "udamailapitiya-north-lk2145225"
+    },
+    "code": {
+      "id": "LK2145225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20210"
+    ],
+    "geo": {
+      "lat": "7.226",
+      "lon": "80.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩමයිලපිටිය දකුණ",
+      "en": "Udamailapitiya South",
+      "slug": "udamailapitiya-south-lk2145295"
+    },
+    "code": {
+      "id": "LK2145295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.22",
+      "lon": "80.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුදෙණිය",
+      "en": "Ududeniya",
+      "slug": "ududeniya-lk2145345"
+    },
+    "code": {
+      "id": "LK2145345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.2",
+      "lon": "80.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩදෙණිය මඩිහේ",
+      "en": "Ududeniya Madige",
+      "slug": "ududeniya-madige-lk2145330"
+    },
+    "code": {
+      "id": "LK2145330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.203",
+      "lon": "80.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල පල්ලේගම නැග",
+      "en": "Uduwela Pallegama East",
+      "slug": "uduwela-pallegama-east-lk2145115"
+    },
+    "code": {
+      "id": "LK2145115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.25",
+      "lon": "80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල පල්ලේගම දකු",
+      "en": "Uduwela Pallegama South",
+      "slug": "uduwela-pallegama-south-lk2145125"
+    },
+    "code": {
+      "id": "LK2145125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.252",
+      "lon": "80.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල පල්ලේගම බටහ",
+      "en": "Uduwela Pallegama West",
+      "slug": "uduwela-pallegama-west-lk2145120"
+    },
+    "code": {
+      "id": "LK2145120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.251",
+      "lon": "80.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල උඩගම නැගෙනහ",
+      "en": "Uduwela Udagama East",
+      "slug": "uduwela-udagama-east-lk2145135"
+    },
+    "code": {
+      "id": "LK2145135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20202"
+    ],
+    "geo": {
+      "lat": "7.241",
+      "lon": "80.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල උඩගම බටහිර",
+      "en": "Uduwela Udagama West",
+      "slug": "uduwela-udagama-west-lk2145130"
+    },
+    "code": {
+      "id": "LK2145130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20414"
+    ],
+    "geo": {
+      "lat": "7.245",
+      "lon": "80.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවෙල වත්ත ජනපදය",
+      "en": "Uduwelawatta Colony",
+      "slug": "uduwelawatta-colony-lk2145005"
+    },
+    "code": {
+      "id": "LK2145005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20160"
+    ],
+    "geo": {
+      "lat": "7.255",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණුවින්න නැගෙනහිර",
+      "en": "Unuvinna East",
+      "slug": "unuvinna-east-lk2145335"
+    },
+    "code": {
+      "id": "LK2145335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.205",
+      "lon": "80.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණුවින්න බටහිර",
+      "en": "Unuvinna West",
+      "slug": "unuvinna-west-lk2145340"
+    },
+    "code": {
+      "id": "LK2145340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20702"
+    ],
+    "geo": {
+      "lat": "7.2",
+      "lon": "80.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වතුලියද්ද",
+      "en": "Wathuliyedda",
+      "slug": "wathuliyedda-lk2145015"
+    },
+    "code": {
+      "id": "LK2145015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20160"
+    ],
+    "geo": {
+      "lat": "7.262",
+      "lon": "80.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2145245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙ‍ලේගම",
+      "en": "Welegama",
+      "slug": "welegama-lk2145245"
+    },
+    "code": {
+      "id": "LK2145245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2145",
+      "level": 3,
+      "name": {
+        "local": "පාතහේවාහැට",
+        "en": "Pathahewaheta",
+        "slug": "pathahewaheta-lk2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2145",
+        "level": 3,
+        "name": {
+          "local": "පාතහේවාහැට",
+          "en": "Pathahewaheta",
+          "slug": "pathahewaheta-lk2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20212"
+    ],
+    "geo": {
+      "lat": "7.228",
+      "lon": "80.714"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

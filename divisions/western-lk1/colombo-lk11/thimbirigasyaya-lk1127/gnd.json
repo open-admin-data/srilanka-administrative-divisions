@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "LK1127010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බම්බලපිටිය",
+      "en": "Bambalapitiya",
+      "slug": "bambalapitiya-lk1127010"
+    },
+    "code": {
+      "id": "LK1127010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00400"
+    ],
+    "geo": {
+      "lat": "6.903",
+      "lon": "79.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරැල්ල උතුර",
+      "en": "Borella North",
+      "slug": "borella-north-lk1127040"
+    },
+    "code": {
+      "id": "LK1127040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරැල්ල දකුණ",
+      "en": "Borella South",
+      "slug": "borella-south-lk1127045"
+    },
+    "code": {
+      "id": "LK1127045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.913",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙමටගොඩ",
+      "en": "Dematagoda",
+      "slug": "dematagoda-lk1127030"
+    },
+    "code": {
+      "id": "LK1127030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10600"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝතමීපුර",
+      "en": "Gothamipura",
+      "slug": "gothamipura-lk1127050"
+    },
+    "code": {
+      "id": "LK1127050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.908",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැව්ලොක් ටවුම",
+      "en": "Havelock Town",
+      "slug": "havelock-town-lk1127070"
+    },
+    "code": {
+      "id": "LK1127070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00500"
+    ],
+    "geo": {
+      "lat": "6.886",
+      "lon": "79.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරුළ",
+      "en": "Kirula",
+      "slug": "kirula-lk1127075"
+    },
+    "code": {
+      "id": "LK1127075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00500"
+    ],
+    "geo": {
+      "lat": "6.89",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරුළපන",
+      "en": "Kirulapone",
+      "slug": "kirulapone-lk1127080"
+    },
+    "code": {
+      "id": "LK1127080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.88",
+      "lon": "79.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොල්ලුපිටිය",
+      "en": "Kollupitiya",
+      "slug": "kollupitiya-lk1127005"
+    },
+    "code": {
+      "id": "LK1127005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00200"
+    ],
+    "geo": {
+      "lat": "6.913",
+      "lon": "79.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුප්පියාවත්ත නැගෙ",
+      "en": "Kuppiyawatta East",
+      "slug": "kuppiyawatta-east-lk1127025"
+    },
+    "code": {
+      "id": "LK1127025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.926",
+      "lon": "79.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුප්පියාවත්ත බටහි",
+      "en": "Kuppiyawatta West",
+      "slug": "kuppiyawatta-west-lk1127020"
+    },
+    "code": {
+      "id": "LK1127020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.924",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුවත්ත",
+      "en": "Kurunduwatta",
+      "slug": "kurunduwatta-lk1127015"
+    },
+    "code": {
+      "id": "LK1127015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.91",
+      "lon": "79.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිලාගිරිය",
+      "en": "Milagiriya",
+      "slug": "milagiriya-lk1127065"
+    },
+    "code": {
+      "id": "LK1127065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00400"
+    ],
+    "geo": {
+      "lat": "6.891",
+      "lon": "79.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරාහේන්පිට",
+      "en": "Narahenpita",
+      "slug": "narahenpita-lk1127055"
+    },
+    "code": {
+      "id": "LK1127055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00800"
+    ],
+    "geo": {
+      "lat": "6.903",
+      "lon": "79.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාමංකඩ නැගෙනහිර",
+      "en": "Pamankada East",
+      "slug": "pamankada-east-lk1127100"
+    },
+    "code": {
+      "id": "LK1127100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.875",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාමංකඩ බටහිර",
+      "en": "Pamankada West",
+      "slug": "pamankada-west-lk1127095"
+    },
+    "code": {
+      "id": "LK1127095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00600"
+    ],
+    "geo": {
+      "lat": "6.874",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිඹිරිගස්යාය",
+      "en": "Thimbirigasyaya",
+      "slug": "thimbirigasyaya-lk1127060"
+    },
+    "code": {
+      "id": "LK1127060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00500"
+    ],
+    "geo": {
+      "lat": "6.899",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වනාතමුල්ල",
+      "en": "Wanathamulla",
+      "slug": "wanathamulla-lk1127035"
+    },
+    "code": {
+      "id": "LK1127035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10600"
+    ],
+    "geo": {
+      "lat": "6.927",
+      "lon": "79.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලවත්ත උතුර",
+      "en": "Wellawatta North",
+      "slug": "wellawatta-north-lk1127085"
+    },
+    "code": {
+      "id": "LK1127085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00600"
+    ],
+    "geo": {
+      "lat": "6.879",
+      "lon": "79.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1127090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලවත්ත දකුණ",
+      "en": "Wellawatta South",
+      "slug": "wellawatta-south-lk1127090"
+    },
+    "code": {
+      "id": "LK1127090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1127",
+      "level": 3,
+      "name": {
+        "local": "තිඹිරිගස්යාය",
+        "en": "Thimbirigasyaya",
+        "slug": "thimbirigasyaya-lk1127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1127",
+        "level": 3,
+        "name": {
+          "local": "තිඹිරිගස්යාය",
+          "en": "Thimbirigasyaya",
+          "slug": "thimbirigasyaya-lk1127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00600"
+    ],
+    "geo": {
+      "lat": "6.868",
+      "lon": "79.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

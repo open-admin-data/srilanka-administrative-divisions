@@ -1,0 +1,50 @@
+{
+  "id": "LK62",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "පුත්තලම දිස්ත්‍රි",
+    "en": "Puttalam",
+    "slug": "puttalam-lk62"
+  },
+  "code": {
+    "id": "LK62",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK6",
+    "level": 1,
+    "name": {
+      "local": "වයඹ පළාත",
+      "en": "North Western",
+      "slug": "north-western-lk6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 16,
+    "gnd": 548
+  },
+  "zip_codes": [
+    "61532"
+  ],
+  "geo": {
+    "lat": "7.916",
+    "lon": "79.913"
+  },
+  "metadata": {},
+  "source": {}
+}

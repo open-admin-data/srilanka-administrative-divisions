@@ -1,0 +1,5267 @@
+[
+  {
+    "id": "LK1112390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලන්ගොඩ",
+      "en": "Ambalangoda",
+      "slug": "ambalangoda-lk1112390"
+    },
+    "code": {
+      "id": "LK1112390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.776",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආටිගල නැගෙනහිර",
+      "en": "Atigala East",
+      "slug": "atigala-east-lk1112020"
+    },
+    "code": {
+      "id": "LK1112020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10650"
+    ],
+    "geo": {
+      "lat": "6.896",
+      "lon": "80.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආටිගල බටහිර",
+      "en": "Atigala West",
+      "slug": "atigala-west-lk1112015"
+    },
+    "code": {
+      "id": "LK1112015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10513"
+    ],
+    "geo": {
+      "lat": "6.895",
+      "lon": "80.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටවල",
+      "en": "Batawala",
+      "slug": "batawala-lk1112025"
+    },
+    "code": {
+      "id": "LK1112025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10513"
+    ],
+    "geo": {
+      "lat": "6.878",
+      "lon": "80.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බ්‍රාහ්මණගම",
+      "en": "Brahmanagama",
+      "slug": "brahmanagama-lk1112245"
+    },
+    "code": {
+      "id": "LK1112245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.821",
+      "lon": "79.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දීපන්ගොඩ",
+      "en": "Deepangoda",
+      "slug": "deepangoda-lk1112250"
+    },
+    "code": {
+      "id": "LK1112250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.814",
+      "lon": "79.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියගම නැගෙනහිර",
+      "en": "Diyagama East",
+      "slug": "diyagama-east-lk1112295"
+    },
+    "code": {
+      "id": "LK1112295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.809",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියගම බටහිර",
+      "en": "Diyagama West",
+      "slug": "diyagama-west-lk1112300"
+    },
+    "code": {
+      "id": "LK1112300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.803",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොලහේන",
+      "en": "Dolahena",
+      "slug": "dolahena-lk1112290"
+    },
+    "code": {
+      "id": "LK1112290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලවිලවත්ත උතුර",
+      "en": "Galavilawatta North",
+      "slug": "galavilawatta-north-lk1112130"
+    },
+    "code": {
+      "id": "LK1112130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලවිලවත්ත දකුණ",
+      "en": "Galavilawatta South",
+      "slug": "galavilawatta-south-lk1112195"
+    },
+    "code": {
+      "id": "LK1112195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.836",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගැහැණුවල",
+      "en": "Gehenuwala",
+      "slug": "gehenuwala-lk1112160"
+    },
+    "code": {
+      "id": "LK1112160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.847",
+      "lon": "80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම උතුර",
+      "en": "Godagama North",
+      "slug": "godagama-north-lk1112095"
+    },
+    "code": {
+      "id": "LK1112095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.852",
+      "lon": "80.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම දකුණ",
+      "en": "Godagama South",
+      "slug": "godagama-south-lk1112150"
+    },
+    "code": {
+      "id": "LK1112150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.847",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරකඩ උතුර",
+      "en": "Habarakada North",
+      "slug": "habarakada-north-lk1112045"
+    },
+    "code": {
+      "id": "LK1112045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10202"
+    ],
+    "geo": {
+      "lat": "6.884",
+      "lon": "80.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරකඩ දකුණ",
+      "en": "Habarakada South",
+      "slug": "habarakada-south-lk1112060"
+    },
+    "code": {
+      "id": "LK1112060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10204"
+    ],
+    "geo": {
+      "lat": "6.869",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරකඩවත්ත",
+      "en": "Habarakada Watta",
+      "slug": "habarakada-watta-lk1112110"
+    },
+    "code": {
+      "id": "LK1112110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10204"
+    ],
+    "geo": {
+      "lat": "6.862",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනවත්ත",
+      "en": "Henawatta",
+      "slug": "henawatta-lk1112070"
+    },
+    "code": {
+      "id": "LK1112070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.859",
+      "lon": "80.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේන්පිට",
+      "en": "Henpita",
+      "slug": "henpita-lk1112010"
+    },
+    "code": {
+      "id": "LK1112010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10654"
+    ],
+    "geo": {
+      "lat": "6.904",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙරලියාවල",
+      "en": "Heraliyawala",
+      "slug": "heraliyawala-lk1112395"
+    },
+    "code": {
+      "id": "LK1112395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.768",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරිපිටිය",
+      "en": "Hiripitiya",
+      "slug": "hiripitiya-lk1112205"
+    },
+    "code": {
+      "id": "LK1112205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.832",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෝමාගම නැගෙනහිර",
+      "en": "Homagama East",
+      "slug": "homagama-east-lk1112140"
+    },
+    "code": {
+      "id": "LK1112140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.849",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෝමාගම උතුර",
+      "en": "Homagama North",
+      "slug": "homagama-north-lk1112115"
+    },
+    "code": {
+      "id": "LK1112115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.857",
+      "lon": "80.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෝමාගම දකුණ",
+      "en": "Homagama South",
+      "slug": "homagama-south-lk1112125"
+    },
+    "code": {
+      "id": "LK1112125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෝමාගම නගරය",
+      "en": "Homagama Town",
+      "slug": "homagama-town-lk1112135"
+    },
+    "code": {
+      "id": "LK1112135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෝමාගම බටහිර",
+      "en": "Homagama West",
+      "slug": "homagama-west-lk1112120"
+    },
+    "code": {
+      "id": "LK1112120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.854",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජල්තර",
+      "en": "Jalthara",
+      "slug": "jalthara-lk1112005"
+    },
+    "code": {
+      "id": "LK1112005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10654"
+    ],
+    "geo": {
+      "lat": "6.902",
+      "lon": "80.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහතුඩුව නැගෙනහිර",
+      "en": "Kahathuduwa East",
+      "slug": "kahathuduwa-east-lk1112370"
+    },
+    "code": {
+      "id": "LK1112370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.781",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහතුඩුව උතුර",
+      "en": "Kahathuduwa North",
+      "slug": "kahathuduwa-north-lk1112365"
+    },
+    "code": {
+      "id": "LK1112365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.787",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහතුඩුව දකුණ",
+      "en": "Kahathuduwa South",
+      "slug": "kahathuduwa-south-lk1112375"
+    },
+    "code": {
+      "id": "LK1112375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.777",
+      "lon": "79.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහතුඩුව බටහිර",
+      "en": "Kahathuduwa West",
+      "slug": "kahathuduwa-west-lk1112340"
+    },
+    "code": {
+      "id": "LK1112340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.789",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳනවත්ත",
+      "en": "Kandanawatta",
+      "slug": "kandanawatta-lk1112175"
+    },
+    "code": {
+      "id": "LK1112175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.837",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවන",
+      "en": "Katuwana",
+      "slug": "katuwana-lk1112190"
+    },
+    "code": {
+      "id": "LK1112190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.835",
+      "lon": "80.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබේරියකැලේ",
+      "en": "Kiriberiyakele",
+      "slug": "kiriberiyakele-lk1112180"
+    },
+    "code": {
+      "id": "LK1112180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.839",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිගම්පමුණුව",
+      "en": "Kirigampamunuwa",
+      "slug": "kirigampamunuwa-lk1112305"
+    },
+    "code": {
+      "id": "LK1112305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "79.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිවත්තුඩුව උතුර",
+      "en": "Kiriwattuduwa North",
+      "slug": "kiriwattuduwa-north-lk1112350"
+    },
+    "code": {
+      "id": "LK1112350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.805",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිවත්තුඩුව දකුණ",
+      "en": "Kiriwattuduwa South",
+      "slug": "kiriwattuduwa-south-lk1112345"
+    },
+    "code": {
+      "id": "LK1112345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.792",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතුලවිල",
+      "en": "Kithulavila",
+      "slug": "kithulavila-lk1112360"
+    },
+    "code": {
+      "id": "LK1112360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතුල්හේන",
+      "en": "Kithulhena",
+      "slug": "kithulhena-lk1112215"
+    },
+    "code": {
+      "id": "LK1112215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.826",
+      "lon": "79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩමාදුව",
+      "en": "Kudamaduwa",
+      "slug": "kudamaduwa-lk1112320"
+    },
+    "code": {
+      "id": "LK1112320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "79.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුවත්ත",
+      "en": "Kurunduwatta",
+      "slug": "kurunduwatta-lk1112155"
+    },
+    "code": {
+      "id": "LK1112155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.844",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගම්මන නැගෙනහිර",
+      "en": "Magammana East",
+      "slug": "magammana-east-lk1112260"
+    },
+    "code": {
+      "id": "LK1112260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.819",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගම්මන බටහිර",
+      "en": "Magammana West",
+      "slug": "magammana-west-lk1112255"
+    },
+    "code": {
+      "id": "LK1112255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.821",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාඹුල්ගොඩ",
+      "en": "Mambulgoda",
+      "slug": "mambulgoda-lk1112210"
+    },
+    "code": {
+      "id": "LK1112210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.827",
+      "lon": "79.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මත්තේගොඩ මධ්‍යම A",
+      "en": "Mattegoda Central 'A'",
+      "slug": "mattegoda-central-a-lk1112235"
+    },
+    "code": {
+      "id": "LK1112235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "79.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මත්තේගොඩ මධ්‍යම B",
+      "en": "Mattegoda Central 'B'",
+      "slug": "mattegoda-central-b-lk1112310"
+    },
+    "code": {
+      "id": "LK1112310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.81",
+      "lon": "79.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මත්තේගොඩ නැගෙනහිර",
+      "en": "Mattegoda East",
+      "slug": "mattegoda-east-lk1112240"
+    },
+    "code": {
+      "id": "LK1112240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.816",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මත්තේගොඩ බටහිර",
+      "en": "Mattegoda West",
+      "slug": "mattegoda-west-lk1112230"
+    },
+    "code": {
+      "id": "LK1112230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.815",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවත්ගම",
+      "en": "Mawathgama",
+      "slug": "mawathgama-lk1112185"
+    },
+    "code": {
+      "id": "LK1112185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.833",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගස්මුල්ල",
+      "en": "Meegasmulla",
+      "slug": "meegasmulla-lk1112040"
+    },
+    "code": {
+      "id": "LK1112040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10202"
+    ],
+    "geo": {
+      "lat": "6.874",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගොඩ උතුර",
+      "en": "Meegoda North",
+      "slug": "meegoda-north-lk1112075"
+    },
+    "code": {
+      "id": "LK1112075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10513"
+    ],
+    "geo": {
+      "lat": "6.865",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගොඩ දකුණ",
+      "en": "Meegoda South",
+      "slug": "meegoda-south-lk1112090"
+    },
+    "code": {
+      "id": "LK1112090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.855",
+      "lon": "80.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මූණමලේ - යකහලුව",
+      "en": "Moonamale - Yakahaluwa",
+      "slug": "moonamale-yakahaluwa-lk1112355"
+    },
+    "code": {
+      "id": "LK1112355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.806",
+      "lon": "80.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලේගම උතුර",
+      "en": "Mullegama North",
+      "slug": "mullegama-north-lk1112050"
+    },
+    "code": {
+      "id": "LK1112050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10202"
+    ],
+    "geo": {
+      "lat": "6.887",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුල්ලේගම දකුණ",
+      "en": "Mullegama South",
+      "slug": "mullegama-south-lk1112055"
+    },
+    "code": {
+      "id": "LK1112055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10202"
+    ],
+    "geo": {
+      "lat": "6.876",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාවලමුල්ල",
+      "en": "Nawalamulla",
+      "slug": "nawalamulla-lk1112035"
+    },
+    "code": {
+      "id": "LK1112035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10513"
+    ],
+    "geo": {
+      "lat": "6.872",
+      "lon": "80.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නියඳගල",
+      "en": "Niyandagala",
+      "slug": "niyandagala-lk1112200"
+    },
+    "code": {
+      "id": "LK1112200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.831",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕවිටිගම",
+      "en": "Ovitigama",
+      "slug": "ovitigama-lk1112170"
+    },
+    "code": {
+      "id": "LK1112170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10504"
+    ],
+    "geo": {
+      "lat": "6.837",
+      "lon": "80.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලගම",
+      "en": "Palagama",
+      "slug": "palagama-lk1112400"
+    },
+    "code": {
+      "id": "LK1112400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.764",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාගොඩ නැගෙනහිර",
+      "en": "Panagoda East",
+      "slug": "panagoda-east-lk1112105"
+    },
+    "code": {
+      "id": "LK1112105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.856",
+      "lon": "80.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාගොඩ නගරය",
+      "en": "Panagoda Town",
+      "slug": "panagoda-town-lk1112065"
+    },
+    "code": {
+      "id": "LK1112065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10204"
+    ],
+    "geo": {
+      "lat": "6.864",
+      "lon": "80.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාගොඩ බටහිර",
+      "en": "Panagoda West",
+      "slug": "panagoda-west-lk1112100"
+    },
+    "code": {
+      "id": "LK1112100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.856",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානළුව",
+      "en": "Panaluwa",
+      "slug": "panaluwa-lk1112080"
+    },
+    "code": {
+      "id": "LK1112080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10511"
+    ],
+    "geo": {
+      "lat": "6.872",
+      "lon": "80.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටිපන උතුර",
+      "en": "Pitipana North",
+      "slug": "pitipana-north-lk1112275"
+    },
+    "code": {
+      "id": "LK1112275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.824",
+      "lon": "80.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටිපන දකුණ",
+      "en": "Pitipana South",
+      "slug": "pitipana-south-lk1112285"
+    },
+    "code": {
+      "id": "LK1112285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.813",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටිපන නගරය",
+      "en": "Pitipana Town",
+      "slug": "pitipana-town-lk1112145"
+    },
+    "code": {
+      "id": "LK1112145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10206"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ප්‍රසන්නපුර",
+      "en": "Prasannapura",
+      "slug": "prasannapura-lk1112270"
+    },
+    "code": {
+      "id": "LK1112270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10208"
+    ],
+    "geo": {
+      "lat": "6.823",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිලාවල",
+      "en": "Rilawala",
+      "slug": "rilawala-lk1112335"
+    },
+    "code": {
+      "id": "LK1112335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.791",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සංඝාරාම",
+      "en": "Sangharama",
+      "slug": "sangharama-lk1112325"
+    },
+    "code": {
+      "id": "LK1112325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.81",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිද්දමුල්ල උතුර",
+      "en": "Siddamulla North",
+      "slug": "siddamulla-north-lk1112220"
+    },
+    "code": {
+      "id": "LK1112220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.821",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිද්දමුල්ල දකුණ",
+      "en": "Siddamulla South",
+      "slug": "siddamulla-south-lk1112225"
+    },
+    "code": {
+      "id": "LK1112225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10304"
+    ],
+    "geo": {
+      "lat": "6.816",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාගොඩ උතුර",
+      "en": "Siyambalagoda North",
+      "slug": "siyambalagoda-north-lk1112315"
+    },
+    "code": {
+      "id": "LK1112315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.8",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාගොඩ දකුණ",
+      "en": "Siyambalagoda South",
+      "slug": "siyambalagoda-south-lk1112330"
+    },
+    "code": {
+      "id": "LK1112330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.791",
+      "lon": "79.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුවපුබුදුගම",
+      "en": "Suwapubudugama",
+      "slug": "suwapubudugama-lk1112280"
+    },
+    "code": {
+      "id": "LK1112280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10502"
+    ],
+    "geo": {
+      "lat": "6.809",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවන",
+      "en": "Uduwana",
+      "slug": "uduwana-lk1112265"
+    },
+    "code": {
+      "id": "LK1112265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10200"
+    ],
+    "geo": {
+      "lat": "6.824",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උන්දුරුගොඩ",
+      "en": "Undurugoda",
+      "slug": "undurugoda-lk1112380"
+    },
+    "code": {
+      "id": "LK1112380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.777",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පිට",
+      "en": "Walpita",
+      "slug": "walpita-lk1112030"
+    },
+    "code": {
+      "id": "LK1112030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10513"
+    ],
+    "geo": {
+      "lat": "6.885",
+      "lon": "80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටරැක උතුර",
+      "en": "Watareka North",
+      "slug": "watareka-north-lk1112085"
+    },
+    "code": {
+      "id": "LK1112085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10511"
+    ],
+    "geo": {
+      "lat": "6.858",
+      "lon": "80.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටරැක දකුණ",
+      "en": "Watareka South",
+      "slug": "watareka-south-lk1112165"
+    },
+    "code": {
+      "id": "LK1112165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10511"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "80.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙනිවැල්කොළ",
+      "en": "Weniwelkola",
+      "slug": "weniwelkola-lk1112405"
+    },
+    "code": {
+      "id": "LK1112405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.771",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1112385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑතර",
+      "en": "Wethara",
+      "slug": "wethara-lk1112385"
+    },
+    "code": {
+      "id": "LK1112385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1112",
+      "level": 3,
+      "name": {
+        "local": "හෝමාගම",
+        "en": "Homagama",
+        "slug": "homagama-lk1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1112",
+        "level": 3,
+        "name": {
+          "local": "හෝමාගම",
+          "en": "Homagama",
+          "slug": "homagama-lk1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10320"
+    ],
+    "geo": {
+      "lat": "6.784",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

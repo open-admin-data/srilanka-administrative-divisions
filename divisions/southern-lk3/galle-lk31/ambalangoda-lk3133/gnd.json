@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "LK3133105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටදූව",
+      "en": "Batadoowa",
+      "slug": "batadoowa-lk3133105"
+    },
+    "code": {
+      "id": "LK3133105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.22",
+      "lon": "80.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොල මධ්‍යම",
+      "en": "Batapola Central",
+      "slug": "batapola-central-lk3133055"
+    },
+    "code": {
+      "id": "LK3133055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.235",
+      "lon": "80.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොල නැගෙනනහිර",
+      "en": "Batapola East",
+      "slug": "batapola-east-lk3133125"
+    },
+    "code": {
+      "id": "LK3133125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.215",
+      "lon": "80.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොල උතුර",
+      "en": "Batapola North",
+      "slug": "batapola-north-lk3133065"
+    },
+    "code": {
+      "id": "LK3133065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.232",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොල දකුණ",
+      "en": "Batapola South",
+      "slug": "batapola-south-lk3133115"
+    },
+    "code": {
+      "id": "LK3133115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.221",
+      "lon": "80.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොල බටහිර",
+      "en": "Batapola West",
+      "slug": "batapola-west-lk3133110"
+    },
+    "code": {
+      "id": "LK3133110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.215",
+      "lon": "80.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිද්දැලිය",
+      "en": "Diddeliya",
+      "slug": "diddeliya-lk3133160"
+    },
+    "code": {
+      "id": "LK3133160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.195",
+      "lon": "80.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොමන්විල",
+      "en": "Domanvila",
+      "slug": "domanvila-lk3133155"
+    },
+    "code": {
+      "id": "LK3133155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.201",
+      "lon": "80.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරල",
+      "en": "Dorala",
+      "slug": "dorala-lk3133120"
+    },
+    "code": {
+      "id": "LK3133120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.227",
+      "lon": "80.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරණවිල",
+      "en": "Eranavila",
+      "slug": "eranavila-lk3133165"
+    },
+    "code": {
+      "id": "LK3133165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.192",
+      "lon": "80.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩහේන",
+      "en": "Godahena",
+      "slug": "godahena-lk3133075"
+    },
+    "code": {
+      "id": "LK3133075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.234",
+      "lon": "80.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙප්පුමුල්ල",
+      "en": "Heppumulla",
+      "slug": "heppumulla-lk3133005"
+    },
+    "code": {
+      "id": "LK3133005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.244",
+      "lon": "80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරේවත්ත",
+      "en": "Hirewatta",
+      "slug": "hirewatta-lk3133095"
+    },
+    "code": {
+      "id": "LK3133095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.231",
+      "lon": "80.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුවඩුමුල්ල",
+      "en": "Kaluwadumulla",
+      "slug": "kaluwadumulla-lk3133020"
+    },
+    "code": {
+      "id": "LK3133020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.244",
+      "lon": "80.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරිත්තකන්ද",
+      "en": "Karittakanda",
+      "slug": "karittakanda-lk3133015"
+    },
+    "code": {
+      "id": "LK3133015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.241",
+      "lon": "80.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙරමිණිය",
+      "en": "Keraminiya",
+      "slug": "keraminiya-lk3133030"
+    },
+    "code": {
+      "id": "LK3133030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80340"
+    ],
+    "geo": {
+      "lat": "6.252",
+      "lon": "80.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොබෙයිතුඩුව",
+      "en": "Kobeithuduwa",
+      "slug": "kobeithuduwa-lk3133070"
+    },
+    "code": {
+      "id": "LK3133070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.229",
+      "lon": "80.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොණ්ඩගල",
+      "en": "Kondagala",
+      "slug": "kondagala-lk3133060"
+    },
+    "code": {
+      "id": "LK3133060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.24",
+      "lon": "80.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලෙව්දූව",
+      "en": "Lewdoowa",
+      "slug": "lewdoowa-lk3133145"
+    },
+    "code": {
+      "id": "LK3133145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.208",
+      "lon": "80.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ අම්බලන්ගොඩ",
+      "en": "Maha Ambalangoda",
+      "slug": "maha-ambalangoda-lk3133100"
+    },
+    "code": {
+      "id": "LK3133100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.231",
+      "lon": "80.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීටියාගොඩ",
+      "en": "Meetiyagoda",
+      "slug": "meetiyagoda-lk3133170"
+    },
+    "code": {
+      "id": "LK3133170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.19",
+      "lon": "80.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැටිවල",
+      "en": "Metiwala",
+      "slug": "metiwala-lk3133175"
+    },
+    "code": {
+      "id": "LK3133175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.177",
+      "lon": "80.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවගම",
+      "en": "Nawagama",
+      "slug": "nawagama-lk3133135"
+    },
+    "code": {
+      "id": "LK3133135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.206",
+      "lon": "80.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නින්දාන",
+      "en": "Nindana",
+      "slug": "nindana-lk3133140"
+    },
+    "code": {
+      "id": "LK3133140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80318"
+    ],
+    "geo": {
+      "lat": "6.209",
+      "lon": "80.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕකන්ද",
+      "en": "Okanda",
+      "slug": "okanda-lk3133025"
+    },
+    "code": {
+      "id": "LK3133025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80340"
+    ],
+    "geo": {
+      "lat": "6.248",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනියන්දුව",
+      "en": "Paniyandoowa",
+      "slug": "paniyandoowa-lk3133090"
+    },
+    "code": {
+      "id": "LK3133090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.233",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පටබැඳිමුල්ල",
+      "en": "Patabendimulla",
+      "slug": "patabendimulla-lk3133010"
+    },
+    "code": {
+      "id": "LK3133010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.238",
+      "lon": "80.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්හුන්නාව",
+      "en": "Polhunnawa",
+      "slug": "polhunnawa-lk3133130"
+    },
+    "code": {
+      "id": "LK3133130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.211",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත",
+      "en": "Polwatta",
+      "slug": "polwatta-lk3133035"
+    },
+    "code": {
+      "id": "LK3133035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.244",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෝරඹ",
+      "en": "Poramba",
+      "slug": "poramba-lk3133080"
+    },
+    "code": {
+      "id": "LK3133080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.24",
+      "lon": "80.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්ගස්ගොඩ",
+      "en": "Thalgasgoda",
+      "slug": "thalgasgoda-lk3133040"
+    },
+    "code": {
+      "id": "LK3133040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.247",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තනිපොල්ගහලඟ",
+      "en": "Thanipolgahalanga",
+      "slug": "thanipolgahalanga-lk3133050"
+    },
+    "code": {
+      "id": "LK3133050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.245",
+      "lon": "80.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිලකපුර",
+      "en": "Thilakapura",
+      "slug": "thilakapura-lk3133045"
+    },
+    "code": {
+      "id": "LK3133045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.238",
+      "lon": "80.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩකැරෑව",
+      "en": "Udakerewa",
+      "slug": "udakerewa-lk3133150"
+    },
+    "code": {
+      "id": "LK3133150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.207",
+      "lon": "80.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විලේගොඩ",
+      "en": "Vilegoda",
+      "slug": "vilegoda-lk3133085"
+    },
+    "code": {
+      "id": "LK3133085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.237",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලකඩ",
+      "en": "Walakada",
+      "slug": "walakada-lk3133180"
+    },
+    "code": {
+      "id": "LK3133180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3133",
+      "level": 3,
+      "name": {
+        "local": "අම්බලන්ගොඩ",
+        "en": "Ambalangoda",
+        "slug": "ambalangoda-lk3133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3133",
+        "level": 3,
+        "name": {
+          "local": "අම්බලන්ගොඩ",
+          "en": "Ambalangoda",
+          "slug": "ambalangoda-lk3133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.178",
+      "lon": "80.103"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

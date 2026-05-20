@@ -1,0 +1,58 @@
+{
+  "id": "LK3325",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වලස්මුල්ල",
+    "en": "Walasmulla",
+    "slug": "walasmulla-lk3325"
+  },
+  "code": {
+    "id": "LK3325",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK33",
+    "level": 2,
+    "name": {
+      "local": "හම්බන්තොට දිස්ත්‍",
+      "en": "Hambantota",
+      "slug": "hambantota-lk33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 53
+  },
+  "zip_codes": [
+    "82550"
+  ],
+  "geo": {
+    "lat": "6.188",
+    "lon": "80.674"
+  },
+  "metadata": {},
+  "source": {}
+}

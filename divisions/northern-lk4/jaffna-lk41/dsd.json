@@ -1,0 +1,872 @@
+[
+  {
+    "id": "LK4142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ්",
+      "en": "Delft",
+      "slug": "delft-lk4142"
+    },
+    "code": {
+      "id": "LK4142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 6
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.515",
+      "lon": "79.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දුපත උතුර (කයිට්ස්)",
+      "en": "Islands North (Kayts)",
+      "slug": "islands-north-kayts-lk4103"
+    },
+    "code": {
+      "id": "LK4103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 15
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.67",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දුපත දකුණ (වෙලනයි)",
+      "en": "Islands South (Velanai)",
+      "slug": "islands-south-velanai-lk4139"
+    },
+    "code": {
+      "id": "LK4139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.624",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "යාපනය",
+      "en": "Jaffna",
+      "slug": "jaffna-lk4136"
+    },
+    "code": {
+      "id": "LK4136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.67",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කාරෛනගර්",
+      "en": "Karainagar",
+      "slug": "karainagar-lk4104"
+    },
+    "code": {
+      "id": "LK4104",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 9
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.735",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නල්ලූර්",
+      "en": "Nallur",
+      "slug": "nallur-lk4133"
+    },
+    "code": {
+      "id": "LK4133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.662",
+      "lon": "80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තේන්මාරච්චි (ජාවකච",
+      "en": "Thenmaradchi (Chavakachcheri)",
+      "slug": "thenmaradchi-chavakachcheri-lk4130"
+    },
+    "code": {
+      "id": "LK4130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 61
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.671",
+      "lon": "80.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වඩමාරච්චි නැගෙනහි",
+      "en": "Vadamaradchchi East",
+      "slug": "vadamaradchchi-east-lk4124"
+    },
+    "code": {
+      "id": "LK4124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 18
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.619",
+      "lon": "80.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වඩමාරච්චි නිරිත (ක",
+      "en": "Vadamaradchchi South-West (Karaveddy)",
+      "slug": "vadamaradchchi-south-west-karaveddy-lk4121"
+    },
+    "code": {
+      "id": "LK4121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.773",
+      "lon": "80.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වඩමාරච්චි උතුර (පේ",
+      "en": "Vadamaradchi North (Point Pedro)",
+      "slug": "vadamaradchi-north-point-pedro-lk4127"
+    },
+    "code": {
+      "id": "LK4127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.802",
+      "lon": "80.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලිකාමම් නැගෙනහිර",
+      "en": "Valikamam East (Kopay)",
+      "slug": "valikamam-east-kopay-lk4118"
+    },
+    "code": {
+      "id": "LK4118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.742",
+      "lon": "80.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලිකාමම් උතුර (තෙල",
+      "en": "Valikamam North (Thllippalai)",
+      "slug": "valikamam-north-thllippalai-lk4112"
+    },
+    "code": {
+      "id": "LK4112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 45
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.788",
+      "lon": "80.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලිකාමම් දකුණ (උඩු",
+      "en": "Valikamam South (Uduvil)",
+      "slug": "valikamam-south-uduvil-lk4115"
+    },
+    "code": {
+      "id": "LK4115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.737",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලිකාමම් නිරිත (සං",
+      "en": "Valikamam South West (Sandilipay)",
+      "slug": "valikamam-south-west-sandilipay-lk4109"
+    },
+    "code": {
+      "id": "LK4109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.747",
+      "lon": "79.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලිකාමම් බටහිර (චන",
+      "en": "Valikamam West (Chankanai)",
+      "slug": "valikamam-west-chankanai-lk4106"
+    },
+    "code": {
+      "id": "LK4106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.738",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

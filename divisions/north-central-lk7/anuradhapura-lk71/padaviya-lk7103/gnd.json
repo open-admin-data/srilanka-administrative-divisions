@@ -1,0 +1,977 @@
+[
+  {
+    "id": "LK7103015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අභයපුර",
+      "en": "Abhayapura",
+      "slug": "abhayapura-lk7103015"
+    },
+    "code": {
+      "id": "LK7103015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.901",
+      "lon": "80.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බාලයාවැව",
+      "en": "Balayawewa",
+      "slug": "balayawewa-lk7103045"
+    },
+    "code": {
+      "id": "LK7103045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.87",
+      "lon": "80.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිසෝකොටුව",
+      "en": "Bisokotuwa",
+      "slug": "bisokotuwa-lk7103035"
+    },
+    "code": {
+      "id": "LK7103035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.821",
+      "lon": "80.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගහවැව",
+      "en": "Bogahawewa",
+      "slug": "bogahawewa-lk7103070"
+    },
+    "code": {
+      "id": "LK7103070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.814",
+      "lon": "80.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුද්ධංගල",
+      "en": "Buddhangala",
+      "slug": "buddhangala-lk7103005"
+    },
+    "code": {
+      "id": "LK7103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.873",
+      "lon": "80.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලිකිඹුලාගල",
+      "en": "Elikimbulagala",
+      "slug": "elikimbulagala-lk7103010"
+    },
+    "code": {
+      "id": "LK7103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.913",
+      "lon": "80.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුක්වැව",
+      "en": "Kumbukwewa",
+      "slug": "kumbukwewa-lk7103060"
+    },
+    "code": {
+      "id": "LK7103060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.831",
+      "lon": "80.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහසෙන්පුර",
+      "en": "Mahasenpura",
+      "slug": "mahasenpura-lk7103050"
+    },
+    "code": {
+      "id": "LK7103050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.87",
+      "lon": "80.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෛත්‍රීපුර",
+      "en": "Maithreepura",
+      "slug": "maithreepura-lk7103020"
+    },
+    "code": {
+      "id": "LK7103020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.884",
+      "lon": "80.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පදවිය",
+      "en": "Padaviya",
+      "slug": "padaviya-lk7103075"
+    },
+    "code": {
+      "id": "LK7103075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.797",
+      "lon": "80.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරාක්‍රමපුර",
+      "en": "Parakramapura",
+      "slug": "parakramapura-lk7103025"
+    },
+    "code": {
+      "id": "LK7103025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.896",
+      "lon": "80.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රුවන්පුර",
+      "en": "Ruwanpura",
+      "slug": "ruwanpura-lk7103065"
+    },
+    "code": {
+      "id": "LK7103065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.851",
+      "lon": "80.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සුදර්ශනගම",
+      "en": "Sudarshanagama",
+      "slug": "sudarshanagama-lk7103040"
+    },
+    "code": {
+      "id": "LK7103040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.852",
+      "lon": "80.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාය - බී",
+      "en": "Track B",
+      "slug": "track-b-lk7103030"
+    },
+    "code": {
+      "id": "LK7103030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.872",
+      "lon": "80.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK7103055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරෑව",
+      "en": "Urewa",
+      "slug": "urewa-lk7103055"
+    },
+    "code": {
+      "id": "LK7103055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK7103",
+      "level": 3,
+      "name": {
+        "local": "පදවිය",
+        "en": "Padaviya",
+        "slug": "padaviya-lk7103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK7",
+        "level": 1,
+        "name": {
+          "local": "උතුරු මැද පළාත",
+          "en": "North Central",
+          "slug": "north-central-lk7"
+        }
+      },
+      {
+        "id": "LK71",
+        "level": 2,
+        "name": {
+          "local": "අනුරාධපුර දිස්ත්‍",
+          "en": "Anuradhapura",
+          "slug": "anuradhapura-lk71"
+        }
+      },
+      {
+        "id": "LK7103",
+        "level": 3,
+        "name": {
+          "local": "පදවිය",
+          "en": "Padaviya",
+          "slug": "padaviya-lk7103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50558"
+    ],
+    "geo": {
+      "lat": "8.852",
+      "lon": "80.883"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

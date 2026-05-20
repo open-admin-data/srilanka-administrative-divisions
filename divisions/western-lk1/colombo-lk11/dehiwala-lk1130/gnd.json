@@ -1,0 +1,977 @@
+[
+  {
+    "id": "LK1130045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිවල නැගෙනහිර",
+      "en": "Dehiwala East",
+      "slug": "dehiwala-east-lk1130045"
+    },
+    "code": {
+      "id": "LK1130045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.857",
+      "lon": "79.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිවල බටහිර",
+      "en": "Dehiwala West",
+      "slug": "dehiwala-west-lk1130040"
+    },
+    "code": {
+      "id": "LK1130040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.858",
+      "lon": "79.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුටුගැමුණු",
+      "en": "Dutugemunu",
+      "slug": "dutugemunu-lk1130015"
+    },
+    "code": {
+      "id": "LK1130015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.868",
+      "lon": "79.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හත්බෝධිය",
+      "en": "Galwala",
+      "slug": "galwala-lk1130035"
+    },
+    "code": {
+      "id": "LK1130035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.861",
+      "lon": "79.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්වල",
+      "en": "Hathbodhiya",
+      "slug": "hathbodhiya-lk1130030"
+    },
+    "code": {
+      "id": "LK1130030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.865",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයතිලක",
+      "en": "Jayathilaka",
+      "slug": "jayathilaka-lk1130065"
+    },
+    "code": {
+      "id": "LK1130065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.852",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුබෝවිල",
+      "en": "Kalubovila",
+      "slug": "kalubovila-lk1130025"
+    },
+    "code": {
+      "id": "LK1130025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.863",
+      "lon": "79.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගම්පිටිය",
+      "en": "Karagampitiya",
+      "slug": "karagampitiya-lk1130070"
+    },
+    "code": {
+      "id": "LK1130070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.848",
+      "lon": "79.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කව්ඩාන නැගෙනහිර",
+      "en": "Kawdana East",
+      "slug": "kawdana-east-lk1130075"
+    },
+    "code": {
+      "id": "LK1130075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.845",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහුවල",
+      "en": "Kohuwala",
+      "slug": "kohuwala-lk1130020"
+    },
+    "code": {
+      "id": "LK1130020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10250"
+    ],
+    "geo": {
+      "lat": "6.864",
+      "lon": "79.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වත්ත",
+      "en": "Malwatta",
+      "slug": "malwatta-lk1130060"
+    },
+    "code": {
+      "id": "LK1130060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.853",
+      "lon": "79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදිමාල",
+      "en": "Nedimala",
+      "slug": "nedimala-lk1130055"
+    },
+    "code": {
+      "id": "LK1130055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.855",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ශ්‍රී සරණංකර",
+      "en": "Sri Saranankara",
+      "slug": "sri-saranankara-lk1130005"
+    },
+    "code": {
+      "id": "LK1130005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00600"
+    ],
+    "geo": {
+      "lat": "6.869",
+      "lon": "79.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උද්‍යානය",
+      "en": "Udyanaya",
+      "slug": "udyanaya-lk1130050"
+    },
+    "code": {
+      "id": "LK1130050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10350"
+    ],
+    "geo": {
+      "lat": "6.856",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1130010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විලවල",
+      "en": "Vilawala",
+      "slug": "vilawala-lk1130010"
+    },
+    "code": {
+      "id": "LK1130010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1130",
+      "level": 3,
+      "name": {
+        "local": "දෙහිවල",
+        "en": "Dehiwala",
+        "slug": "dehiwala-lk1130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1130",
+        "level": 3,
+        "name": {
+          "local": "දෙහිවල",
+          "en": "Dehiwala",
+          "slug": "dehiwala-lk1130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00600"
+    ],
+    "geo": {
+      "lat": "6.87",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "LK4406",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාන්තේ නැගෙනහිර",
+    "en": "Manthai East",
+    "slug": "manthai-east-lk4406"
+  },
+  "code": {
+    "id": "LK4406",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK44",
+    "level": 2,
+    "name": {
+      "local": "මුලතිවු දිස්ත්‍රි",
+      "en": "Mullaitivu",
+      "slug": "mullaitivu-lk44"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK44",
+      "level": 2,
+      "name": {
+        "local": "මුලතිවු දිස්ත්‍රි",
+        "en": "Mullaitivu",
+        "slug": "mullaitivu-lk44"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 15
+  },
+  "zip_codes": [
+    "42000"
+  ],
+  "geo": {
+    "lat": "9.081",
+    "lon": "80.322"
+  },
+  "metadata": {},
+  "source": {}
+}

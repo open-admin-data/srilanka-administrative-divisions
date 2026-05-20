@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "LK4203140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එලුත්තූර්",
+      "en": "Eluthur",
+      "slug": "eluthur-lk4203140"
+    },
+    "code": {
+      "id": "LK4203140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.988",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එමිල්නගර්",
+      "en": "Emilnagar",
+      "slug": "emilnagar-lk4203110"
+    },
+    "code": {
+      "id": "LK4203110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.982",
+      "lon": "79.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරුක්කුලම්පිට්ටි",
+      "en": "Erukkalampiddy Centre",
+      "slug": "erukkalampiddy-centre-lk4203095"
+    },
+    "code": {
+      "id": "LK4203095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.034",
+      "lon": "79.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරුක්කුලම්පිට්ටි",
+      "en": "Erukkalampiddy East",
+      "slug": "erukkalampiddy-east-lk4203085"
+    },
+    "code": {
+      "id": "LK4203085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.039",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරුක්කුලම්පිට්ටි",
+      "en": "Erukkalampiddy North",
+      "slug": "erukkalampiddy-north-lk4203080"
+    },
+    "code": {
+      "id": "LK4203080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.041",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරුක්කුලම්පිට්ටි",
+      "en": "Erukkalampiddy South",
+      "slug": "erukkalampiddy-south-lk4203090"
+    },
+    "code": {
+      "id": "LK4203090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.022",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එරුක්කුලම්පිට්ටි",
+      "en": "Erukkalampiddy West",
+      "slug": "erukkalampiddy-west-lk4203075"
+    },
+    "code": {
+      "id": "LK4203075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.052",
+      "lon": "79.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කට්ටුකරන් කුඩියිර",
+      "en": "Kaddukarankudiyiruppu",
+      "slug": "kaddukarankudiyiruppu-lk4203030"
+    },
+    "code": {
+      "id": "LK4203030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.083",
+      "lon": "79.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්ලිකට්ටෛකාඩු",
+      "en": "Kallikattaikadu",
+      "slug": "kallikattaikadu-lk4203220"
+    },
+    "code": {
+      "id": "LK4203220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.905",
+      "lon": "79.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාතෝට්ටම්",
+      "en": "Mathoddam",
+      "slug": "mathoddam-lk4203215"
+    },
+    "code": {
+      "id": "LK4203215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.876",
+      "lon": "79.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මූර්වීදි",
+      "en": "Moor Street",
+      "slug": "moor-street-lk4203105"
+    },
+    "code": {
+      "id": "LK4203105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.985",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාගතාල්වු",
+      "en": "Nagathalvu",
+      "slug": "nagathalvu-lk4203205"
+    },
+    "code": {
+      "id": "LK4203205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.929",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීලසෙනෛ",
+      "en": "Neelasenai",
+      "slug": "neelasenai-lk4203210"
+    },
+    "code": {
+      "id": "LK4203210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.906",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔලෛතොඩුවෙයි",
+      "en": "Olaithoduwai",
+      "slug": "olaithoduwai-lk4203065"
+    },
+    "code": {
+      "id": "LK4203065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.042",
+      "lon": "79.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලිමුනෙයි නැගෙන",
+      "en": "Pallimunai East",
+      "slug": "pallimunai-east-lk4203100"
+    },
+    "code": {
+      "id": "LK4203100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.983",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලිමුනෙයි බටහිර",
+      "en": "Pallimunai West",
+      "slug": "pallimunai-west-lk4203165"
+    },
+    "code": {
+      "id": "LK4203165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.98",
+      "lon": "79.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනන්කට්ටිකෝට්ටු න",
+      "en": "Panankaddikoddu East",
+      "slug": "panankaddikoddu-east-lk4203190"
+    },
+    "code": {
+      "id": "LK4203190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.973",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනන්කට්ටිකෝට්ටු බ",
+      "en": "Panankaddikoddu West",
+      "slug": "panankaddikoddu-west-lk4203185"
+    },
+    "code": {
+      "id": "LK4203185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.977",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරප්පාන්කණ්ඩල්",
+      "en": "Parappankandal",
+      "slug": "parappankandal-lk4203245"
+    },
+    "code": {
+      "id": "LK4203245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.877",
+      "lon": "80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිතෝට්ටම්",
+      "en": "Pattithoddam",
+      "slug": "pattithoddam-lk4203135"
+    },
+    "code": {
+      "id": "LK4203135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.991",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියකඩෙයි",
+      "en": "Periyakadai",
+      "slug": "periyakadai-lk4203175"
+    },
+    "code": {
+      "id": "LK4203175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.976",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියකරිසල්",
+      "en": "Periyakarisal",
+      "slug": "periyakarisal-lk4203060"
+    },
+    "code": {
+      "id": "LK4203060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.069",
+      "lon": "79.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියනාවට්කුලම්",
+      "en": "Periyanavatkulam",
+      "slug": "periyanavatkulam-lk4203195"
+    },
+    "code": {
+      "id": "LK4203195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.932",
+      "lon": "79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේසාල උතුර",
+      "en": "Pesalai North",
+      "slug": "pesalai-north-lk4203045"
+    },
+    "code": {
+      "id": "LK4203045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.09",
+      "lon": "79.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේසාල දකුණ",
+      "en": "Pesalai South",
+      "slug": "pesalai-south-lk4203040"
+    },
+    "code": {
+      "id": "LK4203040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.061",
+      "lon": "79.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේසාල බටහිර",
+      "en": "Pesalai West",
+      "slug": "pesalai-west-lk4203050"
+    },
+    "code": {
+      "id": "LK4203050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.068",
+      "lon": "79.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටුව",
+      "en": "Pettah",
+      "slug": "pettah-lk4203180"
+    },
+    "code": {
+      "id": "LK4203180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.98",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුදුකාමම්",
+      "en": "Puthukkamam",
+      "slug": "puthukkamam-lk4203235"
+    },
+    "code": {
+      "id": "LK4203235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.889",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුදුකුඩියිරුප්පු",
+      "en": "Puthukudiyiruppu",
+      "slug": "puthukudiyiruppu-lk4203070"
+    },
+    "code": {
+      "id": "LK4203070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.051",
+      "lon": "79.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාවට්කට්ටු",
+      "en": "Savatkaddu",
+      "slug": "savatkaddu-lk4203150"
+    },
+    "code": {
+      "id": "LK4203150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.985",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සින්නකඩෙයි",
+      "en": "Sinnakadai",
+      "slug": "sinnakadai-lk4203155"
+    },
+    "code": {
+      "id": "LK4203155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.99",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිතෝප්පු",
+      "en": "Siruthoppu",
+      "slug": "siruthoppu-lk4203055"
+    },
+    "code": {
+      "id": "LK4203055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.072",
+      "lon": "79.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සවුත්බාර්",
+      "en": "Southbar",
+      "slug": "southbar-lk4203145"
+    },
+    "code": {
+      "id": "LK4203145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.973",
+      "lon": "79.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලෛයිමන්නාරම උතුර",
+      "en": "Talaimannar North",
+      "slug": "talaimannar-north-lk4203005"
+    },
+    "code": {
+      "id": "LK4203005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.098",
+      "lon": "79.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලෛයිමන්නාරම දකුණ",
+      "en": "Talaimannar South",
+      "slug": "talaimannar-south-lk4203025"
+    },
+    "code": {
+      "id": "LK4203025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.088",
+      "lon": "79.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලෛයිමන්නාරම දුම්",
+      "en": "Thalaimannar",
+      "slug": "thalaimannar-lk4203020"
+    },
+    "code": {
+      "id": "LK4203020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.085",
+      "lon": "79.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලෛයිමන්නාරම පියර",
+      "en": "Thalaimannar Pier East",
+      "slug": "thalaimannar-pier-east-lk4203015"
+    },
+    "code": {
+      "id": "LK4203015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.101",
+      "lon": "79.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලෛයිමන්නාරම පියර",
+      "en": "Thalaimannar Pier West",
+      "slug": "thalaimannar-pier-west-lk4203010"
+    },
+    "code": {
+      "id": "LK4203010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.103",
+      "lon": "79.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාල්වුපාඩු",
+      "en": "Thalvupadu",
+      "slug": "thalvupadu-lk4203130"
+    },
+    "code": {
+      "id": "LK4203130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.998",
+      "lon": "79.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාරාපුරම් නැගෙනහි",
+      "en": "Tharapuram East",
+      "slug": "tharapuram-east-lk4203115"
+    },
+    "code": {
+      "id": "LK4203115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.005",
+      "lon": "79.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාරාපුරම් බටහිර",
+      "en": "Tharapuram West",
+      "slug": "tharapuram-west-lk4203120"
+    },
+    "code": {
+      "id": "LK4203120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.019",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුකේතීශ්වරන්",
+      "en": "Thiruketheeswaram",
+      "slug": "thiruketheeswaram-lk4203200"
+    },
+    "code": {
+      "id": "LK4203200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.958",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෝට්ටවේලි",
+      "en": "Thoddaveli",
+      "slug": "thoddaveli-lk4203125"
+    },
+    "code": {
+      "id": "LK4203125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.026",
+      "lon": "79.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුල්ලුකුඩියිරුප්",
+      "en": "Thullukudiyiruppu",
+      "slug": "thullukudiyiruppu-lk4203035"
+    },
+    "code": {
+      "id": "LK4203035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "9.074",
+      "lon": "79.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උප්පුකුලම් උතුර",
+      "en": "Uppukulam North",
+      "slug": "uppukulam-north-lk4203160"
+    },
+    "code": {
+      "id": "LK4203160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.982",
+      "lon": "79.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උප්පුකුලම් දකුණ",
+      "en": "Uppukulam South",
+      "slug": "uppukulam-south-lk4203170"
+    },
+    "code": {
+      "id": "LK4203170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.978",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයිලන්කුලම්",
+      "en": "Uyilankulam",
+      "slug": "uyilankulam-lk4203230"
+    },
+    "code": {
+      "id": "LK4203230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.886",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයිත්තරාසන්කුලම්",
+      "en": "Uyirtharasankulam",
+      "slug": "uyirtharasankulam-lk4203240"
+    },
+    "code": {
+      "id": "LK4203240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.861",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4203225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්නාමොට්ටෙයි",
+      "en": "Vannamottai",
+      "slug": "vannamottai-lk4203225"
+    },
+    "code": {
+      "id": "LK4203225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4203",
+      "level": 3,
+      "name": {
+        "local": "මන්නාරම නගර",
+        "en": "Mannar Town",
+        "slug": "mannar-town-lk4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK42",
+        "level": 2,
+        "name": {
+          "local": "මන්නාරම දිස්ත්‍රි",
+          "en": "Mannar",
+          "slug": "mannar-lk42"
+        }
+      },
+      {
+        "id": "LK4203",
+        "level": 3,
+        "name": {
+          "local": "මන්නාරම නගර",
+          "en": "Mannar Town",
+          "slug": "mannar-town-lk4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "41000"
+    ],
+    "geo": {
+      "lat": "8.893",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

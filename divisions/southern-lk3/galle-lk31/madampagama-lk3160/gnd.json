@@ -1,0 +1,2472 @@
+[
+  {
+    "id": "LK3160080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරල",
+      "en": "Akurala",
+      "slug": "akurala-lk3160080"
+    },
+    "code": {
+      "id": "LK3160080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.195",
+      "lon": "80.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරල උතුර",
+      "en": "Akurala North",
+      "slug": "akurala-north-lk3160085"
+    },
+    "code": {
+      "id": "LK3160085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.196",
+      "lon": "80.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකුරල දකුණ",
+      "en": "Akurala South",
+      "slug": "akurala-south-lk3160090"
+    },
+    "code": {
+      "id": "LK3160090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.19",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඳුරන්ගොඩ",
+      "en": "Andurangoda",
+      "slug": "andurangoda-lk3160070"
+    },
+    "code": {
+      "id": "LK3160070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.209",
+      "lon": "80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුවතුමුල්ල",
+      "en": "Daluwathumulla",
+      "slug": "daluwathumulla-lk3160135"
+    },
+    "code": {
+      "id": "LK3160135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.175",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්දූව",
+      "en": "Deldoowa",
+      "slug": "deldoowa-lk3160020"
+    },
+    "code": {
+      "id": "LK3160020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.231",
+      "lon": "80.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්මාර් ජනපදය",
+      "en": "Delmar Colony",
+      "slug": "delmar-colony-lk3160115"
+    },
+    "code": {
+      "id": "LK3160115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.195",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවගොඩ නැගෙනහිර",
+      "en": "Dewagoda East",
+      "slug": "dewagoda-east-lk3160015"
+    },
+    "code": {
+      "id": "LK3160015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.222",
+      "lon": "80.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවගොඩ බටහිර",
+      "en": "Dewagoda West",
+      "slug": "dewagoda-west-lk3160010"
+    },
+    "code": {
+      "id": "LK3160010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.223",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිඹුල්දූව",
+      "en": "Dimbuldoowa",
+      "slug": "dimbuldoowa-lk3160065"
+    },
+    "code": {
+      "id": "LK3160065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.206",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගොඩ නැගෙනහිර",
+      "en": "Galagoda East",
+      "slug": "galagoda-east-lk3160035"
+    },
+    "code": {
+      "id": "LK3160035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.216",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගොඩ බටහිර",
+      "en": "Galagoda West",
+      "slug": "galagoda-west-lk3160040"
+    },
+    "code": {
+      "id": "LK3160040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.21",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්දූව",
+      "en": "Galdoowa",
+      "slug": "galdoowa-lk3160075"
+    },
+    "code": {
+      "id": "LK3160075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.199",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම උතුර",
+      "en": "Godagama North",
+      "slug": "godagama-north-lk3160130"
+    },
+    "code": {
+      "id": "LK3160130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.179",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම දකුණ",
+      "en": "Godagama South",
+      "slug": "godagama-south-lk3160125"
+    },
+    "code": {
+      "id": "LK3160125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.177",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හරන්නාගල",
+      "en": "Harannagala",
+      "slug": "harannagala-lk3160120"
+    },
+    "code": {
+      "id": "LK3160120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.183",
+      "lon": "80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඩන්තොට",
+      "en": "Idanthota",
+      "slug": "idanthota-lk3160025"
+    },
+    "code": {
+      "id": "LK3160025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.221",
+      "lon": "80.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහව",
+      "en": "Kahawa",
+      "slug": "kahawa-lk3160105"
+    },
+    "code": {
+      "id": "LK3160105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.185",
+      "lon": "80.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුපෙ",
+      "en": "Kalupe",
+      "slug": "kalupe-lk3160170"
+    },
+    "code": {
+      "id": "LK3160170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.157",
+      "lon": "80.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුලීගොඩ නැගෙනහිර",
+      "en": "Kuleegoda East",
+      "slug": "kuleegoda-east-lk3160045"
+    },
+    "code": {
+      "id": "LK3160045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.21",
+      "lon": "80.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුලීගොඩ බටහිර",
+      "en": "Kuleegoda West",
+      "slug": "kuleegoda-west-lk3160030"
+    },
+    "code": {
+      "id": "LK3160030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80302"
+    ],
+    "geo": {
+      "lat": "6.218",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලවැන්න",
+      "en": "Malawenna",
+      "slug": "malawenna-lk3160165"
+    },
+    "code": {
+      "id": "LK3160165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගොඩ",
+      "en": "Medagoda",
+      "slug": "medagoda-lk3160180"
+    },
+    "code": {
+      "id": "LK3160180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.158",
+      "lon": "80.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරෑලිය උතුර",
+      "en": "Pereliya North",
+      "slug": "pereliya-north-lk3160145"
+    },
+    "code": {
+      "id": "LK3160145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැරෑලිය දකුණ",
+      "en": "Pereliya South",
+      "slug": "pereliya-south-lk3160150"
+    },
+    "code": {
+      "id": "LK3160150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.165",
+      "lon": "80.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීනිගම බටහිර",
+      "en": "Seenigama",
+      "slug": "seenigama-lk3160155"
+    },
+    "code": {
+      "id": "LK3160155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.159",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීනිගම නැගෙනහිර",
+      "en": "Seenigama East",
+      "slug": "seenigama-east-lk3160160"
+    },
+    "code": {
+      "id": "LK3160160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.16",
+      "lon": "80.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙල්වත්ත",
+      "en": "Thelwatta",
+      "slug": "thelwatta-lk3160140"
+    },
+    "code": {
+      "id": "LK3160140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.172",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොටගමුව",
+      "en": "Thotagamuwa",
+      "slug": "thotagamuwa-lk3160190"
+    },
+    "code": {
+      "id": "LK3160190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.151",
+      "lon": "80.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුමුල්ල",
+      "en": "Udumulla",
+      "slug": "udumulla-lk3160175"
+    },
+    "code": {
+      "id": "LK3160175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.153",
+      "lon": "80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවරාගොඩ උතුර",
+      "en": "Uduwaragoda North",
+      "slug": "uduwaragoda-north-lk3160095"
+    },
+    "code": {
+      "id": "LK3160095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.189",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවරාගොඩ දකුණ",
+      "en": "Uduwaragoda South",
+      "slug": "uduwaragoda-south-lk3160100"
+    },
+    "code": {
+      "id": "LK3160100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.185",
+      "lon": "80.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරවත්ත",
+      "en": "Urawatta",
+      "slug": "urawatta-lk3160005"
+    },
+    "code": {
+      "id": "LK3160005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.224",
+      "lon": "80.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්මුදුලාව",
+      "en": "Usmudulawa",
+      "slug": "usmudulawa-lk3160055"
+    },
+    "code": {
+      "id": "LK3160055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.215",
+      "lon": "80.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලබඩ",
+      "en": "Wellabada",
+      "slug": "wellabada-lk3160050"
+    },
+    "code": {
+      "id": "LK3160050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.217",
+      "lon": "80.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේනමුල්ල",
+      "en": "Wenamulla",
+      "slug": "wenamulla-lk3160060"
+    },
+    "code": {
+      "id": "LK3160060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80300"
+    ],
+    "geo": {
+      "lat": "6.211",
+      "lon": "80.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරගොඩ",
+      "en": "Weragoda",
+      "slug": "weragoda-lk3160110"
+    },
+    "code": {
+      "id": "LK3160110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80330"
+    ],
+    "geo": {
+      "lat": "6.188",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැරැල්ලාන",
+      "en": "Werellana",
+      "slug": "werellana-lk3160185"
+    },
+    "code": {
+      "id": "LK3160185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3160",
+      "level": 3,
+      "name": {
+        "local": "මාදම්පාගම",
+        "en": "Madampagama",
+        "slug": "madampagama-lk3160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3160",
+        "level": 3,
+        "name": {
+          "local": "මාදම්පාගම",
+          "en": "Madampagama",
+          "slug": "madampagama-lk3160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80240"
+    ],
+    "geo": {
+      "lat": "6.155",
+      "lon": "80.096"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

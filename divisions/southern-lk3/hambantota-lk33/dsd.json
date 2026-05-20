@@ -1,0 +1,698 @@
+[
+  {
+    "id": "LK3315",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අම්බලන්තොට",
+      "en": "Ambalantota",
+      "slug": "ambalantota-lk3315"
+    },
+    "code": {
+      "id": "LK3315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 55
+    },
+    "zip_codes": [
+      "82109"
+    ],
+    "geo": {
+      "lat": "6.164",
+      "lon": "80.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3318",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අඟුණුකොළපැලැස්ස",
+      "en": "Angunakolapelessa",
+      "slug": "angunakolapelessa-lk3318"
+    },
+    "code": {
+      "id": "LK3318",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "82220"
+    ],
+    "geo": {
+      "lat": "6.198",
+      "lon": "80.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3330",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බෙලිඅත්ත",
+      "en": "Beliatta",
+      "slug": "beliatta-lk3330"
+    },
+    "code": {
+      "id": "LK3330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 71
+    },
+    "zip_codes": [
+      "82400"
+    ],
+    "geo": {
+      "lat": "6.053",
+      "lon": "80.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3312",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හම්බන්තොට",
+      "en": "Hambantota",
+      "slug": "hambantota-lk3312"
+    },
+    "code": {
+      "id": "LK3312",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 30
+    },
+    "zip_codes": [
+      "82006"
+    ],
+    "geo": {
+      "lat": "6.223",
+      "lon": "81.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3324",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කටුවන",
+      "en": "Katuwana",
+      "slug": "katuwana-lk3324"
+    },
+    "code": {
+      "id": "LK3324",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 56
+    },
+    "zip_codes": [
+      "82586"
+    ],
+    "geo": {
+      "lat": "6.261",
+      "lon": "80.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3306",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ලුණුගම්වෙහෙර",
+      "en": "Lunugamwehera",
+      "slug": "lunugamwehera-lk3306"
+    },
+    "code": {
+      "id": "LK3306",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "82638"
+    ],
+    "geo": {
+      "lat": "6.308",
+      "lon": "81.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3327",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඕකේවෙල",
+      "en": "Okewela",
+      "slug": "okewela-lk3327"
+    },
+    "code": {
+      "id": "LK3327",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 27
+    },
+    "zip_codes": [
+      "82450"
+    ],
+    "geo": {
+      "lat": "6.142",
+      "lon": "80.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3303",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "සූරියවැව",
+      "en": "Sooriyawewa",
+      "slug": "sooriyawewa-lk3303"
+    },
+    "code": {
+      "id": "LK3303",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 21
+    },
+    "zip_codes": [
+      "70230"
+    ],
+    "geo": {
+      "lat": "6.298",
+      "lon": "80.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3333",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තංගල්ල",
+      "en": "Tangalle",
+      "slug": "tangalle-lk3333"
+    },
+    "code": {
+      "id": "LK3333",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 72
+    },
+    "zip_codes": [
+      "82135"
+    ],
+    "geo": {
+      "lat": "6.055",
+      "lon": "80.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3309",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තිස්සමහාරාම",
+      "en": "Thissamaharama",
+      "slug": "thissamaharama-lk3309"
+    },
+    "code": {
+      "id": "LK3309",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "91400"
+    ],
+    "geo": {
+      "lat": "6.387",
+      "lon": "81.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3325",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වලස්මුල්ල",
+      "en": "Walasmulla",
+      "slug": "walasmulla-lk3325"
+    },
+    "code": {
+      "id": "LK3325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 53
+    },
+    "zip_codes": [
+      "82550"
+    ],
+    "geo": {
+      "lat": "6.188",
+      "lon": "80.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3321",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වීරකැටිය",
+      "en": "Weeraketiya",
+      "slug": "weeraketiya-lk3321"
+    },
+    "code": {
+      "id": "LK3321",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK33",
+      "level": 2,
+      "name": {
+        "local": "හම්බන්තොට දිස්ත්‍",
+        "en": "Hambantota",
+        "slug": "hambantota-lk33"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK33",
+        "level": 2,
+        "name": {
+          "local": "හම්බන්තොට දිස්ත්‍",
+          "en": "Hambantota",
+          "slug": "hambantota-lk33"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 60
+    },
+    "zip_codes": [
+      "82254"
+    ],
+    "geo": {
+      "lat": "6.172",
+      "lon": "80.751"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

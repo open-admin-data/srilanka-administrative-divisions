@@ -1,0 +1,58 @@
+{
+  "id": "LK4109",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වලිකාමම් නිරිත (සං",
+    "en": "Valikamam South West (Sandilipay)",
+    "slug": "valikamam-south-west-sandilipay-lk4109"
+  },
+  "code": {
+    "id": "LK4109",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK41",
+    "level": 2,
+    "name": {
+      "local": "යාපනය දිස්ත්‍රික්",
+      "en": "Jaffna",
+      "slug": "jaffna-lk41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 28
+  },
+  "zip_codes": [
+    "40000"
+  ],
+  "geo": {
+    "lat": "9.747",
+    "lon": "79.987"
+  },
+  "metadata": {},
+  "source": {}
+}

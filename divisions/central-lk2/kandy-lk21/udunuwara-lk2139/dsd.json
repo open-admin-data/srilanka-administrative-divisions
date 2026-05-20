@@ -1,0 +1,58 @@
+{
+  "id": "LK2139",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "උඩුනුවර",
+    "en": "Udunuwara",
+    "slug": "udunuwara-lk2139"
+  },
+  "code": {
+    "id": "LK2139",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK21",
+    "level": 2,
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 124
+  },
+  "zip_codes": [
+    "20306"
+  ],
+  "geo": {
+    "lat": "7.222",
+    "lon": "80.562"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "LK9233055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංහෙට්ටිගම",
+      "en": "Anhettigama",
+      "slug": "anhettigama-lk9233055"
+    },
+    "code": {
+      "id": "LK9233055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71403"
+    ],
+    "geo": {
+      "lat": "6.922",
+      "lon": "80.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බල්ලැහැල",
+      "en": "Ballahela",
+      "slug": "ballahela-lk9233005"
+    },
+    "code": {
+      "id": "LK9233005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71724"
+    ],
+    "geo": {
+      "lat": "6.989",
+      "lon": "80.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බස්නාගල",
+      "en": "Basnagala",
+      "slug": "basnagala-lk9233025"
+    },
+    "code": {
+      "id": "LK9233025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71407"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "80.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැහැනැල්ල",
+      "en": "Behenella",
+      "slug": "behenella-lk9233010"
+    },
+    "code": {
+      "id": "LK9233010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71724"
+    ],
+    "geo": {
+      "lat": "6.983",
+      "lon": "80.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙමැද",
+      "en": "Demeda",
+      "slug": "demeda-lk9233110"
+    },
+    "code": {
+      "id": "LK9233110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70062"
+    ],
+    "geo": {
+      "lat": "6.873",
+      "lon": "80.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැරණියගල",
+      "en": "Deraniyagala",
+      "slug": "deraniyagala-lk9233045"
+    },
+    "code": {
+      "id": "LK9233045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71430"
+    ],
+    "geo": {
+      "lat": "6.933",
+      "lon": "80.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැරණියගල දකුණ",
+      "en": "Deraniyagala South",
+      "slug": "deraniyagala-south-lk9233095"
+    },
+    "code": {
+      "id": "LK9233095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71430"
+    ],
+    "geo": {
+      "lat": "6.921",
+      "lon": "80.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්ඇල්ලකන්ද",
+      "en": "Dikellakanda",
+      "slug": "dikellakanda-lk9233130"
+    },
+    "code": {
+      "id": "LK9233130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71411"
+    ],
+    "geo": {
+      "lat": "6.862",
+      "lon": "80.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩාවත්ත",
+      "en": "Dodawatta",
+      "slug": "dodawatta-lk9233020"
+    },
+    "code": {
+      "id": "LK9233020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71407"
+    ],
+    "geo": {
+      "lat": "6.949",
+      "lon": "80.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කීරිහේන",
+      "en": "Keerihena",
+      "slug": "keerihena-lk9233030"
+    },
+    "code": {
+      "id": "LK9233030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71407"
+    ],
+    "geo": {
+      "lat": "6.952",
+      "lon": "80.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්ගහකන්ද",
+      "en": "Kosgahakanda",
+      "slug": "kosgahakanda-lk9233115"
+    },
+    "code": {
+      "id": "LK9233115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70062"
+    ],
+    "geo": {
+      "lat": "6.872",
+      "lon": "80.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලස්සේගම",
+      "en": "Lassegama",
+      "slug": "lassegama-lk9233050"
+    },
+    "code": {
+      "id": "LK9233050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71403"
+    ],
+    "geo": {
+      "lat": "6.931",
+      "lon": "80.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගල",
+      "en": "Magala",
+      "slug": "magala-lk9233125"
+    },
+    "code": {
+      "id": "LK9233125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70165"
+    ],
+    "geo": {
+      "lat": "6.855",
+      "lon": "80.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිබොඩ",
+      "en": "Maliboda",
+      "slug": "maliboda-lk9233075"
+    },
+    "code": {
+      "id": "LK9233075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22044"
+    ],
+    "geo": {
+      "lat": "6.888",
+      "lon": "80.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මියනවිට",
+      "en": "Miyanavita",
+      "slug": "miyanavita-lk9233090"
+    },
+    "code": {
+      "id": "LK9233090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71432"
+    ],
+    "geo": {
+      "lat": "6.895",
+      "lon": "80.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නක්කාවිට",
+      "en": "Nakkavita",
+      "slug": "nakkavita-lk9233085"
+    },
+    "code": {
+      "id": "LK9233085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71432"
+    ],
+    "geo": {
+      "lat": "6.902",
+      "lon": "80.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිල්වල",
+      "en": "Nilwala",
+      "slug": "nilwala-lk9233015"
+    },
+    "code": {
+      "id": "LK9233015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71407"
+    ],
+    "geo": {
+      "lat": "6.968",
+      "lon": "80.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාකූර",
+      "en": "Panakoora",
+      "slug": "panakoora-lk9233060"
+    },
+    "code": {
+      "id": "LK9233060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71403"
+    ],
+    "geo": {
+      "lat": "6.921",
+      "lon": "80.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්දාහ",
+      "en": "Pandaha",
+      "slug": "pandaha-lk9233065"
+    },
+    "code": {
+      "id": "LK9233065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70162"
+    ],
+    "geo": {
+      "lat": "6.911",
+      "lon": "80.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොද්දෙනිකන්ද",
+      "en": "Poddenikanda",
+      "slug": "poddenikanda-lk9233080"
+    },
+    "code": {
+      "id": "LK9233080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70162"
+    ],
+    "geo": {
+      "lat": "6.895",
+      "lon": "80.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගස්වත්ත",
+      "en": "Polgaswatta",
+      "slug": "polgaswatta-lk9233070"
+    },
+    "code": {
+      "id": "LK9233070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22046"
+    ],
+    "geo": {
+      "lat": "6.932",
+      "lon": "80.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රස්නක්කන්ද",
+      "en": "Rasnakkanda",
+      "slug": "rasnakkanda-lk9233100"
+    },
+    "code": {
+      "id": "LK9233100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71430"
+    ],
+    "geo": {
+      "lat": "6.911",
+      "lon": "80.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩබාගේ",
+      "en": "Udabage",
+      "slug": "udabage-lk9233035"
+    },
+    "code": {
+      "id": "LK9233035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71403"
+    ],
+    "geo": {
+      "lat": "6.952",
+      "lon": "80.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌඩාපොල",
+      "en": "Udapola",
+      "slug": "udapola-lk9233105"
+    },
+    "code": {
+      "id": "LK9233105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71432"
+    ],
+    "geo": {
+      "lat": "6.894",
+      "lon": "80.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගෙදර",
+      "en": "Wattegedara",
+      "slug": "wattegedara-lk9233040"
+    },
+    "code": {
+      "id": "LK9233040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71401"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "80.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිවල",
+      "en": "Yatiwala",
+      "slug": "yatiwala-lk9233120"
+    },
+    "code": {
+      "id": "LK9233120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9233",
+      "level": 3,
+      "name": {
+        "local": "දැරණියගල",
+        "en": "Deraniyagala",
+        "slug": "deraniyagala-lk9233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9233",
+        "level": 3,
+        "name": {
+          "local": "දැරණියගල",
+          "en": "Deraniyagala",
+          "slug": "deraniyagala-lk9233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70062"
+    ],
+    "geo": {
+      "lat": "6.866",
+      "lon": "80.391"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "LK6187",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "පොල්ගහවෙල",
+    "en": "Polgahawela",
+    "slug": "polgahawela-lk6187"
+  },
+  "code": {
+    "id": "LK6187",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 84
+  },
+  "zip_codes": [
+    "60306"
+  ],
+  "geo": {
+    "lat": "7.379",
+    "lon": "80.312"
+  },
+  "metadata": {},
+  "source": {}
+}

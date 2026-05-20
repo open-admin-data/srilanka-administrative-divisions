@@ -1,0 +1,58 @@
+{
+  "id": "LK6149",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "බමුණුකොටුව",
+    "en": "Bamunakotuwa",
+    "slug": "bamunakotuwa-lk6149"
+  },
+  "code": {
+    "id": "LK6149",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 36
+  },
+  "zip_codes": [
+    "60024"
+  ],
+  "geo": {
+    "lat": "7.544",
+    "lon": "80.244"
+  },
+  "metadata": {},
+  "source": {}
+}

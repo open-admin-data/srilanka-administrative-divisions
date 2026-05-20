@@ -1,0 +1,912 @@
+[
+  {
+    "id": "LK8230015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුත්වැව",
+      "en": "Aluthwewa",
+      "slug": "aluthwewa-lk8230015"
+    },
+    "code": {
+      "id": "LK8230015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91308"
+    ],
+    "geo": {
+      "lat": "6.574",
+      "lon": "80.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝදාගම",
+      "en": "Bodagama",
+      "slug": "bodagama-lk8230055"
+    },
+    "code": {
+      "id": "LK8230055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.444",
+      "lon": "81.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හම්බෙගමුව",
+      "en": "Hambegamuwa",
+      "slug": "hambegamuwa-lk8230020"
+    },
+    "code": {
+      "id": "LK8230020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91308"
+    ],
+    "geo": {
+      "lat": "6.518",
+      "lon": "80.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හම්බෙගමුව ජනපදය",
+      "en": "Hambegamuwa Colony",
+      "slug": "hambegamuwa-colony-lk8230025"
+    },
+    "code": {
+      "id": "LK8230025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91308"
+    ],
+    "geo": {
+      "lat": "6.487",
+      "lon": "80.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහකුරුල්ලන්පැලැස",
+      "en": "Kahakurullan Pelessa",
+      "slug": "kahakurullan-pelessa-lk8230030"
+    },
+    "code": {
+      "id": "LK8230030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91308"
+    ],
+    "geo": {
+      "lat": "6.535",
+      "lon": "81.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණ්ඩියපිටවැව",
+      "en": "Kandiyapitawewa",
+      "slug": "kandiyapitawewa-lk8230005"
+    },
+    "code": {
+      "id": "LK8230005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.651",
+      "lon": "80.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිවුල්ආර",
+      "en": "Kivul Ara",
+      "slug": "kivul-ara-lk8230060"
+    },
+    "code": {
+      "id": "LK8230060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91300"
+    ],
+    "geo": {
+      "lat": "6.453",
+      "lon": "81.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටවෙහෙරමංකඩ",
+      "en": "Kotavehera Mankada",
+      "slug": "kotavehera-mankada-lk8230010"
+    },
+    "code": {
+      "id": "LK8230010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.617",
+      "lon": "80.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවැව",
+      "en": "Mahawewa",
+      "slug": "mahawewa-lk8230035"
+    },
+    "code": {
+      "id": "LK8230035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.475",
+      "lon": "81.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිකවැව",
+      "en": "Nikawewa",
+      "slug": "nikawewa-lk8230050"
+    },
+    "code": {
+      "id": "LK8230050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.438",
+      "lon": "81.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීනුක්කුව",
+      "en": "Seenukkuwa",
+      "slug": "seenukkuwa-lk8230070"
+    },
+    "code": {
+      "id": "LK8230070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82619"
+    ],
+    "geo": {
+      "lat": "6.379",
+      "lon": "81.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිත්තරම",
+      "en": "Sittarama",
+      "slug": "sittarama-lk8230065"
+    },
+    "code": {
+      "id": "LK8230065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91300"
+    ],
+    "geo": {
+      "lat": "6.438",
+      "lon": "81.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සූරියආර",
+      "en": "Sooriyaara",
+      "slug": "sooriyaara-lk8230040"
+    },
+    "code": {
+      "id": "LK8230040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.423",
+      "lon": "81.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8230045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්ගල",
+      "en": "Usgala",
+      "slug": "usgala-lk8230045"
+    },
+    "code": {
+      "id": "LK8230045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8230",
+      "level": 3,
+      "name": {
+        "local": "තණමල්විල",
+        "en": "Thanamalwila",
+        "slug": "thanamalwila-lk8230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK82",
+        "level": 2,
+        "name": {
+          "local": "මොණරාගල දිස්ත්‍රි",
+          "en": "Monaragala",
+          "slug": "monaragala-lk82"
+        }
+      },
+      {
+        "id": "LK8230",
+        "level": 3,
+        "name": {
+          "local": "තණමල්විල",
+          "en": "Thanamalwila",
+          "slug": "thanamalwila-lk8230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "91306"
+    ],
+    "geo": {
+      "lat": "6.435",
+      "lon": "81.035"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

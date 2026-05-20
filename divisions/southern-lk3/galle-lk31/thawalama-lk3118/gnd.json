@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "LK3118035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහේන",
+      "en": "Batahena",
+      "slug": "batahena-lk3118035"
+    },
+    "code": {
+      "id": "LK3118035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.334",
+      "lon": "80.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාම්මල",
+      "en": "Dammala",
+      "slug": "dammala-lk3118125"
+    },
+    "code": {
+      "id": "LK3118125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.295",
+      "lon": "80.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දාම්මල ජනපදය",
+      "en": "Dammala Colony",
+      "slug": "dammala-colony-lk3118085"
+    },
+    "code": {
+      "id": "LK3118085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.305",
+      "lon": "80.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල ඉහළ",
+      "en": "Ela Ihala",
+      "slug": "ela-ihala-lk3118005"
+    },
+    "code": {
+      "id": "LK3118005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.375",
+      "lon": "80.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල ඉහළ උතුර",
+      "en": "Ela Ihala North",
+      "slug": "ela-ihala-north-lk3118010"
+    },
+    "code": {
+      "id": "LK3118010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.385",
+      "lon": "80.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එප්පල",
+      "en": "Eppala",
+      "slug": "eppala-lk3118145"
+    },
+    "code": {
+      "id": "LK3118145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80075"
+    ],
+    "geo": {
+      "lat": "6.253",
+      "lon": "80.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලන්දල",
+      "en": "Gallandala",
+      "slug": "gallandala-lk3118150"
+    },
+    "code": {
+      "id": "LK3118150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80070"
+    ],
+    "geo": {
+      "lat": "6.248",
+      "lon": "80.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරකඩ නැගෙනහිර",
+      "en": "Habarakada East",
+      "slug": "habarakada-east-lk3118020"
+    },
+    "code": {
+      "id": "LK3118020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.354",
+      "lon": "80.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හබරකඩ බටහිර",
+      "en": "Habarakada West",
+      "slug": "habarakada-west-lk3118025"
+    },
+    "code": {
+      "id": "LK3118025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.352",
+      "lon": "80.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්විටිගල ජනපදය 1",
+      "en": "Halvitigala Colony 1",
+      "slug": "halvitigala-colony-1-lk3118075"
+    },
+    "code": {
+      "id": "LK3118075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.316",
+      "lon": "80.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්විටිගල ජනපදය 2",
+      "en": "Halvitigala Colony 2",
+      "slug": "halvitigala-colony-2-lk3118080"
+    },
+    "code": {
+      "id": "LK3118080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.306",
+      "lon": "80.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිනිදුම උතුර",
+      "en": "Hiniduma North",
+      "slug": "hiniduma-north-lk3118055"
+    },
+    "code": {
+      "id": "LK3118055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80080"
+    ],
+    "geo": {
+      "lat": "6.317",
+      "lon": "80.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිනිදුම දකුණ",
+      "en": "Hiniduma South",
+      "slug": "hiniduma-south-lk3118065"
+    },
+    "code": {
+      "id": "LK3118065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80080"
+    ],
+    "geo": {
+      "lat": "6.298",
+      "lon": "80.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිනිදුම බටහිර",
+      "en": "Hiniduma West",
+      "slug": "hiniduma-west-lk3118060"
+    },
+    "code": {
+      "id": "LK3118060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80080"
+    ],
+    "geo": {
+      "lat": "6.317",
+      "lon": "80.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝරළේගම",
+      "en": "Koralegama",
+      "slug": "koralegama-lk3118140"
+    },
+    "code": {
+      "id": "LK3118140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80075"
+    ],
+    "geo": {
+      "lat": "6.258",
+      "lon": "80.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩගල්පොළ",
+      "en": "Kudugalpala",
+      "slug": "kudugalpala-lk3118030"
+    },
+    "code": {
+      "id": "LK3118030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.347",
+      "lon": "80.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරේගොඩ",
+      "en": "Kumburegoda",
+      "slug": "kumburegoda-lk3118015"
+    },
+    "code": {
+      "id": "LK3118015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80082"
+    ],
+    "geo": {
+      "lat": "6.368",
+      "lon": "80.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්ගල්ල",
+      "en": "Malgalla",
+      "slug": "malgalla-lk3118070"
+    },
+    "code": {
+      "id": "LK3118070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.299",
+      "lon": "80.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්හතාව",
+      "en": "Malhathawa",
+      "slug": "malhathawa-lk3118100"
+    },
+    "code": {
+      "id": "LK3118100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80080"
+    ],
+    "geo": {
+      "lat": "6.293",
+      "lon": "80.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපාත නැගෙනහිර",
+      "en": "Opatha East",
+      "slug": "opatha-east-lk3118160"
+    },
+    "code": {
+      "id": "LK3118160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81475"
+    ],
+    "geo": {
+      "lat": "6.267",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපාත උතුර",
+      "en": "Opatha North",
+      "slug": "opatha-north-lk3118130"
+    },
+    "code": {
+      "id": "LK3118130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.279",
+      "lon": "80.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපාත දකුණ",
+      "en": "Opatha South",
+      "slug": "opatha-south-lk3118155"
+    },
+    "code": {
+      "id": "LK3118155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80070"
+    ],
+    "geo": {
+      "lat": "6.248",
+      "lon": "80.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපාත බටහිර",
+      "en": "Opatha West",
+      "slug": "opatha-west-lk3118135"
+    },
+    "code": {
+      "id": "LK3118135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.268",
+      "lon": "80.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනංගල නැගෙනහිර",
+      "en": "Panangala East",
+      "slug": "panangala-east-lk3118115"
+    },
+    "code": {
+      "id": "LK3118115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80075"
+    ],
+    "geo": {
+      "lat": "6.273",
+      "lon": "80.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනංගල උතුර",
+      "en": "Panangala North",
+      "slug": "panangala-north-lk3118110"
+    },
+    "code": {
+      "id": "LK3118110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80075"
+    ],
+    "geo": {
+      "lat": "6.279",
+      "lon": "80.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනංගල බටහිර",
+      "en": "Panangala West",
+      "slug": "panangala-west-lk3118105"
+    },
+    "code": {
+      "id": "LK3118105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80075"
+    ],
+    "geo": {
+      "lat": "6.275",
+      "lon": "80.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලංගල්ල",
+      "en": "Thalangalla",
+      "slug": "thalangalla-lk3118120"
+    },
+    "code": {
+      "id": "LK3118120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.276",
+      "lon": "80.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලංගල්ල නැගෙනහිර",
+      "en": "Thalangalla East",
+      "slug": "thalangalla-east-lk3118090"
+    },
+    "code": {
+      "id": "LK3118090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.292",
+      "lon": "80.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලංගල්ල බටහිර",
+      "en": "Thalangalla West",
+      "slug": "thalangalla-west-lk3118095"
+    },
+    "code": {
+      "id": "LK3118095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81478"
+    ],
+    "geo": {
+      "lat": "6.285",
+      "lon": "80.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවලම මුකලාන",
+      "en": "Thawalama Mookalana",
+      "slug": "thawalama-mookalana-lk3118045"
+    },
+    "code": {
+      "id": "LK3118045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.33",
+      "lon": "80.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවලම උතුර",
+      "en": "Thawalama North",
+      "slug": "thawalama-north-lk3118040"
+    },
+    "code": {
+      "id": "LK3118040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.338",
+      "lon": "80.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවලම දකුණ",
+      "en": "Thawalama South",
+      "slug": "thawalama-south-lk3118050"
+    },
+    "code": {
+      "id": "LK3118050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.326",
+      "lon": "80.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපාන නැගෙනහිර",
+      "en": "Weerapana East",
+      "slug": "weerapana-east-lk3118180"
+    },
+    "code": {
+      "id": "LK3118180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81452"
+    ],
+    "geo": {
+      "lat": "6.239",
+      "lon": "80.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපාන උතුර",
+      "en": "Weerapana North",
+      "slug": "weerapana-north-lk3118165"
+    },
+    "code": {
+      "id": "LK3118165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81475"
+    ],
+    "geo": {
+      "lat": "6.252",
+      "lon": "80.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපාන දකුණ",
+      "en": "Weerapana South",
+      "slug": "weerapana-south-lk3118175"
+    },
+    "code": {
+      "id": "LK3118175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81452"
+    ],
+    "geo": {
+      "lat": "6.229",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරපාන බටහිර",
+      "en": "Weerapana West",
+      "slug": "weerapana-west-lk3118170"
+    },
+    "code": {
+      "id": "LK3118170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3118",
+      "level": 3,
+      "name": {
+        "local": "තවලම",
+        "en": "Thawalama",
+        "slug": "thawalama-lk3118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3118",
+        "level": 3,
+        "name": {
+          "local": "තවලම",
+          "en": "Thawalama",
+          "slug": "thawalama-lk3118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80070"
+    ],
+    "geo": {
+      "lat": "6.238",
+      "lon": "80.396"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

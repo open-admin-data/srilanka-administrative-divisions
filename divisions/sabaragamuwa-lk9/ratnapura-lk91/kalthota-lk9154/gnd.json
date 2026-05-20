@@ -1,0 +1,782 @@
+[
+  {
+    "id": "LK9154225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියවින්න",
+      "en": "Diyavinna",
+      "slug": "diyavinna-lk9154225"
+    },
+    "code": {
+      "id": "LK9154225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70106"
+    ],
+    "geo": {
+      "lat": "6.55",
+      "lon": "80.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්තොට",
+      "en": "Kalthota",
+      "slug": "kalthota-lk9154065"
+    },
+    "code": {
+      "id": "LK9154065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.643",
+      "lon": "80.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලුපේඩිගම",
+      "en": "Kalupedigama",
+      "slug": "kalupedigama-lk9154220"
+    },
+    "code": {
+      "id": "LK9154220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.578",
+      "lon": "80.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගහමංකඩ",
+      "en": "Kongahamankada",
+      "slug": "kongahamankada-lk9154215"
+    },
+    "code": {
+      "id": "LK9154215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.594",
+      "lon": "80.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කූරගල",
+      "en": "Kuragala",
+      "slug": "kuragala-lk9154095"
+    },
+    "code": {
+      "id": "LK9154095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.622",
+      "lon": "80.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදබැද්ද",
+      "en": "Medabedda",
+      "slug": "medabedda-lk9154075"
+    },
+    "code": {
+      "id": "LK9154075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.663",
+      "lon": "80.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොලමුරේ",
+      "en": "Molamura",
+      "slug": "molamura-lk9154100"
+    },
+    "code": {
+      "id": "LK9154100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.607",
+      "lon": "80.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙළුයාය",
+      "en": "Neluyaya",
+      "slug": "neluyaya-lk9154080"
+    },
+    "code": {
+      "id": "LK9154080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.674",
+      "lon": "80.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්ජන්තැන්න",
+      "en": "Thanjanthenna",
+      "slug": "thanjanthenna-lk9154060"
+    },
+    "code": {
+      "id": "LK9154060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.644",
+      "lon": "80.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්කල්තොට (වම්",
+      "en": "Uggalkalthota Left Bank Left",
+      "slug": "uggalkalthota-left-bank-left-lk9154085"
+    },
+    "code": {
+      "id": "LK9154085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.637",
+      "lon": "80.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්කල්තොට (වම්",
+      "en": "Uggalkalthota Left Bank South",
+      "slug": "uggalkalthota-left-bank-south-lk9154070"
+    },
+    "code": {
+      "id": "LK9154070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.642",
+      "lon": "80.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9154090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිපතයාය",
+      "en": "Welipathayaya",
+      "slug": "welipathayaya-lk9154090"
+    },
+    "code": {
+      "id": "LK9154090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9154",
+      "level": 3,
+      "name": {
+        "local": "කල්තොට",
+        "en": "Kalthota",
+        "slug": "kalthota-lk9154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9154",
+        "level": 3,
+        "name": {
+          "local": "කල්තොට",
+          "en": "Kalthota",
+          "slug": "kalthota-lk9154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70118"
+    ],
+    "geo": {
+      "lat": "6.621",
+      "lon": "80.875"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

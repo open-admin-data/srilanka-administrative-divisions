@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "LK5245090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කංචිකුඩිආරු",
+      "en": "Kanchikudicharu",
+      "slug": "kanchikudicharu-lk5245090"
+    },
+    "code": {
+      "id": "LK5245090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32418"
+    ],
+    "geo": {
+      "lat": "7.045",
+      "lon": "81.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාංචිරංකුඩා",
+      "en": "Kanchirankudah",
+      "slug": "kanchirankudah-lk5245085"
+    },
+    "code": {
+      "id": "LK5245085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.091",
+      "lon": "81.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාගමම්",
+      "en": "Sagamam",
+      "slug": "sagamam-lk5245030"
+    },
+    "code": {
+      "id": "LK5245030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.108",
+      "lon": "81.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සංගමම් ග්‍රාමම්",
+      "en": "Sangamangramam",
+      "slug": "sangamangramam-lk5245100"
+    },
+    "code": {
+      "id": "LK5245100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32418"
+    ],
+    "geo": {
+      "lat": "7.051",
+      "lon": "81.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බැට්ටෙ 1",
+      "en": "Thambiluvil 1",
+      "slug": "thambiluvil-1-lk5245010"
+    },
+    "code": {
+      "id": "LK5245010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32415"
+    ],
+    "geo": {
+      "lat": "7.162",
+      "lon": "81.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 1",
+      "en": "Thambiluvil 1 East",
+      "slug": "thambiluvil-1-east-lk5245020"
+    },
+    "code": {
+      "id": "LK5245020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32415"
+    ],
+    "geo": {
+      "lat": "7.141",
+      "lon": "81.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 1 දකුණ",
+      "en": "Thambiluvil 1 South",
+      "slug": "thambiluvil-1-south-lk5245025"
+    },
+    "code": {
+      "id": "LK5245025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32415"
+    ],
+    "geo": {
+      "lat": "7.13",
+      "lon": "81.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 1 බටහි",
+      "en": "Thambiluvil 1 West",
+      "slug": "thambiluvil-1-west-lk5245015"
+    },
+    "code": {
+      "id": "LK5245015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32415"
+    ],
+    "geo": {
+      "lat": "7.142",
+      "lon": "81.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බැට්ටෙ 2",
+      "en": "Thambiluvil 2",
+      "slug": "thambiluvil-2-lk5245005"
+    },
+    "code": {
+      "id": "LK5245005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32400"
+    ],
+    "geo": {
+      "lat": "7.178",
+      "lon": "81.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 2 නැගෙ",
+      "en": "Thambiluvil 2 East",
+      "slug": "thambiluvil-2-east-lk5245045"
+    },
+    "code": {
+      "id": "LK5245045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "81.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 2 උතුර",
+      "en": "Thambiluvil 2 North",
+      "slug": "thambiluvil-2-north-lk5245040"
+    },
+    "code": {
+      "id": "LK5245040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.126",
+      "lon": "81.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්බිලුවිල් 2 බටහි",
+      "en": "Thambiluvil 2 West",
+      "slug": "thambiluvil-2-west-lk5245035"
+    },
+    "code": {
+      "id": "LK5245035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.124",
+      "lon": "81.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාණ්ඩිඅඩි",
+      "en": "Thandiyadi",
+      "slug": "thandiyadi-lk5245105"
+    },
+    "code": {
+      "id": "LK5245105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32418"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "81.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තංගවේලායුධපුරම්",
+      "en": "Thangavelauthapuram",
+      "slug": "thangavelauthapuram-lk5245110"
+    },
+    "code": {
+      "id": "LK5245110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32418"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "81.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුක්කෝවිල් 1",
+      "en": "Thirukkovil 1",
+      "slug": "thirukkovil-1-lk5245055"
+    },
+    "code": {
+      "id": "LK5245055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.114",
+      "lon": "81.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුක්කෝවිල් 2",
+      "en": "Thirukkovil 2",
+      "slug": "thirukkovil-2-lk5245060"
+    },
+    "code": {
+      "id": "LK5245060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.112",
+      "lon": "81.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුක්කෝවිල් 3",
+      "en": "Thirukkovil 3",
+      "slug": "thirukkovil-3-lk5245050"
+    },
+    "code": {
+      "id": "LK5245050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.114",
+      "lon": "81.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරුක්කෝවිල් 4",
+      "en": "Thirukkovil 4",
+      "slug": "thirukkovil-4-lk5245080"
+    },
+    "code": {
+      "id": "LK5245080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32420"
+    ],
+    "geo": {
+      "lat": "7.106",
+      "lon": "81.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විනයාගපුරම් 1",
+      "en": "Vinayahapuram 1",
+      "slug": "vinayahapuram-1-lk5245070"
+    },
+    "code": {
+      "id": "LK5245070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.104",
+      "lon": "81.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විනයාගපුරම් 2",
+      "en": "Vinayahapuram 2",
+      "slug": "vinayahapuram-2-lk5245075"
+    },
+    "code": {
+      "id": "LK5245075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.098",
+      "lon": "81.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විනයාගපුරම් 3",
+      "en": "Vinayahapuram 3",
+      "slug": "vinayahapuram-3-lk5245095"
+    },
+    "code": {
+      "id": "LK5245095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.085",
+      "lon": "81.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5245065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විනයාගපුරම් 4",
+      "en": "Vinayahapuram 4",
+      "slug": "vinayahapuram-4-lk5245065"
+    },
+    "code": {
+      "id": "LK5245065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5245",
+      "level": 3,
+      "name": {
+        "local": "තිරුක්කෝවිල්",
+        "en": "Tirukkovil",
+        "slug": "tirukkovil-lk5245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5245",
+        "level": 3,
+        "name": {
+          "local": "තිරුක්කෝවිල්",
+          "en": "Tirukkovil",
+          "slug": "tirukkovil-lk5245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32450"
+    ],
+    "geo": {
+      "lat": "7.101",
+      "lon": "81.855"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

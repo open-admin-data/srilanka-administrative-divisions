@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "LK5306070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාසිම්නගර්",
+      "en": "Cassimnagar",
+      "slug": "cassimnagar-lk5306070"
+    },
+    "code": {
+      "id": "LK5306070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.826",
+      "lon": "81.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝපාලපුරම්",
+      "en": "Gopalapuram",
+      "slug": "gopalapuram-lk5306100"
+    },
+    "code": {
+      "id": "LK5306100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31010"
+    ],
+    "geo": {
+      "lat": "8.698",
+      "lon": "81.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉක්බාල්නගර්",
+      "en": "Iqbalnagar",
+      "slug": "iqbalnagar-lk5306110"
+    },
+    "code": {
+      "id": "LK5306110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31010"
+    ],
+    "geo": {
+      "lat": "8.657",
+      "lon": "81.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරක්කණ්ඩි",
+      "en": "Irakkandy",
+      "slug": "irakkandy-lk5306095"
+    },
+    "code": {
+      "id": "LK5306095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31012"
+    ],
+    "geo": {
+      "lat": "8.726",
+      "lon": "81.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරණෙයිකර්ණි",
+      "en": "Iranaikerni",
+      "slug": "iranaikerni-lk5306055"
+    },
+    "code": {
+      "id": "LK5306055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.775",
+      "lon": "81.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයානගර්",
+      "en": "Jayanagar",
+      "slug": "jayanagar-lk5306065"
+    },
+    "code": {
+      "id": "LK5306065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.846",
+      "lon": "81.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කට්ටුකුලම්",
+      "en": "Kaddukulam",
+      "slug": "kaddukulam-lk5306040"
+    },
+    "code": {
+      "id": "LK5306040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.861",
+      "lon": "80.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්ලම්පත්තු",
+      "en": "Kallampattu",
+      "slug": "kallampattu-lk5306045"
+    },
+    "code": {
+      "id": "LK5306045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.835",
+      "lon": "81.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුච්චවේලි",
+      "en": "Kuchchaveli",
+      "slug": "kuchchaveli-lk5306050"
+    },
+    "code": {
+      "id": "LK5306050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.79",
+      "lon": "81.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරුපිටිය නැගෙන",
+      "en": "Kumburupiddy East",
+      "slug": "kumburupiddy-east-lk5306085"
+    },
+    "code": {
+      "id": "LK5306085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31016"
+    ],
+    "geo": {
+      "lat": "8.758",
+      "lon": "81.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරුපිටිය උතුර",
+      "en": "Kumburupiddy North",
+      "slug": "kumburupiddy-north-lk5306080"
+    },
+    "code": {
+      "id": "LK5306080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31016"
+    ],
+    "geo": {
+      "lat": "8.722",
+      "lon": "81.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරුපිටිය දකුණ",
+      "en": "Kumburupiddy South",
+      "slug": "kumburupiddy-south-lk5306075"
+    },
+    "code": {
+      "id": "LK5306075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31012"
+    ],
+    "geo": {
+      "lat": "8.696",
+      "lon": "81.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිලාවේලි",
+      "en": "Nilaveli",
+      "slug": "nilaveli-lk5306090"
+    },
+    "code": {
+      "id": "LK5306090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31010"
+    ],
+    "geo": {
+      "lat": "8.665",
+      "lon": "81.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියකුලම්",
+      "en": "Periyakulam",
+      "slug": "periyakulam-lk5306115"
+    },
+    "code": {
+      "id": "LK5306115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31006"
+    ],
+    "geo": {
+      "lat": "8.646",
+      "lon": "81.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුල්මුඩේ 01",
+      "en": "Pulmoddai Division No. 1",
+      "slug": "pulmoddai-division-no-1-lk5306020"
+    },
+    "code": {
+      "id": "LK5306020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.894",
+      "lon": "80.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුල්මුඩේ 02",
+      "en": "Pulmoddai Division No. 2",
+      "slug": "pulmoddai-division-no-2-lk5306015"
+    },
+    "code": {
+      "id": "LK5306015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.935",
+      "lon": "81.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුල්මුඩේ 03",
+      "en": "Pulmoddai Division No. 3",
+      "slug": "pulmoddai-division-no-3-lk5306010"
+    },
+    "code": {
+      "id": "LK5306010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.914",
+      "lon": "80.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුල්මුඩේ 04",
+      "en": "Pulmoddai Division No. 4",
+      "slug": "pulmoddai-division-no-4-lk5306025"
+    },
+    "code": {
+      "id": "LK5306025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.943",
+      "lon": "80.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සෙන්තූර්",
+      "en": "Senthoor",
+      "slug": "senthoor-lk5306035"
+    },
+    "code": {
+      "id": "LK5306035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.861",
+      "lon": "81.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙන්නමරන්වාඩි",
+      "en": "Thennamaranvadiya",
+      "slug": "thennamaranvadiya-lk5306005"
+    },
+    "code": {
+      "id": "LK5306005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.954",
+      "lon": "80.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිරියාය",
+      "en": "Thiriyaya",
+      "slug": "thiriyaya-lk5306030"
+    },
+    "code": {
+      "id": "LK5306030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.893",
+      "lon": "81.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාලෙයියූතු",
+      "en": "Vallaiyoothu",
+      "slug": "vallaiyoothu-lk5306120"
+    },
+    "code": {
+      "id": "LK5306120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31012"
+    ],
+    "geo": {
+      "lat": "8.713",
+      "lon": "81.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරන්චෝලෙයි",
+      "en": "Veerancholai",
+      "slug": "veerancholai-lk5306060"
+    },
+    "code": {
+      "id": "LK5306060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31014"
+    ],
+    "geo": {
+      "lat": "8.783",
+      "lon": "81.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5306105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේලූර්",
+      "en": "Veloor",
+      "slug": "veloor-lk5306105"
+    },
+    "code": {
+      "id": "LK5306105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5306",
+      "level": 3,
+      "name": {
+        "local": "කුච්චවේලි",
+        "en": "Kuchchaweli",
+        "slug": "kuchchaweli-lk5306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5306",
+        "level": 3,
+        "name": {
+          "local": "කුච්චවේලි",
+          "en": "Kuchchaweli",
+          "slug": "kuchchaweli-lk5306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31010"
+    ],
+    "geo": {
+      "lat": "8.665",
+      "lon": "81.195"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LK52",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "අම්පාර දිස්ත්‍රික",
+      "en": "Ampara",
+      "slug": "ampara-lk52"
+    },
+    "code": {
+      "id": "LK52",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 19,
+      "gnd": 503
+    },
+    "zip_codes": [
+      "32014"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "81.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK51",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    },
+    "code": {
+      "id": "LK51",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 14,
+      "gnd": 368
+    },
+    "zip_codes": [
+      "30424"
+    ],
+    "geo": {
+      "lat": "7.834",
+      "lon": "81.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK53",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "ත්‍රිකුණාමළය දිස්",
+      "en": "Trincomalee",
+      "slug": "trincomalee-lk53"
+    },
+    "code": {
+      "id": "LK53",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 230
+    },
+    "zip_codes": [
+      "31032"
+    ],
+    "geo": {
+      "lat": "8.568",
+      "lon": "81.063"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

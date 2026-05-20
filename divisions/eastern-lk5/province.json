@@ -1,0 +1,31 @@
+{
+  "id": "LK5",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "නැගෙනහිර පළාත",
+    "en": "Eastern",
+    "slug": "eastern-lk5"
+  },
+  "code": {
+    "id": "LK5",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "gnd": 1101,
+    "dsd": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.75",
+    "lon": "81.412"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "LK2151185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුහේන",
+      "en": "Amuhena",
+      "slug": "amuhena-lk2151185"
+    },
+    "code": {
+      "id": "LK2151185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.135",
+      "lon": "80.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුපුරය",
+      "en": "Amunupuraya",
+      "slug": "amunupuraya-lk2151140"
+    },
+    "code": {
+      "id": "LK2151140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.148",
+      "lon": "80.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්මන නැගෙනහිර",
+      "en": "Angammana East",
+      "slug": "angammana-east-lk2151105"
+    },
+    "code": {
+      "id": "LK2151105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.158",
+      "lon": "80.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්මන බටහිර",
+      "en": "Angammana West",
+      "slug": "angammana-west-lk2151110"
+    },
+    "code": {
+      "id": "LK2151110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.158",
+      "lon": "80.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇරෑගොඩ",
+      "en": "Aregoda",
+      "slug": "aregoda-lk2151115"
+    },
+    "code": {
+      "id": "LK2151115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.154",
+      "lon": "80.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝතලාපිටිය",
+      "en": "Bothalapitiya",
+      "slug": "bothalapitiya-lk2151060"
+    },
+    "code": {
+      "id": "LK2151060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.172",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝවල",
+      "en": "Bowala",
+      "slug": "bowala-lk2151030"
+    },
+    "code": {
+      "id": "LK2151030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.185",
+      "lon": "80.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැල්පිටිය",
+      "en": "Delpitiya",
+      "slug": "delpitiya-lk2151190"
+    },
+    "code": {
+      "id": "LK2151190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.139",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරගල",
+      "en": "Doragala",
+      "slug": "doragala-lk2151225"
+    },
+    "code": {
+      "id": "LK2151225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20578"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුණුකේඋල්ල",
+      "en": "Dunukeulla",
+      "slug": "dunukeulla-lk2151165"
+    },
+    "code": {
+      "id": "LK2151165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20580"
+    ],
+    "geo": {
+      "lat": "7.126",
+      "lon": "80.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩ කළුගමුව",
+      "en": "Egoda Kalugamuwa",
+      "slug": "egoda-kalugamuwa-lk2151005"
+    },
+    "code": {
+      "id": "LK2151005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20620"
+    ],
+    "geo": {
+      "lat": "7.206",
+      "lon": "80.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලත",
+      "en": "Galatha",
+      "slug": "galatha-lk2151200"
+    },
+    "code": {
+      "id": "LK2151200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20524"
+    ],
+    "geo": {
+      "lat": "7.118",
+      "lon": "80.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ගෙඩියාව",
+      "en": "Galgediyawa",
+      "slug": "galgediyawa-lk2151020"
+    },
+    "code": {
+      "id": "LK2151020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20610"
+    ],
+    "geo": {
+      "lat": "7.184",
+      "lon": "80.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පොල නැගෙනහිර",
+      "en": "Gampola East",
+      "slug": "gampola-east-lk2151065"
+    },
+    "code": {
+      "id": "LK2151065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.172",
+      "lon": "80.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පොල බටහිර",
+      "en": "Gampola West",
+      "slug": "gampola-west-lk2151090"
+    },
+    "code": {
+      "id": "LK2151090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "80.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම",
+      "en": "Godagama",
+      "slug": "godagama-lk2151130"
+    },
+    "code": {
+      "id": "LK2151130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.159",
+      "lon": "80.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුගස්පිටිය",
+      "en": "Hapugaspitiya",
+      "slug": "hapugaspitiya-lk2151040"
+    },
+    "code": {
+      "id": "LK2151040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.174",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුණුකොටුගම",
+      "en": "Hunukotugama",
+      "slug": "hunukotugama-lk2151160"
+    },
+    "code": {
+      "id": "LK2151160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20418"
+    ],
+    "geo": {
+      "lat": "7.143",
+      "lon": "80.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළගම",
+      "en": "Ihalagama",
+      "slug": "ihalagama-lk2151175"
+    },
+    "code": {
+      "id": "LK2151175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20418"
+    ],
+    "geo": {
+      "lat": "7.136",
+      "lon": "80.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉලංගවත්ත",
+      "en": "Ilangawatta",
+      "slug": "ilangawatta-lk2151050"
+    },
+    "code": {
+      "id": "LK2151050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.176",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉල්ලවතුර",
+      "en": "Illawathura",
+      "slug": "illawathura-lk2151100"
+    },
+    "code": {
+      "id": "LK2151100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.165",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයමාලපුර",
+      "en": "Jayamalapura",
+      "slug": "jayamalapura-lk2151135"
+    },
+    "code": {
+      "id": "LK2151135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.143",
+      "lon": "80.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහටපිටිය",
+      "en": "Kahatapitiya",
+      "slug": "kahatapitiya-lk2151055"
+    },
+    "code": {
+      "id": "LK2151055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20610"
+    ],
+    "geo": {
+      "lat": "7.179",
+      "lon": "80.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලුගල්හින්න",
+      "en": "Kalugalhinna",
+      "slug": "kalugalhinna-lk2151240"
+    },
+    "code": {
+      "id": "LK2151240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20564"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කීරපනේ",
+      "en": "Keerapane",
+      "slug": "keerapane-lk2151075"
+    },
+    "code": {
+      "id": "LK2151075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.165",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැකුලන්ද",
+      "en": "Kekulanda",
+      "slug": "kekulanda-lk2151230"
+    },
+    "code": {
+      "id": "LK2151230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20524"
+    ],
+    "geo": {
+      "lat": "7.092",
+      "lon": "80.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරින්ද",
+      "en": "Kirinda",
+      "slug": "kirinda-lk2151015"
+    },
+    "code": {
+      "id": "LK2151015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20610"
+    ],
+    "geo": {
+      "lat": "7.185",
+      "lon": "80.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩමාකේ",
+      "en": "Kudamake",
+      "slug": "kudamake-lk2151125"
+    },
+    "code": {
+      "id": "LK2151125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.154",
+      "lon": "80.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුකුදේ",
+      "en": "Kurukude",
+      "slug": "kurukude-lk2151120"
+    },
+    "code": {
+      "id": "LK2151120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.149",
+      "lon": "80.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතුර",
+      "en": "Mawathura",
+      "slug": "mawathura-lk2151245"
+    },
+    "code": {
+      "id": "LK2151245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20564"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිල්ලගස්පිටිය",
+      "en": "Millagaspitiya",
+      "slug": "millagaspitiya-lk2151150"
+    },
+    "code": {
+      "id": "LK2151150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.141",
+      "lon": "80.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මවුන්ට්ටෙම්පල්",
+      "en": "Mount Temple",
+      "slug": "mount-temple-lk2151070"
+    },
+    "code": {
+      "id": "LK2151070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.171",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවදේවිට",
+      "en": "Nawadevita",
+      "slug": "nawadevita-lk2151195"
+    },
+    "code": {
+      "id": "LK2151195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.136",
+      "lon": "80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේගම",
+      "en": "Pallegama",
+      "slug": "pallegama-lk2151205"
+    },
+    "code": {
+      "id": "LK2151205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "80.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාරදෙක",
+      "en": "Paradeka",
+      "slug": "paradeka-lk2151180"
+    },
+    "code": {
+      "id": "LK2151180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්කුඹුර",
+      "en": "Polkumbura",
+      "slug": "polkumbura-lk2151095"
+    },
+    "code": {
+      "id": "LK2151095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.161",
+      "lon": "80.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුස්සැල්ලාව",
+      "en": "Pussellawa",
+      "slug": "pussellawa-lk2151210"
+    },
+    "code": {
+      "id": "LK2151210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20580"
+    ],
+    "geo": {
+      "lat": "7.113",
+      "lon": "80.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුස්සැල්ලාවගම",
+      "en": "Pussellawagama",
+      "slug": "pussellawagama-lk2151220"
+    },
+    "code": {
+      "id": "LK2151220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20580"
+    ],
+    "geo": {
+      "lat": "7.101",
+      "lon": "80.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රණවල",
+      "en": "Ranawala",
+      "slug": "ranawala-lk2151025"
+    },
+    "code": {
+      "id": "LK2151025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.182",
+      "lon": "80.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්කඩුව",
+      "en": "Rathmalkaduwa",
+      "slug": "rathmalkaduwa-lk2151035"
+    },
+    "code": {
+      "id": "LK2151035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.175",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහපිටිය උතුර",
+      "en": "Sinhapitiya North",
+      "slug": "sinhapitiya-north-lk2151080"
+    },
+    "code": {
+      "id": "LK2151080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.168",
+      "lon": "80.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිංහපිටිය දකුණ",
+      "en": "Sinhapitiya South",
+      "slug": "sinhapitiya-south-lk2151085"
+    },
+    "code": {
+      "id": "LK2151085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.164",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම",
+      "en": "Udagama",
+      "slug": "udagama-lk2151155"
+    },
+    "code": {
+      "id": "LK2151155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.141",
+      "lon": "80.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩෝවිට",
+      "en": "Udovita",
+      "slug": "udovita-lk2151010"
+    },
+    "code": {
+      "id": "LK2151010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20532"
+    ],
+    "geo": {
+      "lat": "7.186",
+      "lon": "80.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උනම්බුව",
+      "en": "Unambuwa",
+      "slug": "unambuwa-lk2151045"
+    },
+    "code": {
+      "id": "LK2151045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20500"
+    ],
+    "geo": {
+      "lat": "7.176",
+      "lon": "80.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වහුගපිටිය",
+      "en": "Wahugapitiya",
+      "slug": "wahugapitiya-lk2151215"
+    },
+    "code": {
+      "id": "LK2151215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20580"
+    ],
+    "geo": {
+      "lat": "7.114",
+      "lon": "80.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වනහපුව",
+      "en": "Wanahapuwa",
+      "slug": "wanahapuwa-lk2151170"
+    },
+    "code": {
+      "id": "LK2151170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20546"
+    ],
+    "geo": {
+      "lat": "7.121",
+      "lon": "80.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේහේන",
+      "en": "Wattehena",
+      "slug": "wattehena-lk2151145"
+    },
+    "code": {
+      "id": "LK2151145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20574"
+    ],
+    "geo": {
+      "lat": "7.143",
+      "lon": "80.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2151235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිගඟ",
+      "en": "Weliganga",
+      "slug": "weliganga-lk2151235"
+    },
+    "code": {
+      "id": "LK2151235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2151",
+      "level": 3,
+      "name": {
+        "local": "උඩපළාත",
+        "en": "Udapalatha",
+        "slug": "udapalatha-lk2151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2151",
+        "level": 3,
+        "name": {
+          "local": "උඩපළාත",
+          "en": "Udapalatha",
+          "slug": "udapalatha-lk2151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20564"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.57"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

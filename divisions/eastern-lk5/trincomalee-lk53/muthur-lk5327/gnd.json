@@ -1,0 +1,2732 @@
+[
+  {
+    "id": "LK5327085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආලීම්නගර්",
+      "en": "Alimnagar",
+      "slug": "alimnagar-lk5327085"
+    },
+    "code": {
+      "id": "LK5327085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.444",
+      "lon": "81.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අල්ලෙයිනගර් නැගෙන",
+      "en": "Allainagar East",
+      "slug": "allainagar-east-lk5327135"
+    },
+    "code": {
+      "id": "LK5327135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.411",
+      "lon": "81.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අල්ලෙයිනගර් බටහිර",
+      "en": "Allainagar West",
+      "slug": "allainagar-west-lk5327140"
+    },
+    "code": {
+      "id": "LK5327140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.41",
+      "lon": "81.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආනෙයිචේනයි",
+      "en": "Anaichenai",
+      "slug": "anaichenai-lk5327090"
+    },
+    "code": {
+      "id": "LK5327090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.451",
+      "lon": "81.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අසාත්නගර්",
+      "en": "Azathnagar",
+      "slug": "azathnagar-lk5327190"
+    },
+    "code": {
+      "id": "LK5327190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.37",
+      "lon": "81.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "භාරතිපුරම්",
+      "en": "Bharathipuram",
+      "slug": "bharathipuram-lk5327195"
+    },
+    "code": {
+      "id": "LK5327195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.368",
+      "lon": "81.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චේනයුර්",
+      "en": "Chenaiyoor",
+      "slug": "chenaiyoor-lk5327115"
+    },
+    "code": {
+      "id": "LK5327115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31220"
+    ],
+    "geo": {
+      "lat": "8.446",
+      "lon": "81.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉක්බාල්නගර්",
+      "en": "Iqbal Nagar",
+      "slug": "iqbal-nagar-lk5327130"
+    },
+    "code": {
+      "id": "LK5327130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.423",
+      "lon": "81.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉරුතයපුරම්",
+      "en": "Iruthayapuram",
+      "slug": "iruthayapuram-lk5327160"
+    },
+    "code": {
+      "id": "LK5327160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.41",
+      "lon": "81.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජායානගර් මුතූර්",
+      "en": "Jayanagar",
+      "slug": "jayanagar-lk5327080"
+    },
+    "code": {
+      "id": "LK5327080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.448",
+      "lon": "81.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජින්නානගර් මුතූර්",
+      "en": "Jinna Nagar",
+      "slug": "jinna-nagar-lk5327155"
+    },
+    "code": {
+      "id": "LK5327155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.427",
+      "lon": "81.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජින්නානගර් තෝපූර්",
+      "en": "Jinna Nagar",
+      "slug": "jinna-nagar-lk5327185"
+    },
+    "code": {
+      "id": "LK5327185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.377",
+      "lon": "81.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩක්කරචේනෙයි",
+      "en": "Kadarkaraichenai",
+      "slug": "kadarkaraichenai-lk5327025"
+    },
+    "code": {
+      "id": "LK5327025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31216"
+    ],
+    "geo": {
+      "lat": "8.468",
+      "lon": "81.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කට්ටපරිච්චාන් උතු",
+      "en": "Kaddaiparichchan North",
+      "slug": "kaddaiparichchan-north-lk5327030"
+    },
+    "code": {
+      "id": "LK5327030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31212"
+    ],
+    "geo": {
+      "lat": "8.455",
+      "lon": "81.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කට්ටපරිච්චාන් දකු",
+      "en": "Kaddaiparichchan South",
+      "slug": "kaddaiparichchan-south-lk5327105"
+    },
+    "code": {
+      "id": "LK5327105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31220"
+    ],
+    "geo": {
+      "lat": "8.435",
+      "lon": "81.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කංගුවේලි",
+      "en": "Kanguvely",
+      "slug": "kanguvely-lk5327210"
+    },
+    "code": {
+      "id": "LK5327210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.375",
+      "lon": "81.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිලිවෙඩ්ඩි",
+      "en": "Kiliveddi",
+      "slug": "kiliveddi-lk5327200"
+    },
+    "code": {
+      "id": "LK5327200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.348",
+      "lon": "81.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කූනිතීව්",
+      "en": "Koonitivu",
+      "slug": "koonitivu-lk5327010"
+    },
+    "code": {
+      "id": "LK5327010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31216"
+    ],
+    "geo": {
+      "lat": "8.508",
+      "lon": "81.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්ලිගෙයිතීව්",
+      "en": "Malligaithivu",
+      "slug": "malligaithivu-lk5327170"
+    },
+    "code": {
+      "id": "LK5327170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.39",
+      "lon": "81.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මේන්ගාමම්",
+      "en": "Mengamam",
+      "slug": "mengamam-lk5327205"
+    },
+    "code": {
+      "id": "LK5327205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.367",
+      "lon": "81.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුතූර් මධ්‍යම",
+      "en": "Muthur Central",
+      "slug": "muthur-central-lk5327055"
+    },
+    "code": {
+      "id": "LK5327055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.452",
+      "lon": "81.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුතූර් නැගෙනහිර",
+      "en": "Muthur East",
+      "slug": "muthur-east-lk5327040"
+    },
+    "code": {
+      "id": "LK5327040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.458",
+      "lon": "81.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුතූර් බටහිර",
+      "en": "Muthur West",
+      "slug": "muthur-west-lk5327060"
+    },
+    "code": {
+      "id": "LK5327060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.451",
+      "lon": "81.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නඩුතීව්",
+      "en": "Naduthivu",
+      "slug": "naduthivu-lk5327045"
+    },
+    "code": {
+      "id": "LK5327045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.459",
+      "lon": "81.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලුර්",
+      "en": "Nalloor",
+      "slug": "nalloor-lk5327125"
+    },
+    "code": {
+      "id": "LK5327125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.437",
+      "lon": "81.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවරත්නපුරම්",
+      "en": "Navarathnapuram",
+      "slug": "navarathnapuram-lk5327015"
+    },
+    "code": {
+      "id": "LK5327015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31216"
+    ],
+    "geo": {
+      "lat": "8.483",
+      "lon": "81.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙයිදල්නගර්",
+      "en": "Neithalnagar",
+      "slug": "neithalnagar-lk5327095"
+    },
+    "code": {
+      "id": "LK5327095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.457",
+      "lon": "81.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පඩ්ඩාලිපුරම්",
+      "en": "Paddalipuram",
+      "slug": "paddalipuram-lk5327120"
+    },
+    "code": {
+      "id": "LK5327120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31220"
+    ],
+    "geo": {
+      "lat": "8.45",
+      "lon": "81.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පඩ්ඩිතිඩාල්",
+      "en": "Paddithidal",
+      "slug": "paddithidal-lk5327175"
+    },
+    "code": {
+      "id": "LK5327175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.396",
+      "lon": "81.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලනගර්",
+      "en": "Palanagar",
+      "slug": "palanagar-lk5327100"
+    },
+    "code": {
+      "id": "LK5327100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.453",
+      "lon": "81.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලතඩිචේනයි",
+      "en": "Palathadichenai",
+      "slug": "palathadichenai-lk5327180"
+    },
+    "code": {
+      "id": "LK5327180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.387",
+      "lon": "81.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලතෝපූර්",
+      "en": "Palathoppur",
+      "slug": "palathoppur-lk5327150"
+    },
+    "code": {
+      "id": "LK5327150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.4",
+      "lon": "81.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලිකුඩියිරුප්ප",
+      "en": "Pallikudiyiruppu",
+      "slug": "pallikudiyiruppu-lk5327110"
+    },
+    "code": {
+      "id": "LK5327110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.43",
+      "lon": "81.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියපාලම්",
+      "en": "Periyapalam",
+      "slug": "periyapalam-lk5327075"
+    },
+    "code": {
+      "id": "LK5327075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.443",
+      "lon": "81.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියවේලි",
+      "en": "Peruveli",
+      "slug": "peruveli-lk5327165"
+    },
+    "code": {
+      "id": "LK5327165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.389",
+      "lon": "81.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාල්කුලි",
+      "en": "Ralkully",
+      "slug": "ralkully-lk5327065"
+    },
+    "code": {
+      "id": "LK5327065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.452",
+      "lon": "81.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාම්පූර් නැගෙනහිර",
+      "en": "Sampoor East",
+      "slug": "sampoor-east-lk5327020"
+    },
+    "code": {
+      "id": "LK5327020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31216"
+    ],
+    "geo": {
+      "lat": "8.481",
+      "lon": "81.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාම්පූර් බටහිර",
+      "en": "Sampoor West",
+      "slug": "sampoor-west-lk5327005"
+    },
+    "code": {
+      "id": "LK5327005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31216"
+    ],
+    "geo": {
+      "lat": "8.493",
+      "lon": "81.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාෆිනගර්",
+      "en": "Shafinagar",
+      "slug": "shafinagar-lk5327070"
+    },
+    "code": {
+      "id": "LK5327070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.426",
+      "lon": "81.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාහනගර්",
+      "en": "Thahanagar",
+      "slug": "thahanagar-lk5327050"
+    },
+    "code": {
+      "id": "LK5327050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.456",
+      "lon": "81.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තක්වානගර්",
+      "en": "Thaqwanagar",
+      "slug": "thaqwanagar-lk5327035"
+    },
+    "code": {
+      "id": "LK5327035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31200"
+    ],
+    "geo": {
+      "lat": "8.463",
+      "lon": "81.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5327145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෝපූර්",
+      "en": "Thoppur",
+      "slug": "thoppur-lk5327145"
+    },
+    "code": {
+      "id": "LK5327145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5327",
+      "level": 3,
+      "name": {
+        "local": "මුත්තූර්",
+        "en": "Muthur",
+        "slug": "muthur-lk5327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK53",
+        "level": 2,
+        "name": {
+          "local": "ත්‍රිකුණාමළය දිස්",
+          "en": "Trincomalee",
+          "slug": "trincomalee-lk53"
+        }
+      },
+      {
+        "id": "LK5327",
+        "level": 3,
+        "name": {
+          "local": "මුත්තූර්",
+          "en": "Muthur",
+          "slug": "muthur-lk5327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "31250"
+    ],
+    "geo": {
+      "lat": "8.401",
+      "lon": "81.309"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

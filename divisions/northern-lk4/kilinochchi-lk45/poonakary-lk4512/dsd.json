@@ -1,0 +1,58 @@
+{
+  "id": "LK4512",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "පුනරීන්",
+    "en": "Poonakary",
+    "slug": "poonakary-lk4512"
+  },
+  "code": {
+    "id": "LK4512",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK45",
+    "level": 2,
+    "name": {
+      "local": "කිලිනොච්චි දිස්ත්",
+      "en": "Kilinochchi",
+      "slug": "kilinochchi-lk45"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK45",
+      "level": 2,
+      "name": {
+        "local": "කිලිනොච්චි දිස්ත්",
+        "en": "Kilinochchi",
+        "slug": "kilinochchi-lk45"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 19
+  },
+  "zip_codes": [
+    "40000"
+  ],
+  "geo": {
+    "lat": "9.411",
+    "lon": "80.195"
+  },
+  "metadata": {},
+  "source": {}
+}

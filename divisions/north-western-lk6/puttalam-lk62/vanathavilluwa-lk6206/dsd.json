@@ -1,0 +1,58 @@
+{
+  "id": "LK6206",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වනාතවිල්ලුව",
+    "en": "Vanathavilluwa",
+    "slug": "vanathavilluwa-lk6206"
+  },
+  "code": {
+    "id": "LK6206",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK62",
+    "level": 2,
+    "name": {
+      "local": "පුත්තලම දිස්ත්‍රි",
+      "en": "Puttalam",
+      "slug": "puttalam-lk62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 17
+  },
+  "zip_codes": [
+    "61360"
+  ],
+  "geo": {
+    "lat": "8.325",
+    "lon": "79.905"
+  },
+  "metadata": {},
+  "source": {}
+}

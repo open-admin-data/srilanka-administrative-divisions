@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LK21",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    },
+    "code": {
+      "id": "LK21",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 20,
+      "gnd": 1187
+    },
+    "zip_codes": [
+      "20420"
+    ],
+    "geo": {
+      "lat": "7.215",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK22",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    },
+    "code": {
+      "id": "LK22",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 11,
+      "gnd": 545
+    },
+    "zip_codes": [
+      "21090"
+    ],
+    "geo": {
+      "lat": "7.698",
+      "lon": "80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK23",
+    "level": 2,
+    "level_name": {
+      "local": "දිස්ත්‍රික්කය",
+      "en": "District"
+    },
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    },
+    "code": {
+      "id": "LK23",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      }
+    ],
+    "children_count": {
+      "dsd": 10,
+      "gnd": 491
+    },
+    "zip_codes": [
+      "20742"
+    ],
+    "geo": {
+      "lat": "7.013",
+      "lon": "80.757"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,756 @@
+[
+  {
+    "id": "LK1227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අත්තනගල්ල",
+      "en": "Attanagalla",
+      "slug": "attanagalla-lk1227"
+    },
+    "code": {
+      "id": "LK1227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 151
+    },
+    "zip_codes": [
+      "11120"
+    ],
+    "geo": {
+      "lat": "7.113",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1239",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බියගම",
+      "en": "Biyagama",
+      "slug": "biyagama-lk1239"
+    },
+    "code": {
+      "id": "LK1239",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 49
+    },
+    "zip_codes": [
+      "11607"
+    ],
+    "geo": {
+      "lat": "6.971",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දිවුලපිටිය",
+      "en": "Divulapitiya",
+      "slug": "divulapitiya-lk1209"
+    },
+    "code": {
+      "id": "LK1209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 123
+    },
+    "zip_codes": [
+      "11262"
+    ],
+    "geo": {
+      "lat": "7.255",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දොම්පෙ",
+      "en": "Dompe",
+      "slug": "dompe-lk1230"
+    },
+    "code": {
+      "id": "LK1230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 133
+    },
+    "zip_codes": [
+      "10660"
+    ],
+    "geo": {
+      "lat": "6.989",
+      "lon": "80.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගම්පහ",
+      "en": "Gampaha",
+      "slug": "gampaha-lk1224"
+    },
+    "code": {
+      "id": "LK1224",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 101
+    },
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ජා-ඇල",
+      "en": "Ja Ela",
+      "slug": "ja-ela-lk1221"
+    },
+    "code": {
+      "id": "LK1221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 57
+    },
+    "zip_codes": [
+      "11350"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කටාන",
+      "en": "Katana",
+      "slug": "katana-lk1206"
+    },
+    "code": {
+      "id": "LK1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 79
+    },
+    "zip_codes": [
+      "11522"
+    ],
+    "geo": {
+      "lat": "7.193",
+      "lon": "79.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1236",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කැළණිය",
+      "en": "Kelaniya",
+      "slug": "kelaniya-lk1236"
+    },
+    "code": {
+      "id": "LK1236",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 37
+    },
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.972",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහර",
+      "en": "Mahara",
+      "slug": "mahara-lk1233"
+    },
+    "code": {
+      "id": "LK1233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 92
+    },
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.037",
+      "lon": "80.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මිනුවන්ගොඩ",
+      "en": "Minuwangoda",
+      "slug": "minuwangoda-lk1215"
+    },
+    "code": {
+      "id": "LK1215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 121
+    },
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.155",
+      "lon": "79.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මීරිගම",
+      "en": "Mirigama",
+      "slug": "mirigama-lk1212"
+    },
+    "code": {
+      "id": "LK1212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 149
+    },
+    "zip_codes": [
+      "11216"
+    ],
+    "geo": {
+      "lat": "7.233",
+      "lon": "80.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මීගමුව",
+      "en": "Negombo",
+      "slug": "negombo-lk1203"
+    },
+    "code": {
+      "id": "LK1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "11500"
+    ],
+    "geo": {
+      "lat": "7.195",
+      "lon": "79.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වත්තල",
+      "en": "Wattala",
+      "slug": "wattala-lk1218"
+    },
+    "code": {
+      "id": "LK1218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK12",
+      "level": 2,
+      "name": {
+        "local": "ගම්පහ දිස්ත්‍රික්",
+        "en": "Gampaha",
+        "slug": "gampaha-lk12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 46
+    },
+    "zip_codes": [
+      "11324"
+    ],
+    "geo": {
+      "lat": "7.041",
+      "lon": "79.872"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

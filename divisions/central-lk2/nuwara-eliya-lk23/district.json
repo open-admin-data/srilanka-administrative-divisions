@@ -1,0 +1,50 @@
+{
+  "id": "LK23",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "නුවරඑළිය දිස්ත්‍ර",
+    "en": "Nuwara Eliya",
+    "slug": "nuwara-eliya-lk23"
+  },
+  "code": {
+    "id": "LK23",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK2",
+    "level": 1,
+    "name": {
+      "local": "මධ්‍යම පළාත",
+      "en": "Central",
+      "slug": "central-lk2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 10,
+    "gnd": 491
+  },
+  "zip_codes": [
+    "20742"
+  ],
+  "geo": {
+    "lat": "7.013",
+    "lon": "80.757"
+  },
+  "metadata": {},
+  "source": {}
+}

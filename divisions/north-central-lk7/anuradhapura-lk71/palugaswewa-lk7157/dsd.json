@@ -1,0 +1,58 @@
+{
+  "id": "LK7157",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "පලුගස්වැව",
+    "en": "Palugaswewa",
+    "slug": "palugaswewa-lk7157"
+  },
+  "code": {
+    "id": "LK7157",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK71",
+    "level": 2,
+    "name": {
+      "local": "අනුරාධපුර දිස්ත්‍",
+      "en": "Anuradhapura",
+      "slug": "anuradhapura-lk71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK71",
+      "level": 2,
+      "name": {
+        "local": "අනුරාධපුර දිස්ත්‍",
+        "en": "Anuradhapura",
+        "slug": "anuradhapura-lk71"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 16
+  },
+  "zip_codes": [
+    "50144"
+  ],
+  "geo": {
+    "lat": "8.093",
+    "lon": "80.715"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK6172",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කුලියාපිටිය බටහිර",
+    "en": "Kuliyapitiya West",
+    "slug": "kuliyapitiya-west-lk6172"
+  },
+  "code": {
+    "id": "LK6172",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK61",
+    "level": 2,
+    "name": {
+      "local": "කුරුණෑගල දිස්ත්‍ර",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 68
+  },
+  "zip_codes": [
+    "60200"
+  ],
+  "geo": {
+    "lat": "7.477",
+    "lon": "80.06"
+  },
+  "metadata": {},
+  "source": {}
+}

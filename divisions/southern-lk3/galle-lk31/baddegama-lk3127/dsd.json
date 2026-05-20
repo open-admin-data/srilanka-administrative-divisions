@@ -1,0 +1,58 @@
+{
+  "id": "LK3127",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "බද්දේගම",
+    "en": "Baddegama",
+    "slug": "baddegama-lk3127"
+  },
+  "code": {
+    "id": "LK3127",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK31",
+    "level": 2,
+    "name": {
+      "local": "ගාල්ල දිස්ත්‍රික්",
+      "en": "Galle",
+      "slug": "galle-lk31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 48
+  },
+  "zip_codes": [
+    "80200"
+  ],
+  "geo": {
+    "lat": "6.14",
+    "lon": "80.189"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,31 @@
+{
+  "id": "LK7",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "උතුරු මැද පළාත",
+    "en": "North Central",
+    "slug": "north-central-lk7"
+  },
+  "code": {
+    "id": "LK7",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "gnd": 989,
+    "dsd": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.281",
+    "lon": "80.485"
+  },
+  "metadata": {},
+  "source": {}
+}

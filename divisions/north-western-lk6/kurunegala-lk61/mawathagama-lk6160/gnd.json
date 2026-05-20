@@ -1,0 +1,4617 @@
+[
+  {
+    "id": "LK6160205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකාඩේ",
+      "en": "Akade",
+      "slug": "akade-lk6160205"
+    },
+    "code": {
+      "id": "LK6160205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.421",
+      "lon": "80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරම්පොල",
+      "en": "Arampola",
+      "slug": "arampola-lk6160110"
+    },
+    "code": {
+      "id": "LK6160110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.449",
+      "lon": "80.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරම්පොල වත්ත උතුර",
+      "en": "Arampola Watta North",
+      "slug": "arampola-watta-north-lk6160050"
+    },
+    "code": {
+      "id": "LK6160050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.469",
+      "lon": "80.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරම්පොල වත්ත දකුණ",
+      "en": "Arampola Watta South",
+      "slug": "arampola-watta-south-lk6160055"
+    },
+    "code": {
+      "id": "LK6160055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.463",
+      "lon": "80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බංඩාරගල",
+      "en": "Bandaragala",
+      "slug": "bandaragala-lk6160220"
+    },
+    "code": {
+      "id": "LK6160220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.416",
+      "lon": "80.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බරන්දන",
+      "en": "Barandana",
+      "slug": "barandana-lk6160010"
+    },
+    "code": {
+      "id": "LK6160010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.503",
+      "lon": "80.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝයගොඩ",
+      "en": "Boyagoda",
+      "slug": "boyagoda-lk6160315"
+    },
+    "code": {
+      "id": "LK6160315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.396",
+      "lon": "80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුලත්වත්ත",
+      "en": "Bulathwatta",
+      "slug": "bulathwatta-lk6160155"
+    },
+    "code": {
+      "id": "LK6160155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.438",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගොල්ල වත්ත උත",
+      "en": "Delgolla Watta North",
+      "slug": "delgolla-watta-north-lk6160115"
+    },
+    "code": {
+      "id": "LK6160115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60076"
+    ],
+    "geo": {
+      "lat": "7.451",
+      "lon": "80.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගොල්ල වත්ත දකු",
+      "en": "Delgolla Watta South",
+      "slug": "delgolla-watta-south-lk6160140"
+    },
+    "code": {
+      "id": "LK6160140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.444",
+      "lon": "80.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්පද්දන",
+      "en": "Delpaddana",
+      "slug": "delpaddana-lk6160235"
+    },
+    "code": {
+      "id": "LK6160235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.41",
+      "lon": "80.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුනුකේවත්ත",
+      "en": "Dunukewatta",
+      "slug": "dunukewatta-lk6160275"
+    },
+    "code": {
+      "id": "LK6160275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.393",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එල්ලාගොන්න",
+      "en": "Ellagonna",
+      "slug": "ellagonna-lk6160060"
+    },
+    "code": {
+      "id": "LK6160060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.46",
+      "lon": "80.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඊරිමින්න",
+      "en": "Eriminna",
+      "slug": "eriminna-lk6160335"
+    },
+    "code": {
+      "id": "LK6160335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.37",
+      "lon": "80.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටගහවෙල",
+      "en": "Etagahawela",
+      "slug": "etagahawela-lk6160020"
+    },
+    "code": {
+      "id": "LK6160020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.495",
+      "lon": "80.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලපිටමුල්ල",
+      "en": "Galapitamulla",
+      "slug": "galapitamulla-lk6160025"
+    },
+    "code": {
+      "id": "LK6160025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.497",
+      "lon": "80.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනාගල",
+      "en": "Gonagala",
+      "slug": "gonagala-lk6160270"
+    },
+    "code": {
+      "id": "LK6160270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60029"
+    ],
+    "geo": {
+      "lat": "7.4",
+      "lon": "80.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනාගල්දෙණිය",
+      "en": "Gonagaldeniya",
+      "slug": "gonagaldeniya-lk6160265"
+    },
+    "code": {
+      "id": "LK6160265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.414",
+      "lon": "80.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්වහල",
+      "en": "Halwahala",
+      "slug": "halwahala-lk6160355"
+    },
+    "code": {
+      "id": "LK6160355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "80.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනේපොල",
+      "en": "Henepola",
+      "slug": "henepola-lk6160100"
+    },
+    "code": {
+      "id": "LK6160100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.456",
+      "lon": "80.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙට්ටිපොල",
+      "en": "Hettipola",
+      "slug": "hettipola-lk6160310"
+    },
+    "code": {
+      "id": "LK6160310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.402",
+      "lon": "80.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිඳගොල්ල",
+      "en": "Hidagolla",
+      "slug": "hidagolla-lk6160030"
+    },
+    "code": {
+      "id": "LK6160030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.489",
+      "lon": "80.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ වැලිගේපොල",
+      "en": "Ihala Weligepola",
+      "slug": "ihala-weligepola-lk6160200"
+    },
+    "code": {
+      "id": "LK6160200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.425",
+      "lon": "80.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉලුක්වෙල උතුර",
+      "en": "Ilukewela North",
+      "slug": "ilukewela-north-lk6160130"
+    },
+    "code": {
+      "id": "LK6160130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.43",
+      "lon": "80.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉලුක්වෙල දකුණ",
+      "en": "Ilukewela South",
+      "slug": "ilukewela-south-lk6160195"
+    },
+    "code": {
+      "id": "LK6160195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.42",
+      "lon": "80.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහඳවැලිපොත",
+      "en": "Kahandawelipotha",
+      "slug": "kahandawelipotha-lk6160080"
+    },
+    "code": {
+      "id": "LK6160080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.474",
+      "lon": "80.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහපත්වල",
+      "en": "Kahapathwala",
+      "slug": "kahapathwala-lk6160305"
+    },
+    "code": {
+      "id": "LK6160305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.394",
+      "lon": "80.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහපත්වල උතුර",
+      "en": "Kahapathwala North",
+      "slug": "kahapathwala-north-lk6160295"
+    },
+    "code": {
+      "id": "LK6160295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.388",
+      "lon": "80.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුගමුව",
+      "en": "Kalugamuwa",
+      "slug": "kalugamuwa-lk6160280"
+    },
+    "code": {
+      "id": "LK6160280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙහේන",
+      "en": "Kandehena",
+      "slug": "kandehena-lk6160345"
+    },
+    "code": {
+      "id": "LK6160345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.378",
+      "lon": "80.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුබොඩ",
+      "en": "Kanduboda",
+      "slug": "kanduboda-lk6160075"
+    },
+    "code": {
+      "id": "LK6160075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.475",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුගම්පලගෙදර",
+      "en": "Katugampalagedara",
+      "slug": "katugampalagedara-lk6160290"
+    },
+    "code": {
+      "id": "LK6160290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "80.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගස්වල",
+      "en": "Kongaswala",
+      "slug": "kongaswala-lk6160005"
+    },
+    "code": {
+      "id": "LK6160005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60499"
+    ],
+    "geo": {
+      "lat": "7.507",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්සින්න",
+      "en": "Kossinna",
+      "slug": "kossinna-lk6160330"
+    },
+    "code": {
+      "id": "LK6160330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.371",
+      "lon": "80.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටිකාපොල",
+      "en": "Kotikapala",
+      "slug": "kotikapala-lk6160240"
+    },
+    "code": {
+      "id": "LK6160240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.418",
+      "lon": "80.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටිකාපොල ඉහළගම",
+      "en": "Kotikapola Ihalagama",
+      "slug": "kotikapola-ihalagama-lk6160245"
+    },
+    "code": {
+      "id": "LK6160245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.423",
+      "lon": "80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩව",
+      "en": "Madawa",
+      "slug": "madawa-lk6160070"
+    },
+    "code": {
+      "id": "LK6160070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.465",
+      "lon": "80.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලන්දෙණිය",
+      "en": "Malandeniya",
+      "slug": "malandeniya-lk6160300"
+    },
+    "code": {
+      "id": "LK6160300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.404",
+      "lon": "80.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරලන්ද",
+      "en": "Maralanda",
+      "slug": "maralanda-lk6160105"
+    },
+    "code": {
+      "id": "LK6160105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.447",
+      "lon": "80.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාස්වැව",
+      "en": "Maswewa",
+      "slug": "maswewa-lk6160085"
+    },
+    "code": {
+      "id": "LK6160085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.459",
+      "lon": "80.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතගම",
+      "en": "Mawathagama",
+      "slug": "mawathagama-lk6160135"
+    },
+    "code": {
+      "id": "LK6160135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.434",
+      "lon": "80.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතගම උතුර",
+      "en": "Mawathagama North",
+      "slug": "mawathagama-north-lk6160145"
+    },
+    "code": {
+      "id": "LK6160145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.438",
+      "lon": "80.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතගම දකුණ",
+      "en": "Mawathagama South",
+      "slug": "mawathagama-south-lk6160250"
+    },
+    "code": {
+      "id": "LK6160250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.424",
+      "lon": "80.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවතගම බටහිර",
+      "en": "Mawathagama West",
+      "slug": "mawathagama-west-lk6160185"
+    },
+    "code": {
+      "id": "LK6160185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.434",
+      "lon": "80.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද්දෙගම්ගොඩ",
+      "en": "Meddegamgoda",
+      "slug": "meddegamgoda-lk6160255"
+    },
+    "code": {
+      "id": "LK6160255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.414",
+      "lon": "80.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මී පල්ලේගම නැගෙනහි",
+      "en": "Mee/ Pallegama East",
+      "slug": "mee-pallegama-east-lk6160150"
+    },
+    "code": {
+      "id": "LK6160150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "80.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මී මැදගම්ගොඩ",
+      "en": "Mee/Medagamgoda",
+      "slug": "meemedagamgoda-lk6160175"
+    },
+    "code": {
+      "id": "LK6160175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.42",
+      "lon": "80.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මී පල්ලේගම බටහිර",
+      "en": "Mee/Pallegama West",
+      "slug": "meepallegama-west-lk6160170"
+    },
+    "code": {
+      "id": "LK6160170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.424",
+      "lon": "80.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මී උඩගම",
+      "en": "Mee/Udagama",
+      "slug": "meeudagama-lk6160260"
+    },
+    "code": {
+      "id": "LK6160260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.41",
+      "lon": "80.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වම්බුගම්ගොඩ",
+      "en": "Mee/Wambugamgoda",
+      "slug": "meewambugamgoda-lk6160180"
+    },
+    "code": {
+      "id": "LK6160180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.422",
+      "lon": "80.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැටිබොක්ක",
+      "en": "Metibokka",
+      "slug": "metibokka-lk6160325"
+    },
+    "code": {
+      "id": "LK6160325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20092"
+    ],
+    "geo": {
+      "lat": "7.396",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නව පොතුබෝව",
+      "en": "Nawa Pothubowa",
+      "slug": "nawa-pothubowa-lk6160120"
+    },
+    "code": {
+      "id": "LK6160120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60076"
+    ],
+    "geo": {
+      "lat": "7.459",
+      "lon": "80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරගහදෙණිය",
+      "en": "Paragahadeniya",
+      "slug": "paragahadeniya-lk6160230"
+    },
+    "code": {
+      "id": "LK6160230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.414",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලැස්ස ඉහළගම",
+      "en": "Pilessa Ihalagama",
+      "slug": "pilessa-ihalagama-lk6160090"
+    },
+    "code": {
+      "id": "LK6160090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.457",
+      "lon": "80.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලැස්ස පහළගම",
+      "en": "Pilessa Pahalagama",
+      "slug": "pilessa-pahalagama-lk6160095"
+    },
+    "code": {
+      "id": "LK6160095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.449",
+      "lon": "80.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොතුබෝව",
+      "en": "Pothubowa",
+      "slug": "pothubowa-lk6160065"
+    },
+    "code": {
+      "id": "LK6160065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.46",
+      "lon": "80.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්නැග්ගම",
+      "en": "Rathneggama",
+      "slug": "rathneggama-lk6160160"
+    },
+    "code": {
+      "id": "LK6160160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.443",
+      "lon": "80.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාමෝදාගම",
+      "en": "Samodagama",
+      "slug": "samodagama-lk6160190"
+    },
+    "code": {
+      "id": "LK6160190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "80.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහමුද්දන",
+      "en": "Singhapura",
+      "slug": "singhapura-lk6160225"
+    },
+    "code": {
+      "id": "LK6160225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.423",
+      "lon": "80.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තාරාපොත",
+      "en": "Tharapotha",
+      "slug": "tharapotha-lk6160040"
+    },
+    "code": {
+      "id": "LK6160040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.472",
+      "lon": "80.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ටිගොල",
+      "en": "Tigola",
+      "slug": "tigola-lk6160045"
+    },
+    "code": {
+      "id": "LK6160045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.47",
+      "lon": "80.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩ ඉඟුරුවත්ත",
+      "en": "Uda Iguruwatta",
+      "slug": "uda-iguruwatta-lk6160340"
+    },
+    "code": {
+      "id": "LK6160340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.373",
+      "lon": "80.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩකොට්ටමුල්ල",
+      "en": "Udakottamulla",
+      "slug": "udakottamulla-lk6160320"
+    },
+    "code": {
+      "id": "LK6160320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20092"
+    ],
+    "geo": {
+      "lat": "7.396",
+      "lon": "80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උදානගම",
+      "en": "Udanagama",
+      "slug": "udanagama-lk6160035"
+    },
+    "code": {
+      "id": "LK6160035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60034"
+    ],
+    "geo": {
+      "lat": "7.48",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්පාය",
+      "en": "Uggalpaya",
+      "slug": "uggalpaya-lk6160350"
+    },
+    "code": {
+      "id": "LK6160350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.363",
+      "lon": "80.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාඩියගොඩ",
+      "en": "Wadiyagoda",
+      "slug": "wadiyagoda-lk6160215"
+    },
+    "code": {
+      "id": "LK6160215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.41",
+      "lon": "80.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරද්දන",
+      "en": "Waraddana",
+      "slug": "waraddana-lk6160210"
+    },
+    "code": {
+      "id": "LK6160210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20092"
+    ],
+    "geo": {
+      "lat": "7.412",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටරැක",
+      "en": "Watareka",
+      "slug": "watareka-lk6160285"
+    },
+    "code": {
+      "id": "LK6160285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71105"
+    ],
+    "geo": {
+      "lat": "7.397",
+      "lon": "80.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිකුඹුර",
+      "en": "Welikumbura",
+      "slug": "welikumbura-lk6160125"
+    },
+    "code": {
+      "id": "LK6160125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.443",
+      "lon": "80.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවගෙදර",
+      "en": "Wewagedara",
+      "slug": "wewagedara-lk6160015"
+    },
+    "code": {
+      "id": "LK6160015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.491",
+      "lon": "80.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිවල",
+      "en": "Yatiwala",
+      "slug": "yatiwala-lk6160165"
+    },
+    "code": {
+      "id": "LK6160165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6160",
+      "level": 3,
+      "name": {
+        "local": "මාවතගම",
+        "en": "Mawathagama",
+        "slug": "mawathagama-lk6160"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6160",
+        "level": 3,
+        "name": {
+          "local": "මාවතගම",
+          "en": "Mawathagama",
+          "slug": "mawathagama-lk6160"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60016"
+    ],
+    "geo": {
+      "lat": "7.433",
+      "lon": "80.425"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

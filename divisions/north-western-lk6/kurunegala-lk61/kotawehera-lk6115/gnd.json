@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "LK6115045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්ගම",
+      "en": "Aluthgama",
+      "slug": "aluthgama-lk6115045"
+    },
+    "code": {
+      "id": "LK6115045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.867",
+      "lon": "80.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහැන්නෑගම",
+      "en": "Dehennegama",
+      "slug": "dehennegama-lk6115090"
+    },
+    "code": {
+      "id": "LK6115090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.856",
+      "lon": "80.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිගන්නෑව",
+      "en": "Digannewa",
+      "slug": "digannewa-lk6115025"
+    },
+    "code": {
+      "id": "LK6115025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.896",
+      "lon": "80.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිගන්නෑවත්ත",
+      "en": "Digannewatta",
+      "slug": "digannewatta-lk6115035"
+    },
+    "code": {
+      "id": "LK6115035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50210"
+    ],
+    "geo": {
+      "lat": "7.91",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවුල්ලෑපිටිය",
+      "en": "Divullepitiya",
+      "slug": "divullepitiya-lk6115050"
+    },
+    "code": {
+      "id": "LK6115050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.868",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්ගොල්ලේගම",
+      "en": "Dodamgollegama",
+      "slug": "dodamgollegama-lk6115150"
+    },
+    "code": {
+      "id": "LK6115150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60474"
+    ],
+    "geo": {
+      "lat": "7.811",
+      "lon": "80.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එළගම්මිල්ලව",
+      "en": "Elagammillawa",
+      "slug": "elagammillawa-lk6115065"
+    },
+    "code": {
+      "id": "LK6115065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.851",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්කඩවල",
+      "en": "Galkadawala",
+      "slug": "galkadawala-lk6115060"
+    },
+    "code": {
+      "id": "LK6115060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.878",
+      "lon": "80.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිරිල්ල",
+      "en": "Girilla",
+      "slug": "girilla-lk6115120"
+    },
+    "code": {
+      "id": "LK6115120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.825",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිදෝගම",
+      "en": "Hidogama",
+      "slug": "hidogama-lk6115125"
+    },
+    "code": {
+      "id": "LK6115125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.826",
+      "lon": "80.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුලව",
+      "en": "Hulawa",
+      "slug": "hulawa-lk6115155"
+    },
+    "code": {
+      "id": "LK6115155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.809",
+      "lon": "80.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ වීරදඩාන",
+      "en": "Ihala Weeradadana",
+      "slug": "ihala-weeradadana-lk6115095"
+    },
+    "code": {
+      "id": "LK6115095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.846",
+      "lon": "80.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉතෑව",
+      "en": "Ithewa",
+      "slug": "ithewa-lk6115145"
+    },
+    "code": {
+      "id": "LK6115145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60474"
+    ],
+    "geo": {
+      "lat": "7.806",
+      "lon": "80.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලේගම",
+      "en": "Kelegama",
+      "slug": "kelegama-lk6115030"
+    },
+    "code": {
+      "id": "LK6115030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.893",
+      "lon": "80.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටවෙහෙර",
+      "en": "Kotavehera",
+      "slug": "kotavehera-lk6115105"
+    },
+    "code": {
+      "id": "LK6115105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.816",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාමිතව",
+      "en": "Kuda Mithawa",
+      "slug": "kuda-mithawa-lk6115085"
+    },
+    "code": {
+      "id": "LK6115085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.84",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුදරවාලිය",
+      "en": "Kudarawaliya",
+      "slug": "kudarawaliya-lk6115075"
+    },
+    "code": {
+      "id": "LK6115075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.851",
+      "lon": "80.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුක්වැව",
+      "en": "Kumbukwewa",
+      "slug": "kumbukwewa-lk6115020"
+    },
+    "code": {
+      "id": "LK6115020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.897",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහකිරින්ද A",
+      "en": "Maha Kirinda A",
+      "slug": "maha-kirinda-a-lk6115110"
+    },
+    "code": {
+      "id": "LK6115110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.826",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහකිරින්ද B",
+      "en": "Maha Kirinda B",
+      "slug": "maha-kirinda-b-lk6115115"
+    },
+    "code": {
+      "id": "LK6115115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.818",
+      "lon": "80.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහමිතව",
+      "en": "Mahamithawa",
+      "slug": "mahamithawa-lk6115040"
+    },
+    "code": {
+      "id": "LK6115040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.86",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීවැල්ලෑව",
+      "en": "Meewellewa",
+      "slug": "meewellewa-lk6115055"
+    },
+    "code": {
+      "id": "LK6115055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.859",
+      "lon": "80.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොන්නෑකුලම",
+      "en": "Monnekulama",
+      "slug": "monnekulama-lk6115100"
+    },
+    "code": {
+      "id": "LK6115100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.824",
+      "lon": "80.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොල්ල",
+      "en": "Moragolla",
+      "slug": "moragolla-lk6115080"
+    },
+    "code": {
+      "id": "LK6115080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60495"
+    ],
+    "geo": {
+      "lat": "7.835",
+      "lon": "80.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාගල",
+      "en": "Nagala",
+      "slug": "nagala-lk6115140"
+    },
+    "code": {
+      "id": "LK6115140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.833",
+      "lon": "80.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාවාන",
+      "en": "Nawana",
+      "slug": "nawana-lk6115135"
+    },
+    "code": {
+      "id": "LK6115135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60484"
+    ],
+    "geo": {
+      "lat": "7.826",
+      "lon": "80.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාළුඋස්වැව",
+      "en": "Paalu Uswewa",
+      "slug": "paalu-uswewa-lk6115015"
+    },
+    "code": {
+      "id": "LK6115015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.889",
+      "lon": "80.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගොල්ල A",
+      "en": "Palugolla Track 10 A",
+      "slug": "palugolla-track-10-a-lk6115005"
+    },
+    "code": {
+      "id": "LK6115005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50212"
+    ],
+    "geo": {
+      "lat": "7.937",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගොල්ල B",
+      "en": "Palugolla Track 10 B",
+      "slug": "palugolla-track-10-b-lk6115010"
+    },
+    "code": {
+      "id": "LK6115010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50212"
+    ],
+    "geo": {
+      "lat": "7.93",
+      "lon": "80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිසෙතගම",
+      "en": "Sirisethagama",
+      "slug": "sirisethagama-lk6115130"
+    },
+    "code": {
+      "id": "LK6115130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.822",
+      "lon": "80.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යකඩපත",
+      "en": "Yakadapatha",
+      "slug": "yakadapatha-lk6115070"
+    },
+    "code": {
+      "id": "LK6115070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6115",
+      "level": 3,
+      "name": {
+        "local": "කොටවෙහෙර",
+        "en": "Kotawehera",
+        "slug": "kotawehera-lk6115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6115",
+        "level": 3,
+        "name": {
+          "local": "කොටවෙහෙර",
+          "en": "Kotawehera",
+          "slug": "kotawehera-lk6115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60479"
+    ],
+    "geo": {
+      "lat": "7.847",
+      "lon": "80.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

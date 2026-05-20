@@ -1,0 +1,2667 @@
+[
+  {
+    "id": "LK8118150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹතැන්න",
+      "en": "Ambathenna",
+      "slug": "ambathenna-lk8118150"
+    },
+    "code": {
+      "id": "LK8118150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90504"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "81.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹතැන්න බටහිර",
+      "en": "Ambathenna West",
+      "slug": "ambathenna-west-lk8118125"
+    },
+    "code": {
+      "id": "LK8118125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.931",
+      "lon": "81.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිබිලේගම නැගෙනහිර",
+      "en": "Bibilegama East",
+      "slug": "bibilegama-east-lk8118195"
+    },
+    "code": {
+      "id": "LK8118195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90502"
+    ],
+    "geo": {
+      "lat": "6.891",
+      "lon": "81.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බිබිලේගම බටහිර",
+      "en": "Bibilegama West",
+      "slug": "bibilegama-west-lk8118185"
+    },
+    "code": {
+      "id": "LK8118185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90502"
+    ],
+    "geo": {
+      "lat": "6.888",
+      "lon": "81.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹකොටේ",
+      "en": "Dambakote",
+      "slug": "dambakote-lk8118020"
+    },
+    "code": {
+      "id": "LK8118020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90052"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "81.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දඹේවෙල",
+      "en": "Dambewela",
+      "slug": "dambewela-lk8118205"
+    },
+    "code": {
+      "id": "LK8118205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90582"
+    ],
+    "geo": {
+      "lat": "6.912",
+      "lon": "81.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙමෝදර",
+      "en": "Demodara",
+      "slug": "demodara-lk8118005"
+    },
+    "code": {
+      "id": "LK8118005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90542"
+    ],
+    "geo": {
+      "lat": "7.059",
+      "lon": "81.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගැරඬිඇල්ල",
+      "en": "Gerandiella",
+      "slug": "gerandiella-lk8118045"
+    },
+    "code": {
+      "id": "LK8118045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90518"
+    ],
+    "geo": {
+      "lat": "6.999",
+      "lon": "81.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනගල නැගෙනහිර",
+      "en": "Gonagala East",
+      "slug": "gonagala-east-lk8118095"
+    },
+    "code": {
+      "id": "LK8118095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.93",
+      "lon": "81.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනගල බටහිර",
+      "en": "Gonagala West",
+      "slug": "gonagala-west-lk8118090"
+    },
+    "code": {
+      "id": "LK8118090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "81.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහටරුප්ප",
+      "en": "Kahataruppa",
+      "slug": "kahataruppa-lk8118015"
+    },
+    "code": {
+      "id": "LK8118015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90052"
+    ],
+    "geo": {
+      "lat": "7.024",
+      "lon": "81.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණහෙල",
+      "en": "Kanahela",
+      "slug": "kanahela-lk8118100"
+    },
+    "code": {
+      "id": "LK8118100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.928",
+      "lon": "81.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණවැරැල්ල",
+      "en": "Kanawerella",
+      "slug": "kanawerella-lk8118175"
+    },
+    "code": {
+      "id": "LK8118175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90580"
+    ],
+    "geo": {
+      "lat": "6.901",
+      "lon": "81.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණවැරැල්ල නැගෙනහි",
+      "en": "Kanawerella East",
+      "slug": "kanawerella-east-lk8118180"
+    },
+    "code": {
+      "id": "LK8118180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90580"
+    ],
+    "geo": {
+      "lat": "6.893",
+      "lon": "81.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණවැරැල්ල බටහිර",
+      "en": "Kanawerella West",
+      "slug": "kanawerella-west-lk8118170"
+    },
+    "code": {
+      "id": "LK8118170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90580"
+    ],
+    "geo": {
+      "lat": "6.913",
+      "lon": "81.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩුගලපතන",
+      "en": "Kudugala Pathana",
+      "slug": "kudugala-pathana-lk8118140"
+    },
+    "code": {
+      "id": "LK8118140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90512"
+    ],
+    "geo": {
+      "lat": "6.945",
+      "lon": "81.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩුගස්තලාව උතුර",
+      "en": "Madugasthalawa North",
+      "slug": "madugasthalawa-north-lk8118025"
+    },
+    "code": {
+      "id": "LK8118025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90535"
+    ],
+    "geo": {
+      "lat": "7.016",
+      "lon": "81.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩුගස්තලාව දකුණ",
+      "en": "Madugasthalawa South",
+      "slug": "madugasthalawa-south-lk8118040"
+    },
+    "code": {
+      "id": "LK8118040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90518"
+    ],
+    "geo": {
+      "lat": "6.985",
+      "lon": "81.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලිගාතැන්න",
+      "en": "Maligathenna",
+      "slug": "maligathenna-lk8118050"
+    },
+    "code": {
+      "id": "LK8118050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90518"
+    ],
+    "geo": {
+      "lat": "6.984",
+      "lon": "81.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාඋස්සාගොල්ල නැගෙ",
+      "en": "Maussagolla East",
+      "slug": "maussagolla-east-lk8118200"
+    },
+    "code": {
+      "id": "LK8118200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90502"
+    ],
+    "geo": {
+      "lat": "6.901",
+      "lon": "81.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාඋස්සාගොල්ල බටහි",
+      "en": "Maussagolla West",
+      "slug": "maussagolla-west-lk8118165"
+    },
+    "code": {
+      "id": "LK8118165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90582"
+    ],
+    "geo": {
+      "lat": "6.912",
+      "lon": "81.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදවෙලගම",
+      "en": "Medawelagama",
+      "slug": "medawelagama-lk8118055"
+    },
+    "code": {
+      "id": "LK8118055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90518"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "81.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීදුම්පිටිය",
+      "en": "Meedumpitiya",
+      "slug": "meedumpitiya-lk8118135"
+    },
+    "code": {
+      "id": "LK8118135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90518"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "81.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීරියබැද්ද",
+      "en": "Meeriyabedda",
+      "slug": "meeriyabedda-lk8118155"
+    },
+    "code": {
+      "id": "LK8118155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.922",
+      "lon": "81.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිකේබැද්ද",
+      "en": "Nikebedda",
+      "slug": "nikebedda-lk8118065"
+    },
+    "code": {
+      "id": "LK8118065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.97",
+      "lon": "81.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලාගොල්ල",
+      "en": "Palagolla",
+      "slug": "palagolla-lk8118085"
+    },
+    "code": {
+      "id": "LK8118085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "81.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලාවත්ත",
+      "en": "Palawatta",
+      "slug": "palawatta-lk8118010"
+    },
+    "code": {
+      "id": "LK8118010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90052"
+    ],
+    "geo": {
+      "lat": "7.047",
+      "lon": "81.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේගම",
+      "en": "Pallegama",
+      "slug": "pallegama-lk8118105"
+    },
+    "code": {
+      "id": "LK8118105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.944",
+      "lon": "81.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරමහන්කඩ",
+      "en": "Paramahankada",
+      "slug": "paramahankada-lk8118060"
+    },
+    "code": {
+      "id": "LK8118060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.961",
+      "lon": "81.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පස්සර නගරය නැගෙනහි",
+      "en": "Passara Town East",
+      "slug": "passara-town-east-lk8118120"
+    },
+    "code": {
+      "id": "LK8118120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "81.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පස්සර නගරය උතුර",
+      "en": "Passara Town North",
+      "slug": "passara-town-north-lk8118110"
+    },
+    "code": {
+      "id": "LK8118110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "81.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පස්සර නගරය දකුණ",
+      "en": "Passara Town South",
+      "slug": "passara-town-south-lk8118115"
+    },
+    "code": {
+      "id": "LK8118115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.933",
+      "lon": "81.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැල්ගහතැන්න",
+      "en": "Pelgahathenna",
+      "slug": "pelgahathenna-lk8118075"
+    },
+    "code": {
+      "id": "LK8118075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "81.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුහුල්වත්ත",
+      "en": "Puhulwatta",
+      "slug": "puhulwatta-lk8118160"
+    },
+    "code": {
+      "id": "LK8118160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90582"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "81.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුරොද",
+      "en": "Sapuroda",
+      "slug": "sapuroda-lk8118080"
+    },
+    "code": {
+      "id": "LK8118080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.955",
+      "lon": "81.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලගහගෙදර",
+      "en": "Thalagahagedara",
+      "slug": "thalagahagedara-lk8118030"
+    },
+    "code": {
+      "id": "LK8118030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90048"
+    ],
+    "geo": {
+      "lat": "7.006",
+      "lon": "81.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තැන්නුගේ",
+      "en": "Thennuge",
+      "slug": "thennuge-lk8118130"
+    },
+    "code": {
+      "id": "LK8118130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90500"
+    ],
+    "geo": {
+      "lat": "6.937",
+      "lon": "81.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොලබෝවත්ත",
+      "en": "Tholabowatta",
+      "slug": "tholabowatta-lk8118145"
+    },
+    "code": {
+      "id": "LK8118145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90512"
+    ],
+    "geo": {
+      "lat": "6.931",
+      "lon": "81.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම",
+      "en": "Udagama",
+      "slug": "udagama-lk8118070"
+    },
+    "code": {
+      "id": "LK8118070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.957",
+      "lon": "81.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ගොල්ල",
+      "en": "Welgolla",
+      "slug": "welgolla-lk8118035"
+    },
+    "code": {
+      "id": "LK8118035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90522"
+    ],
+    "geo": {
+      "lat": "6.985",
+      "lon": "81.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8118190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවකැලේ",
+      "en": "Wewekele",
+      "slug": "wewekele-lk8118190"
+    },
+    "code": {
+      "id": "LK8118190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8118",
+      "level": 3,
+      "name": {
+        "local": "පස්සර",
+        "en": "Passara",
+        "slug": "passara-lk8118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8118",
+        "level": 3,
+        "name": {
+          "local": "පස්සර",
+          "en": "Passara",
+          "slug": "passara-lk8118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90502"
+    ],
+    "geo": {
+      "lat": "6.885",
+      "lon": "81.137"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "id": "LK9233",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දැරණියගල",
+    "en": "Deraniyagala",
+    "slug": "deraniyagala-lk9233"
+  },
+  "code": {
+    "id": "LK9233",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK92",
+    "level": 2,
+    "name": {
+      "local": "කෑගල්ල දිස්ත්‍රික",
+      "en": "Kegalle",
+      "slug": "kegalle-lk92"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    },
+    {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 26
+  },
+  "zip_codes": [
+    "71403"
+  ],
+  "geo": {
+    "lat": "6.914",
+    "lon": "80.375"
+  },
+  "metadata": {},
+  "source": {}
+}

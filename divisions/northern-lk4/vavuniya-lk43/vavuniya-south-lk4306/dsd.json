@@ -1,0 +1,58 @@
+{
+  "id": "LK4306",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වවුනියාව දකුණ",
+    "en": "Vavuniya South",
+    "slug": "vavuniya-south-lk4306"
+  },
+  "code": {
+    "id": "LK4306",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK43",
+    "level": 2,
+    "name": {
+      "local": "වවුනියා දිස්ත්‍රි",
+      "en": "Vavuniya",
+      "slug": "vavuniya-lk43"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK43",
+      "level": 2,
+      "name": {
+        "local": "වවුනියා දිස්ත්‍රි",
+        "en": "Vavuniya",
+        "slug": "vavuniya-lk43"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 20
+  },
+  "zip_codes": [
+    "43000"
+  ],
+  "geo": {
+    "lat": "8.765",
+    "lon": "80.573"
+  },
+  "metadata": {},
+  "source": {}
+}

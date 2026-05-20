@@ -1,0 +1,50 @@
+{
+  "id": "LK21",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මහනුවර දිස්ත්‍රික",
+    "en": "Kandy",
+    "slug": "kandy-lk21"
+  },
+  "code": {
+    "id": "LK21",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK2",
+    "level": 1,
+    "name": {
+      "local": "මධ්‍යම පළාත",
+      "en": "Central",
+      "slug": "central-lk2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 20,
+    "gnd": 1187
+  },
+  "zip_codes": [
+    "20420"
+  ],
+  "geo": {
+    "lat": "7.215",
+    "lon": "80.641"
+  },
+  "metadata": {},
+  "source": {}
+}

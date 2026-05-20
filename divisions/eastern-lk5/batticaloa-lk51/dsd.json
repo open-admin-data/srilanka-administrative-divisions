@@ -1,0 +1,814 @@
+[
+  {
+    "id": "LK5115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "එරාවූර් පත්තු",
+      "en": "Eravur Pattu",
+      "slug": "eravur-pattu-lk5115"
+    },
+    "code": {
+      "id": "LK5115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "30354"
+    ],
+    "geo": {
+      "lat": "7.678",
+      "lon": "81.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "එරාවූර් නගර",
+      "en": "Eravur Town",
+      "slug": "eravur-town-lk5139"
+    },
+    "code": {
+      "id": "LK5139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 13
+    },
+    "zip_codes": [
+      "30300"
+    ],
+    "geo": {
+      "lat": "7.777",
+      "lon": "81.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කාත්තන්කුඩි",
+      "en": "Kattankudy",
+      "slug": "kattankudy-lk5124"
+    },
+    "code": {
+      "id": "LK5124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "30100"
+    ],
+    "geo": {
+      "lat": "7.684",
+      "lon": "81.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෝරළේ පත්තු",
+      "en": "Koralai Pattu",
+      "slug": "koralai-pattu-lk5109"
+    },
+    "code": {
+      "id": "LK5109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 16
+    },
+    "zip_codes": [
+      "30410"
+    ],
+    "geo": {
+      "lat": "7.908",
+      "lon": "81.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5104",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෝරලේපත්තු මධ්‍යම",
+      "en": "Koralai Pattu Central",
+      "slug": "koralai-pattu-central-lk5104"
+    },
+    "code": {
+      "id": "LK5104",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 14
+    },
+    "zip_codes": [
+      "30420"
+    ],
+    "geo": {
+      "lat": "7.934",
+      "lon": "81.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෝරළේ පත්තු උතුර",
+      "en": "Koralai Pattu North",
+      "slug": "koralai-pattu-north-lk5103"
+    },
+    "code": {
+      "id": "LK5103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 16
+    },
+    "zip_codes": [
+      "30450"
+    ],
+    "geo": {
+      "lat": "8.101",
+      "lon": "81.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5110",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෝරළේ පත්තු දකුණ",
+      "en": "Koralai Pattu South",
+      "slug": "koralai-pattu-south-lk5110"
+    },
+    "code": {
+      "id": "LK5110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 18
+    },
+    "zip_codes": [
+      "30424"
+    ],
+    "geo": {
+      "lat": "7.863",
+      "lon": "81.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෝරළේ පත්තු බටහිර",
+      "en": "Koralai Pattu West",
+      "slug": "koralai-pattu-west-lk5106"
+    },
+    "code": {
+      "id": "LK5106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 8
+    },
+    "zip_codes": [
+      "30426"
+    ],
+    "geo": {
+      "lat": "7.918",
+      "lon": "81.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාන්මුනේ උතුර",
+      "en": "Manmunai North",
+      "slug": "manmunai-north-lk5118"
+    },
+    "code": {
+      "id": "LK5118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "30000"
+    ],
+    "geo": {
+      "lat": "7.737",
+      "lon": "81.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාන්මුනේ පත්තු",
+      "en": "Manmunai Pattu",
+      "slug": "manmunai-pattu-lk5127"
+    },
+    "code": {
+      "id": "LK5127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "30158"
+    ],
+    "geo": {
+      "lat": "7.637",
+      "lon": "81.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාන්මුනේ දකුණ සහ එ",
+      "en": "Manmunai South & Eruvil Pattu",
+      "slug": "manmunai-south-eruvil-pattu-lk5136"
+    },
+    "code": {
+      "id": "LK5136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 47
+    },
+    "zip_codes": [
+      "30200"
+    ],
+    "geo": {
+      "lat": "7.516",
+      "lon": "81.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාන්මුනේ නිරිත",
+      "en": "Manmunai South West",
+      "slug": "manmunai-south-west-lk5130"
+    },
+    "code": {
+      "id": "LK5130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 25
+    },
+    "zip_codes": [
+      "30018"
+    ],
+    "geo": {
+      "lat": "7.578",
+      "lon": "81.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාන්මුනේ බටහිර",
+      "en": "Manmunai West",
+      "slug": "manmunai-west-lk5121"
+    },
+    "code": {
+      "id": "LK5121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 24
+    },
+    "zip_codes": [
+      "30400"
+    ],
+    "geo": {
+      "lat": "7.634",
+      "lon": "81.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පොරතිවු පත්තු",
+      "en": "Porativu Pattu",
+      "slug": "porativu-pattu-lk5133"
+    },
+    "code": {
+      "id": "LK5133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK51",
+        "level": 2,
+        "name": {
+          "local": "මඩකලපුව දිස්ත්‍රි",
+          "en": "Batticaloa",
+          "slug": "batticaloa-lk51"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "30204"
+    ],
+    "geo": {
+      "lat": "7.482",
+      "lon": "81.712"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

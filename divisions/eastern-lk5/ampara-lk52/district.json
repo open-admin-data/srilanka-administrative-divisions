@@ -1,0 +1,50 @@
+{
+  "id": "LK52",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "අම්පාර දිස්ත්‍රික",
+    "en": "Ampara",
+    "slug": "ampara-lk52"
+  },
+  "code": {
+    "id": "LK52",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK5",
+    "level": 1,
+    "name": {
+      "local": "නැගෙනහිර පළාත",
+      "en": "Eastern",
+      "slug": "eastern-lk5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 19,
+    "gnd": 503
+  },
+  "zip_codes": [
+    "32014"
+  ],
+  "geo": {
+    "lat": "7.125",
+    "lon": "81.686"
+  },
+  "metadata": {},
+  "source": {}
+}

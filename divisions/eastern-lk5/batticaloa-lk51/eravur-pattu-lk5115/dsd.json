@@ -1,0 +1,58 @@
+{
+  "id": "LK5115",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "එරාවූර් පත්තු",
+    "en": "Eravur Pattu",
+    "slug": "eravur-pattu-lk5115"
+  },
+  "code": {
+    "id": "LK5115",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK51",
+    "level": 2,
+    "name": {
+      "local": "මඩකලපුව දිස්ත්‍රි",
+      "en": "Batticaloa",
+      "slug": "batticaloa-lk51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK51",
+      "level": 2,
+      "name": {
+        "local": "මඩකලපුව දිස්ත්‍රි",
+        "en": "Batticaloa",
+        "slug": "batticaloa-lk51"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 47
+  },
+  "zip_codes": [
+    "30354"
+  ],
+  "geo": {
+    "lat": "7.678",
+    "lon": "81.457"
+  },
+  "metadata": {},
+  "source": {}
+}

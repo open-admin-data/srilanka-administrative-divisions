@@ -1,0 +1,58 @@
+{
+  "id": "LK1127",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "තිඹිරිගස්යාය",
+    "en": "Thimbirigasyaya",
+    "slug": "thimbirigasyaya-lk1127"
+  },
+  "code": {
+    "id": "LK1127",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK11",
+    "level": 2,
+    "name": {
+      "local": "කොළඹ දිස්ත්‍රික්ක",
+      "en": "Colombo",
+      "slug": "colombo-lk11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK11",
+      "level": 2,
+      "name": {
+        "local": "කොළඹ දිස්ත්‍රික්ක",
+        "en": "Colombo",
+        "slug": "colombo-lk11"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 20
+  },
+  "zip_codes": [
+    "00800"
+  ],
+  "geo": {
+    "lat": "6.903",
+    "lon": "79.867"
+  },
+  "metadata": {},
+  "source": {}
+}

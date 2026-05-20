@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "LK3236040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අක්කර පනහ",
+      "en": "Akkara Panaha",
+      "slug": "akkara-panaha-lk3236040"
+    },
+    "code": {
+      "id": "LK3236040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81034"
+    ],
+    "geo": {
+      "lat": "6.041",
+      "lon": "80.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තුඩාව",
+      "en": "Attudawa",
+      "slug": "attudawa-lk3236155"
+    },
+    "code": {
+      "id": "LK3236155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "6.005",
+      "lon": "80.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අත්තුඩාව බටහිර",
+      "en": "Attudawa West",
+      "slug": "attudawa-west-lk3236160"
+    },
+    "code": {
+      "id": "LK3236160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "6.001",
+      "lon": "80.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩත්තර 1",
+      "en": "Bandattara 1",
+      "slug": "bandattara-1-lk3236180"
+    },
+    "code": {
+      "id": "LK3236180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "5.985",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩත්තර 2",
+      "en": "Bandattara 2",
+      "slug": "bandattara-2-lk3236145"
+    },
+    "code": {
+      "id": "LK3236145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "5.996",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවිට 1",
+      "en": "Batuvita 1",
+      "slug": "batuvita-1-lk3236025"
+    },
+    "code": {
+      "id": "LK3236025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81180"
+    ],
+    "geo": {
+      "lat": "6.035",
+      "lon": "80.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටුවිට 2",
+      "en": "Batuvita 2",
+      "slug": "batuvita-2-lk3236030"
+    },
+    "code": {
+      "id": "LK3236030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81180"
+    ],
+    "geo": {
+      "lat": "6.031",
+      "lon": "80.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙමටහෙට්ටිගොඩ",
+      "en": "Dematahettigoda",
+      "slug": "dematahettigoda-lk3236200"
+    },
+    "code": {
+      "id": "LK3236200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "5.988",
+      "lon": "80.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එළඹතලාගොඩ",
+      "en": "Elambathalagoda",
+      "slug": "elambathalagoda-lk3236185"
+    },
+    "code": {
+      "id": "LK3236185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "5.987",
+      "lon": "80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්බඩ",
+      "en": "Galbada",
+      "slug": "galbada-lk3236135"
+    },
+    "code": {
+      "id": "LK3236135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81032"
+    ],
+    "geo": {
+      "lat": "6.001",
+      "lon": "80.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුදුව",
+      "en": "Kapudoowa",
+      "slug": "kapudoowa-lk3236115"
+    },
+    "code": {
+      "id": "LK3236115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.004",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කපුදුව නැගෙනහිර",
+      "en": "Kapudoowa East",
+      "slug": "kapudoowa-east-lk3236120"
+    },
+    "code": {
+      "id": "LK3236120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "6",
+      "lon": "80.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතලගම මධ්‍යම",
+      "en": "Kithalagama Central",
+      "slug": "kithalagama-central-lk3236085"
+    },
+    "code": {
+      "id": "LK3236085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.017",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතලගම නැගෙනහිර 1",
+      "en": "Kithalagama East 1",
+      "slug": "kithalagama-east-1-lk3236105"
+    },
+    "code": {
+      "id": "LK3236105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.007",
+      "lon": "80.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතලගම නැගෙනහිර 2",
+      "en": "Kithalagama East 2",
+      "slug": "kithalagama-east-2-lk3236075"
+    },
+    "code": {
+      "id": "LK3236075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතලගම නැගෙනහිර 3",
+      "en": "Kithalagama East 3",
+      "slug": "kithalagama-east-3-lk3236080"
+    },
+    "code": {
+      "id": "LK3236080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.017",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිතලගම බටහිර",
+      "en": "Kithalagama West",
+      "slug": "kithalagama-west-lk3236100"
+    },
+    "code": {
+      "id": "LK3236100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝමන්ගොඩ 1",
+      "en": "Komangoda 1",
+      "slug": "komangoda-1-lk3236060"
+    },
+    "code": {
+      "id": "LK3236060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.024",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝමන්ගොඩ 2",
+      "en": "Komangoda 2",
+      "slug": "komangoda-2-lk3236055"
+    },
+    "code": {
+      "id": "LK3236055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.018",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොට්ටවත්ත",
+      "en": "Kottawatta",
+      "slug": "kottawatta-lk3236050"
+    },
+    "code": {
+      "id": "LK3236050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81180"
+    ],
+    "geo": {
+      "lat": "6.017",
+      "lon": "80.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදඋයන්ගොඩ",
+      "en": "Medauyangoda",
+      "slug": "medauyangoda-lk3236035"
+    },
+    "code": {
+      "id": "LK3236035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81180"
+    ],
+    "geo": {
+      "lat": "6.03",
+      "lon": "80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාදුගල 1",
+      "en": "Nadugala 1",
+      "slug": "nadugala-1-lk3236175"
+    },
+    "code": {
+      "id": "LK3236175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "5.977",
+      "lon": "80.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාදුගල 2",
+      "en": "Nadugala 2",
+      "slug": "nadugala-2-lk3236170"
+    },
+    "code": {
+      "id": "LK3236170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "5.981",
+      "lon": "80.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නායිම්බල 1",
+      "en": "Naimbala 1",
+      "slug": "naimbala-1-lk3236110"
+    },
+    "code": {
+      "id": "LK3236110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.003",
+      "lon": "80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නායිම්බල 2",
+      "en": "Naimbala 2",
+      "slug": "naimbala-2-lk3236140"
+    },
+    "code": {
+      "id": "LK3236140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81038"
+    ],
+    "geo": {
+      "lat": "5.993",
+      "lon": "80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංගල",
+      "en": "Narangala",
+      "slug": "narangala-lk3236090"
+    },
+    "code": {
+      "id": "LK3236090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.03",
+      "lon": "80.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ විටියල මධ්‍යම",
+      "en": "Pahala Vitiyala Central",
+      "slug": "pahala-vitiyala-central-lk3236010"
+    },
+    "code": {
+      "id": "LK3236010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.028",
+      "lon": "80.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ විටියල නැගෙනහි",
+      "en": "Pahala Vitiyala East",
+      "slug": "pahala-vitiyala-east-lk3236015"
+    },
+    "code": {
+      "id": "LK3236015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.023",
+      "lon": "80.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ විටියල බටහිර",
+      "en": "Pahala Vitiyala West",
+      "slug": "pahala-vitiyala-west-lk3236005"
+    },
+    "code": {
+      "id": "LK3236005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.035",
+      "lon": "80.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාලටුව",
+      "en": "Palatuwa",
+      "slug": "palatuwa-lk3236190"
+    },
+    "code": {
+      "id": "LK3236190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "5.984",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොලතුගොඩ",
+      "en": "Polathugoda",
+      "slug": "polathugoda-lk3236020"
+    },
+    "code": {
+      "id": "LK3236020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.022",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිහගොඩ",
+      "en": "Thihagoda",
+      "slug": "thihagoda-lk3236070"
+    },
+    "code": {
+      "id": "LK3236070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.012",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිහගොඩ නැගෙනහිර",
+      "en": "Thihagoda East",
+      "slug": "thihagoda-east-lk3236065"
+    },
+    "code": {
+      "id": "LK3236065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.013",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුව නැගෙනහිර",
+      "en": "Uduwa East",
+      "slug": "uduwa-east-lk3236130"
+    },
+    "code": {
+      "id": "LK3236130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81032"
+    ],
+    "geo": {
+      "lat": "6.008",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුව බටහිර",
+      "en": "Uduwa West",
+      "slug": "uduwa-west-lk3236125"
+    },
+    "code": {
+      "id": "LK3236125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81280"
+    ],
+    "geo": {
+      "lat": "6.007",
+      "lon": "80.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උනැල්ල",
+      "en": "Unella",
+      "slug": "unella-lk3236195"
+    },
+    "code": {
+      "id": "LK3236195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81050"
+    ],
+    "geo": {
+      "lat": "5.987",
+      "lon": "80.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටගෙදර",
+      "en": "Watagedara",
+      "slug": "watagedara-lk3236165"
+    },
+    "code": {
+      "id": "LK3236165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "5.986",
+      "lon": "80.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටගෙදර නැගෙනහිර",
+      "en": "Watagedara East",
+      "slug": "watagedara-east-lk3236150"
+    },
+    "code": {
+      "id": "LK3236150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81092"
+    ],
+    "geo": {
+      "lat": "5.993",
+      "lon": "80.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්ලතොට",
+      "en": "Wellethota",
+      "slug": "wellethota-lk3236095"
+    },
+    "code": {
+      "id": "LK3236095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81017"
+    ],
+    "geo": {
+      "lat": "6.019",
+      "lon": "80.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3236045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටියන",
+      "en": "Yatiyana",
+      "slug": "yatiyana-lk3236045"
+    },
+    "code": {
+      "id": "LK3236045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3236",
+      "level": 3,
+      "name": {
+        "local": "තිහගොඩ",
+        "en": "Thihagoda",
+        "slug": "thihagoda-lk3236"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3236",
+        "level": 3,
+        "name": {
+          "local": "තිහගොඩ",
+          "en": "Thihagoda",
+          "slug": "thihagoda-lk3236"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81034"
+    ],
+    "geo": {
+      "lat": "6.032",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

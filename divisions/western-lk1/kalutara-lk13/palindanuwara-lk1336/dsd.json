@@ -1,0 +1,58 @@
+{
+  "id": "LK1336",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "පාලින්දනුවර",
+    "en": "Palindanuwara",
+    "slug": "palindanuwara-lk1336"
+  },
+  "code": {
+    "id": "LK1336",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK13",
+    "level": 2,
+    "name": {
+      "local": "කඵතර දිස්ත්‍රික්ක",
+      "en": "Kalutara",
+      "slug": "kalutara-lk13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 43
+  },
+  "zip_codes": [
+    "12234"
+  ],
+  "geo": {
+    "lat": "6.509",
+    "lon": "80.261"
+  },
+  "metadata": {},
+  "source": {}
+}

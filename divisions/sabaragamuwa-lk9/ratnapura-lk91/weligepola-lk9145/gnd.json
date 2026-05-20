@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "LK9145100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්මඩුව",
+      "en": "Ammaduwa",
+      "slug": "ammaduwa-lk9145100"
+    },
+    "code": {
+      "id": "LK9145100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.541",
+      "lon": "80.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බදුල්ලේගම",
+      "en": "Badullegama",
+      "slug": "badullegama-lk9145120"
+    },
+    "code": {
+      "id": "LK9145120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.526",
+      "lon": "80.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරගල",
+      "en": "Bambaragala",
+      "slug": "bambaragala-lk9145130"
+    },
+    "code": {
+      "id": "LK9145130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70106"
+    ],
+    "geo": {
+      "lat": "6.506",
+      "lon": "80.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙලිමාලියැද්ද",
+      "en": "Belimaliyadda",
+      "slug": "belimaliyadda-lk9145060"
+    },
+    "code": {
+      "id": "LK9145060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70112"
+    ],
+    "geo": {
+      "lat": "6.576",
+      "lon": "80.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝපිටිගොඩ",
+      "en": "Bopitigoda",
+      "slug": "bopitigoda-lk9145030"
+    },
+    "code": {
+      "id": "LK9145030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.586",
+      "lon": "80.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එලමල්පෙ",
+      "en": "Elamalpe",
+      "slug": "elamalpe-lk9145105"
+    },
+    "code": {
+      "id": "LK9145105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70160"
+    ],
+    "geo": {
+      "lat": "6.535",
+      "lon": "80.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ගොඩගම",
+      "en": "Galgodagama",
+      "slug": "galgodagama-lk9145020"
+    },
+    "code": {
+      "id": "LK9145020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70101"
+    ],
+    "geo": {
+      "lat": "6.596",
+      "lon": "80.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පාය",
+      "en": "Galpaya",
+      "slug": "galpaya-lk9145145"
+    },
+    "code": {
+      "id": "LK9145145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.496",
+      "lon": "80.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගංගොඩගම",
+      "en": "Gangodagama",
+      "slug": "gangodagama-lk9145035"
+    },
+    "code": {
+      "id": "LK9145035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.579",
+      "lon": "80.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳගිරිගොඩ",
+      "en": "Handagirigoda",
+      "slug": "handagirigoda-lk9145070"
+    },
+    "code": {
+      "id": "LK9145070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70106"
+    ],
+    "geo": {
+      "lat": "6.544",
+      "lon": "80.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඳගිරිය",
+      "en": "Handagiriya",
+      "slug": "handagiriya-lk9145065"
+    },
+    "code": {
+      "id": "LK9145065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70116"
+    ],
+    "geo": {
+      "lat": "6.563",
+      "lon": "80.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හටංගල",
+      "en": "Hatangala",
+      "slug": "hatangala-lk9145125"
+    },
+    "code": {
+      "id": "LK9145125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.533",
+      "lon": "80.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉළුක්කුඹුර",
+      "en": "Ilukkumbura",
+      "slug": "ilukkumbura-lk9145010"
+    },
+    "code": {
+      "id": "LK9145010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.597",
+      "lon": "80.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලටුවාකන්ද",
+      "en": "Kalatuwakanda",
+      "slug": "kalatuwakanda-lk9145115"
+    },
+    "code": {
+      "id": "LK9145115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.517",
+      "lon": "80.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝන්ගස්තැන්න",
+      "en": "Kongasthenna",
+      "slug": "kongasthenna-lk9145025"
+    },
+    "code": {
+      "id": "LK9145025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70101"
+    ],
+    "geo": {
+      "lat": "6.596",
+      "lon": "80.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කො‍ට්ටිඹුල්වල",
+      "en": "Kottimbulwala",
+      "slug": "kottimbulwala-lk9145085"
+    },
+    "code": {
+      "id": "LK9145085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.539",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩවලලන්ද",
+      "en": "Madawalalanda",
+      "slug": "madawalalanda-lk9145140"
+    },
+    "code": {
+      "id": "LK9145140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "82454"
+    ],
+    "geo": {
+      "lat": "6.499",
+      "lon": "80.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගංඔය",
+      "en": "Medaganoya",
+      "slug": "medaganoya-lk9145040"
+    },
+    "code": {
+      "id": "LK9145040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.564",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුත්තෙට්ටුපොල",
+      "en": "Muttettupola",
+      "slug": "muttettupola-lk9145150"
+    },
+    "code": {
+      "id": "LK9145150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.498",
+      "lon": "80.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පලුගහවෙල",
+      "en": "Palugahawela",
+      "slug": "palugahawela-lk9145075"
+    },
+    "code": {
+      "id": "LK9145075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.544",
+      "lon": "80.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාන",
+      "en": "Panana",
+      "slug": "panana-lk9145015"
+    },
+    "code": {
+      "id": "LK9145015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.587",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරගහමඩිත්ත",
+      "en": "Paragahamaditta",
+      "slug": "paragahamaditta-lk9145005"
+    },
+    "code": {
+      "id": "LK9145005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.597",
+      "lon": "80.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුස්‍සතොට",
+      "en": "Pussathota",
+      "slug": "pussathota-lk9145135"
+    },
+    "code": {
+      "id": "LK9145135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70105"
+    ],
+    "geo": {
+      "lat": "6.515",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රංවල",
+      "en": "Ranwala",
+      "slug": "ranwala-lk9145095"
+    },
+    "code": {
+      "id": "LK9145095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.551",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලගස්කන්ද",
+      "en": "Thalagaskanda",
+      "slug": "thalagaskanda-lk9145090"
+    },
+    "code": {
+      "id": "LK9145090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.547",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තැන්නහේන",
+      "en": "Thennahena",
+      "slug": "thennahena-lk9145110"
+    },
+    "code": {
+      "id": "LK9145110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.539",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගංගොඩ",
+      "en": "Udagangoda",
+      "slug": "udagangoda-lk9145055"
+    },
+    "code": {
+      "id": "LK9145055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.58",
+      "lon": "80.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩරංවල",
+      "en": "Udaranwala",
+      "slug": "udaranwala-lk9145045"
+    },
+    "code": {
+      "id": "LK9145045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70082"
+    ],
+    "geo": {
+      "lat": "6.559",
+      "lon": "80.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරාවල",
+      "en": "Urawala",
+      "slug": "urawala-lk9145080"
+    },
+    "code": {
+      "id": "LK9145080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.563",
+      "lon": "80.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9145050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිගෙපොල",
+      "en": "Weligepola",
+      "slug": "weligepola-lk9145050"
+    },
+    "code": {
+      "id": "LK9145050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9145",
+      "level": 3,
+      "name": {
+        "local": "වැලිගෙපොල",
+        "en": "Weligepola",
+        "slug": "weligepola-lk9145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK91",
+        "level": 2,
+        "name": {
+          "local": "රත්නපුර දිස්ත්‍රි",
+          "en": "Ratnapura",
+          "slug": "ratnapura-lk91"
+        }
+      },
+      {
+        "id": "LK9145",
+        "level": 3,
+        "name": {
+          "local": "වැලිගෙපොල",
+          "en": "Weligepola",
+          "slug": "weligepola-lk9145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70104"
+    ],
+    "geo": {
+      "lat": "6.568",
+      "lon": "80.708"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": "LK92",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "කෑගල්ල දිස්ත්‍රික",
+    "en": "Kegalle",
+    "slug": "kegalle-lk92"
+  },
+  "code": {
+    "id": "LK92",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK9",
+    "level": 1,
+    "name": {
+      "local": "සබරගමුව පළාත",
+      "en": "Sabaragamuwa",
+      "slug": "sabaragamuwa-lk9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK9",
+      "level": 1,
+      "name": {
+        "local": "සබරගමුව පළාත",
+        "en": "Sabaragamuwa",
+        "slug": "sabaragamuwa-lk9"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 11,
+    "gnd": 573
+  },
+  "zip_codes": [
+    "71204"
+  ],
+  "geo": {
+    "lat": "7.113",
+    "lon": "80.321"
+  },
+  "metadata": {},
+  "source": {}
+}

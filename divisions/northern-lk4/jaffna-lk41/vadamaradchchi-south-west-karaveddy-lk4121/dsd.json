@@ -1,0 +1,58 @@
+{
+  "id": "LK4121",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වඩමාරච්චි නිරිත (ක",
+    "en": "Vadamaradchchi South-West (Karaveddy)",
+    "slug": "vadamaradchchi-south-west-karaveddy-lk4121"
+  },
+  "code": {
+    "id": "LK4121",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK41",
+    "level": 2,
+    "name": {
+      "local": "යාපනය දිස්ත්‍රික්",
+      "en": "Jaffna",
+      "slug": "jaffna-lk41"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK41",
+      "level": 2,
+      "name": {
+        "local": "යාපනය දිස්ත්‍රික්",
+        "en": "Jaffna",
+        "slug": "jaffna-lk41"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 35
+  },
+  "zip_codes": [
+    "40000"
+  ],
+  "geo": {
+    "lat": "9.773",
+    "lon": "80.19"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "LK3109125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඟනකැටිය",
+      "en": "Anganaketiya",
+      "slug": "anganaketiya-lk3109125"
+    },
+    "code": {
+      "id": "LK3109125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.276",
+      "lon": "80.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඟුළුගල්ල",
+      "en": "Angulugalla",
+      "slug": "angulugalla-lk3109090"
+    },
+    "code": {
+      "id": "LK3109090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.301",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙලිගස්වේල්ල",
+      "en": "Beligaswella",
+      "slug": "beligaswella-lk3109060"
+    },
+    "code": {
+      "id": "LK3109060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.325",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරකන්ද",
+      "en": "Borakanda",
+      "slug": "borakanda-lk3109130"
+    },
+    "code": {
+      "id": "LK3109130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.274",
+      "lon": "80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දංගහවිල",
+      "en": "Dangahavila",
+      "slug": "dangahavila-lk3109160"
+    },
+    "code": {
+      "id": "LK3109160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.267",
+      "lon": "80.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවියගහවෙල",
+      "en": "Diviyagahawela",
+      "slug": "diviyagahawela-lk3109170"
+    },
+    "code": {
+      "id": "LK3109170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.26",
+      "lon": "80.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියපිටගල්ලෙන",
+      "en": "Diyapitagallana",
+      "slug": "diyapitagallana-lk3109085"
+    },
+    "code": {
+      "id": "LK3109085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.314",
+      "lon": "80.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩවෙල",
+      "en": "Egodawela",
+      "slug": "egodawela-lk3109165"
+    },
+    "code": {
+      "id": "LK3109165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.256",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගොඩඅත්ත",
+      "en": "Galagoda Atta",
+      "slug": "galagoda-atta-lk3109185"
+    },
+    "code": {
+      "id": "LK3109185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.254",
+      "lon": "80.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පොත්තාවල",
+      "en": "Galpottawala",
+      "slug": "galpottawala-lk3109015"
+    },
+    "code": {
+      "id": "LK3109015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.368",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්ගහවේල්ල",
+      "en": "Halgahawella",
+      "slug": "halgahawella-lk3109065"
+    },
+    "code": {
+      "id": "LK3109065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.332",
+      "lon": "80.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිපන්කන්ද",
+      "en": "Hipankanda",
+      "slug": "hipankanda-lk3109050"
+    },
+    "code": {
+      "id": "LK3109050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.329",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කිරිපේද්ද",
+      "en": "Ihala Kiripedda",
+      "slug": "ihala-kiripedda-lk3109190"
+    },
+    "code": {
+      "id": "LK3109190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80400"
+    ],
+    "geo": {
+      "lat": "6.266",
+      "lon": "80.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ජයබිම",
+      "en": "Jayabima",
+      "slug": "jayabima-lk3109200"
+    },
+    "code": {
+      "id": "LK3109200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.252",
+      "lon": "80.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුවලගොඩ",
+      "en": "Kaluwalagoda",
+      "slug": "kaluwalagoda-lk3109080"
+    },
+    "code": {
+      "id": "LK3109080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.316",
+      "lon": "80.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරන්දෙණිය උතුර",
+      "en": "Karandeniya North",
+      "slug": "karandeniya-north-lk3109140"
+    },
+    "code": {
+      "id": "LK3109140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.281",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරන්දෙණිය දකුණ",
+      "en": "Karandeniya South",
+      "slug": "karandeniya-south-lk3109155"
+    },
+    "code": {
+      "id": "LK3109155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.263",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිනුගේ",
+      "en": "Kirinuge",
+      "slug": "kirinuge-lk3109175"
+    },
+    "code": {
+      "id": "LK3109175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.258",
+      "lon": "80.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිපේද්ද",
+      "en": "Kiripedda",
+      "slug": "kiripedda-lk3109180"
+    },
+    "code": {
+      "id": "LK3109180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.263",
+      "lon": "80.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුගහහැතැක්ම",
+      "en": "Kurundugaha Hethekma",
+      "slug": "kurundugaha-hethekma-lk3109195"
+    },
+    "code": {
+      "id": "LK3109195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80400"
+    ],
+    "geo": {
+      "lat": "6.269",
+      "lon": "80.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේනගල්පළාත",
+      "en": "Lenagal Palatha",
+      "slug": "lenagal-palatha-lk3109070"
+    },
+    "code": {
+      "id": "LK3109070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.327",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබින්නගොඩ",
+      "en": "Mabingoda",
+      "slug": "mabingoda-lk3109045"
+    },
+    "code": {
+      "id": "LK3109045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.345",
+      "lon": "80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩකුඹුර",
+      "en": "Madakumbura",
+      "slug": "madakumbura-lk3109110"
+    },
+    "code": {
+      "id": "LK3109110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.285",
+      "lon": "80.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගල උතුර",
+      "en": "Magala North",
+      "slug": "magala-north-lk3109075"
+    },
+    "code": {
+      "id": "LK3109075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.319",
+      "lon": "80.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගල දකුණ",
+      "en": "Magala South",
+      "slug": "magala-south-lk3109095"
+    },
+    "code": {
+      "id": "LK3109095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.308",
+      "lon": "80.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහඒදණ්ඩ",
+      "en": "Mahaedanda",
+      "slug": "mahaedanda-lk3109135"
+    },
+    "code": {
+      "id": "LK3109135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.279",
+      "lon": "80.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගොඩ",
+      "en": "Mahagoda",
+      "slug": "mahagoda-lk3109150"
+    },
+    "code": {
+      "id": "LK3109150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80340"
+    ],
+    "geo": {
+      "lat": "6.258",
+      "lon": "80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මණ්ඩකන්ද",
+      "en": "Mandakanda",
+      "slug": "mandakanda-lk3109120"
+    },
+    "code": {
+      "id": "LK3109120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.296",
+      "lon": "80.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගස්පිටිය",
+      "en": "Meegaspitiya",
+      "slug": "meegaspitiya-lk3109020"
+    },
+    "code": {
+      "id": "LK3109020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.355",
+      "lon": "80.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැන්ඩෝරාවල",
+      "en": "Mendorawala",
+      "slug": "mendorawala-lk3109025"
+    },
+    "code": {
+      "id": "LK3109025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.356",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙහෙඹියකන්ද",
+      "en": "Pehembiyakanda",
+      "slug": "pehembiyakanda-lk3109100"
+    },
+    "code": {
+      "id": "LK3109100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.298",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්දෙනිගම",
+      "en": "Randenigama",
+      "slug": "randenigama-lk3109145"
+    },
+    "code": {
+      "id": "LK3109145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.273",
+      "lon": "80.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිපුර",
+      "en": "Siripura",
+      "slug": "siripura-lk3109055"
+    },
+    "code": {
+      "id": "LK3109055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.326",
+      "lon": "80.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්ගහවත්ත",
+      "en": "Thalgahawatta",
+      "slug": "thalgahawatta-lk3109115"
+    },
+    "code": {
+      "id": "LK3109115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80416"
+    ],
+    "geo": {
+      "lat": "6.29",
+      "lon": "80.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණගස්වෙල",
+      "en": "Unagaswela",
+      "slug": "unagaswela-lk3109105"
+    },
+    "code": {
+      "id": "LK3109105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80360"
+    ],
+    "geo": {
+      "lat": "6.29",
+      "lon": "80.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරගස්මංහන්දිය නැග",
+      "en": "Uragasmanhandiya East",
+      "slug": "uragasmanhandiya-east-lk3109040"
+    },
+    "code": {
+      "id": "LK3109040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.335",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරගස්මංහන්දිය උතු",
+      "en": "Uragasmanhandiya North",
+      "slug": "uragasmanhandiya-north-lk3109010"
+    },
+    "code": {
+      "id": "LK3109010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.358",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරගස්මංහන්දිය දකු",
+      "en": "Uragasmanhandiya South",
+      "slug": "uragasmanhandiya-south-lk3109030"
+    },
+    "code": {
+      "id": "LK3109030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.34",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල් ඉඟුරුකැටිය",
+      "en": "Walinguruketiya",
+      "slug": "walinguruketiya-lk3109005"
+    },
+    "code": {
+      "id": "LK3109005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.361",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටගල",
+      "en": "Yatagala",
+      "slug": "yatagala-lk3109035"
+    },
+    "code": {
+      "id": "LK3109035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3109",
+      "level": 3,
+      "name": {
+        "local": "කරන්දෙනිය",
+        "en": "Karandeniya",
+        "slug": "karandeniya-lk3109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      },
+      {
+        "id": "LK3109",
+        "level": 3,
+        "name": {
+          "local": "කරන්දෙනිය",
+          "en": "Karandeniya",
+          "slug": "karandeniya-lk3109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.34",
+      "lon": "80.089"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

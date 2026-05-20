@@ -1,0 +1,58 @@
+{
+  "id": "LK7218",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ඇලහැර",
+    "en": "Elahera",
+    "slug": "elahera-lk7218"
+  },
+  "code": {
+    "id": "LK7218",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK72",
+    "level": 2,
+    "name": {
+      "local": "පොළොන්නරුව දිස්ත්",
+      "en": "Polonnaruwa",
+      "slug": "polonnaruwa-lk72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK7",
+      "level": 1,
+      "name": {
+        "local": "උතුරු මැද පළාත",
+        "en": "North Central",
+        "slug": "north-central-lk7"
+      }
+    },
+    {
+      "id": "LK72",
+      "level": 2,
+      "name": {
+        "local": "පොළොන්නරුව දිස්ත්",
+        "en": "Polonnaruwa",
+        "slug": "polonnaruwa-lk72"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 28
+  },
+  "zip_codes": [
+    "51244"
+  ],
+  "geo": {
+    "lat": "7.829",
+    "lon": "80.854"
+  },
+  "metadata": {},
+  "source": {}
+}

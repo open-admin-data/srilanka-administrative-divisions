@@ -1,0 +1,58 @@
+{
+  "id": "LK1330",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මතුගම",
+    "en": "Matugama",
+    "slug": "matugama-lk1330"
+  },
+  "code": {
+    "id": "LK1330",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK13",
+    "level": 2,
+    "name": {
+      "local": "කඵතර දිස්ත්‍රික්ක",
+      "en": "Kalutara",
+      "slug": "kalutara-lk13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    },
+    {
+      "id": "LK13",
+      "level": 2,
+      "name": {
+        "local": "කඵතර දිස්ත්‍රික්ක",
+        "en": "Kalutara",
+        "slug": "kalutara-lk13"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 57
+  },
+  "zip_codes": [
+    "12106"
+  ],
+  "geo": {
+    "lat": "6.495",
+    "lon": "80.103"
+  },
+  "metadata": {},
+  "source": {}
+}

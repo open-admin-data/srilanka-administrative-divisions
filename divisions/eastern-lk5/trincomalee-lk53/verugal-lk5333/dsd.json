@@ -1,0 +1,58 @@
+{
+  "id": "LK5333",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වෙරුගල්",
+    "en": "Verugal",
+    "slug": "verugal-lk5333"
+  },
+  "code": {
+    "id": "LK5333",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK53",
+    "level": 2,
+    "name": {
+      "local": "ත්‍රිකුණාමළය දිස්",
+      "en": "Trincomalee",
+      "slug": "trincomalee-lk53"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK53",
+      "level": 2,
+      "name": {
+        "local": "ත්‍රිකුණාමළය දිස්",
+        "en": "Trincomalee",
+        "slug": "trincomalee-lk53"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 10
+  },
+  "zip_codes": [
+    "31250"
+  ],
+  "geo": {
+    "lat": "8.332",
+    "lon": "81.369"
+  },
+  "metadata": {},
+  "source": {}
+}

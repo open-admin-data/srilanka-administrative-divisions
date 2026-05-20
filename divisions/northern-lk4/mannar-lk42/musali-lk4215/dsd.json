@@ -1,0 +1,58 @@
+{
+  "id": "LK4215",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මූසාලේ",
+    "en": "Musali",
+    "slug": "musali-lk4215"
+  },
+  "code": {
+    "id": "LK4215",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK42",
+    "level": 2,
+    "name": {
+      "local": "මන්නාරම දිස්ත්‍රි",
+      "en": "Mannar",
+      "slug": "mannar-lk42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK42",
+      "level": 2,
+      "name": {
+        "local": "මන්නාරම දිස්ත්‍රි",
+        "en": "Mannar",
+        "slug": "mannar-lk42"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 20
+  },
+  "zip_codes": [
+    "41000"
+  ],
+  "geo": {
+    "lat": "8.666",
+    "lon": "79.998"
+  },
+  "metadata": {},
+  "source": {}
+}

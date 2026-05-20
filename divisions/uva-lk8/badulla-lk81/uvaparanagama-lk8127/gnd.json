@@ -1,0 +1,4422 @@
+[
+  {
+    "id": "LK8127100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලගොල්ල",
+      "en": "Alagolla",
+      "slug": "alagolla-lk8127100"
+    },
+    "code": {
+      "id": "LK8127100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.979",
+      "lon": "80.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹගස්දෝව",
+      "en": "Ambagasdowa",
+      "slug": "ambagasdowa-lk8127235"
+    },
+    "code": {
+      "id": "LK8127235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.929",
+      "lon": "80.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගල",
+      "en": "Balagala",
+      "slug": "balagala-lk8127300"
+    },
+    "code": {
+      "id": "LK8127300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90310"
+    ],
+    "geo": {
+      "lat": "6.93",
+      "lon": "80.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බඹරපාන",
+      "en": "Bambarapana",
+      "slug": "bambarapana-lk8127095"
+    },
+    "code": {
+      "id": "LK8127095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "6.979",
+      "lon": "80.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙරලියපොල",
+      "en": "Beraliyapola",
+      "slug": "beraliyapola-lk8127180"
+    },
+    "code": {
+      "id": "LK8127180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "80.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුස්දුල්ල",
+      "en": "Busdulla",
+      "slug": "busdulla-lk8127225"
+    },
+    "code": {
+      "id": "LK8127225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90310"
+    ],
+    "geo": {
+      "lat": "6.946",
+      "lon": "80.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දංගමුව",
+      "en": "Dangamuwa",
+      "slug": "dangamuwa-lk8127285"
+    },
+    "code": {
+      "id": "LK8127285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.918",
+      "lon": "80.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දරගල",
+      "en": "Daragala",
+      "slug": "daragala-lk8127340"
+    },
+    "code": {
+      "id": "LK8127340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.919",
+      "lon": "80.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිඹුලාන",
+      "en": "Dimbulana",
+      "slug": "dimbulana-lk8127045"
+    },
+    "code": {
+      "id": "LK8127045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "7.008",
+      "lon": "80.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩවුන්සයිඩ්",
+      "en": "Downside",
+      "slug": "downside-lk8127305"
+    },
+    "code": {
+      "id": "LK8127305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.923",
+      "lon": "80.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්ලෙලන්ද",
+      "en": "Ellanda",
+      "slug": "ellanda-lk8127030"
+    },
+    "code": {
+      "id": "LK8127030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90328"
+    ],
+    "geo": {
+      "lat": "7.015",
+      "lon": "80.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇත්කඳවක",
+      "en": "Ethkandawaka",
+      "slug": "ethkandawaka-lk8127170"
+    },
+    "code": {
+      "id": "LK8127170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.965",
+      "lon": "80.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහගම",
+      "en": "Galahagama",
+      "slug": "galahagama-lk8127265"
+    },
+    "code": {
+      "id": "LK8127265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.93",
+      "lon": "80.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පහ",
+      "en": "Gampaha",
+      "slug": "gampaha-lk8127055"
+    },
+    "code": {
+      "id": "LK8127055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "6.998",
+      "lon": "80.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හංගිලි ඇල්ල",
+      "en": "Hangiliella",
+      "slug": "hangiliella-lk8127325"
+    },
+    "code": {
+      "id": "LK8127325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "80.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හඟුන්නාව",
+      "en": "Hangunnawa",
+      "slug": "hangunnawa-lk8127140"
+    },
+    "code": {
+      "id": "LK8127140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "80.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හත්කිඳ",
+      "en": "Hathkinda",
+      "slug": "hathkinda-lk8127040"
+    },
+    "code": {
+      "id": "LK8127040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90326"
+    ],
+    "geo": {
+      "lat": "7.014",
+      "lon": "80.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඩමේගම",
+      "en": "Idamegama",
+      "slug": "idamegama-lk8127150"
+    },
+    "code": {
+      "id": "LK8127150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.947",
+      "lon": "80.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉලුක්වෙල",
+      "en": "Ilukwela",
+      "slug": "ilukwela-lk8127050"
+    },
+    "code": {
+      "id": "LK8127050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "7.008",
+      "lon": "80.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරගහඋල්පත",
+      "en": "Karagahaulpatha",
+      "slug": "karagahaulpatha-lk8127250"
+    },
+    "code": {
+      "id": "LK8127250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "80.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දගොල්ල",
+      "en": "Kendagolla",
+      "slug": "kendagolla-lk8127310"
+    },
+    "code": {
+      "id": "LK8127310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.934",
+      "lon": "80.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කර්කිල්ස්",
+      "en": "Kerklis",
+      "slug": "kerklis-lk8127065"
+    },
+    "code": {
+      "id": "LK8127065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "6.994",
+      "lon": "80.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටගොඩ",
+      "en": "Ketagoda",
+      "slug": "ketagoda-lk8127280"
+    },
+    "code": {
+      "id": "LK8127280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.925",
+      "lon": "80.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඳිගොඩ",
+      "en": "Kindigoda",
+      "slug": "kindigoda-lk8127035"
+    },
+    "code": {
+      "id": "LK8127035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90328"
+    ],
+    "geo": {
+      "lat": "7.018",
+      "lon": "80.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිවනාගම",
+      "en": "Kirawanagama",
+      "slug": "kirawanagama-lk8127175"
+    },
+    "code": {
+      "id": "LK8127175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.97",
+      "lon": "80.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොඩකුඹුර",
+      "en": "Kodakumbura",
+      "slug": "kodakumbura-lk8127115"
+    },
+    "code": {
+      "id": "LK8127115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90226"
+    ],
+    "geo": {
+      "lat": "6.964",
+      "lon": "80.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහිලේගම",
+      "en": "Kohilegama",
+      "slug": "kohilegama-lk8127025"
+    },
+    "code": {
+      "id": "LK8127025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22254"
+    ],
+    "geo": {
+      "lat": "7.024",
+      "lon": "80.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරඳිකුඹුර",
+      "en": "Koradekumbura",
+      "slug": "koradekumbura-lk8127120"
+    },
+    "code": {
+      "id": "LK8127120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90226"
+    ],
+    "geo": {
+      "lat": "6.964",
+      "lon": "80.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටවෙර පහළගම",
+      "en": "Kotawera Pahalagama",
+      "slug": "kotawera-pahalagama-lk8127335"
+    },
+    "code": {
+      "id": "LK8127335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90212"
+    ],
+    "geo": {
+      "lat": "6.913",
+      "lon": "80.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටවෙර උඩගම",
+      "en": "Kotawera Udagama",
+      "slug": "kotawera-udagama-lk8127330"
+    },
+    "code": {
+      "id": "LK8127330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.921",
+      "lon": "80.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමාරපට්ටිය",
+      "en": "Kumarapattiya",
+      "slug": "kumarapattiya-lk8127295"
+    },
+    "code": {
+      "id": "LK8127295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90310"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "80.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඳුගොල්ල",
+      "en": "Kurundugolla",
+      "slug": "kurundugolla-lk8127230"
+    },
+    "code": {
+      "id": "LK8127230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90310"
+    ],
+    "geo": {
+      "lat": "6.936",
+      "lon": "80.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලූණුවත්ත",
+      "en": "Lunuwatta",
+      "slug": "lunuwatta-lk8127215"
+    },
+    "code": {
+      "id": "LK8127215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.954",
+      "lon": "80.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලපොලගම",
+      "en": "Malapolagama",
+      "slug": "malapolagama-lk8127125"
+    },
+    "code": {
+      "id": "LK8127125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90226"
+    ],
+    "geo": {
+      "lat": "6.964",
+      "lon": "80.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වත්තේගම",
+      "en": "Malwattegama",
+      "slug": "malwattegama-lk8127070"
+    },
+    "code": {
+      "id": "LK8127070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90322"
+    ],
+    "geo": {
+      "lat": "6.994",
+      "lon": "80.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මස්පන්න",
+      "en": "Maspanna",
+      "slug": "maspanna-lk8127020"
+    },
+    "code": {
+      "id": "LK8127020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90328"
+    ],
+    "geo": {
+      "lat": "7.025",
+      "lon": "80.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගොඩගම",
+      "en": "Medagodagama",
+      "slug": "medagodagama-lk8127270"
+    },
+    "code": {
+      "id": "LK8127270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.93",
+      "lon": "80.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදවෙල",
+      "en": "Medawela",
+      "slug": "medawela-lk8127255"
+    },
+    "code": {
+      "id": "LK8127255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.929",
+      "lon": "80.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදිපොකුණ",
+      "en": "Medipokuna",
+      "slug": "medipokuna-lk8127075"
+    },
+    "code": {
+      "id": "LK8127075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90322"
+    ],
+    "geo": {
+      "lat": "6.998",
+      "lon": "80.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැටිවලලන්ද",
+      "en": "Metiwalalanda",
+      "slug": "metiwalalanda-lk8127205"
+    },
+    "code": {
+      "id": "LK8127205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.941",
+      "lon": "80.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදනාව",
+      "en": "Mudanawa",
+      "slug": "mudanawa-lk8127160"
+    },
+    "code": {
+      "id": "LK8127160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.961",
+      "lon": "80.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේවෙල",
+      "en": "Pallewela",
+      "slug": "pallewela-lk8127220"
+    },
+    "code": {
+      "id": "LK8127220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90310"
+    ],
+    "geo": {
+      "lat": "6.946",
+      "lon": "80.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාගොඩ",
+      "en": "Panagoda",
+      "slug": "panagoda-lk8127085"
+    },
+    "code": {
+      "id": "LK8127085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90322"
+    ],
+    "geo": {
+      "lat": "6.976",
+      "lon": "80.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නලගම",
+      "en": "Pannalagama",
+      "slug": "pannalagama-lk8127240"
+    },
+    "code": {
+      "id": "LK8127240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.929",
+      "lon": "80.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නලවෙල",
+      "en": "Pannalawela",
+      "slug": "pannalawela-lk8127185"
+    },
+    "code": {
+      "id": "LK8127185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "80.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණගම",
+      "en": "Paranagama",
+      "slug": "paranagama-lk8127155"
+    },
+    "code": {
+      "id": "LK8127155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.955",
+      "lon": "80.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේරවැල්ල",
+      "en": "Perawella",
+      "slug": "perawella-lk8127260"
+    },
+    "code": {
+      "id": "LK8127260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.944",
+      "lon": "80.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටියකුඹුර",
+      "en": "Pitiyakumbura",
+      "slug": "pitiyakumbura-lk8127090"
+    },
+    "code": {
+      "id": "LK8127090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "6.974",
+      "lon": "80.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රහුපොල",
+      "en": "Rahupola",
+      "slug": "rahupola-lk8127190"
+    },
+    "code": {
+      "id": "LK8127190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.963",
+      "lon": "80.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රන්හවඩිගම",
+      "en": "Ranhawadigama",
+      "slug": "ranhawadigama-lk8127145"
+    },
+    "code": {
+      "id": "LK8127145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.95",
+      "lon": "80.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රතඹ",
+      "en": "Rathamba",
+      "slug": "rathamba-lk8127290"
+    },
+    "code": {
+      "id": "LK8127290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90300"
+    ],
+    "geo": {
+      "lat": "6.921",
+      "lon": "80.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රිටිකුඹුර",
+      "en": "Ritikumbura",
+      "slug": "ritikumbura-lk8127010"
+    },
+    "code": {
+      "id": "LK8127010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22254"
+    ],
+    "geo": {
+      "lat": "7.036",
+      "lon": "80.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුගොල්ල",
+      "en": "Sapugolla",
+      "slug": "sapugolla-lk8127165"
+    },
+    "code": {
+      "id": "LK8127165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.957",
+      "lon": "80.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තවලම්පොල",
+      "en": "Thawalampola",
+      "slug": "thawalampola-lk8127110"
+    },
+    "code": {
+      "id": "LK8127110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90226"
+    ],
+    "geo": {
+      "lat": "6.965",
+      "lon": "80.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙල්හවඩිගම",
+      "en": "Thelhawadigama",
+      "slug": "thelhawadigama-lk8127275"
+    },
+    "code": {
+      "id": "LK8127275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90222"
+    ],
+    "geo": {
+      "lat": "6.922",
+      "lon": "80.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුප්පිටිය",
+      "en": "Thuppitiya",
+      "slug": "thuppitiya-lk8127080"
+    },
+    "code": {
+      "id": "LK8127080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90322"
+    ],
+    "geo": {
+      "lat": "6.987",
+      "lon": "80.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩපේරුව",
+      "en": "Udaperuwa",
+      "slug": "udaperuwa-lk8127195"
+    },
+    "code": {
+      "id": "LK8127195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.953",
+      "lon": "80.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුහාවර",
+      "en": "Uduhawara",
+      "slug": "uduhawara-lk8127135"
+    },
+    "code": {
+      "id": "LK8127135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.948",
+      "lon": "80.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උළුගල",
+      "en": "Ulugala",
+      "slug": "ulugala-lk8127320"
+    },
+    "code": {
+      "id": "LK8127320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.926",
+      "lon": "80.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උමාඇල",
+      "en": "Uma Ela",
+      "slug": "uma-ela-lk8127245"
+    },
+    "code": {
+      "id": "LK8127245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.937",
+      "lon": "80.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උණපාන",
+      "en": "Unapana",
+      "slug": "unapana-lk8127210"
+    },
+    "code": {
+      "id": "LK8127210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.944",
+      "lon": "80.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෝල්ඩ්මාර්",
+      "en": "Voldemar",
+      "slug": "voldemar-lk8127105"
+    },
+    "code": {
+      "id": "LK8127105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90184"
+    ],
+    "geo": {
+      "lat": "6.975",
+      "lon": "80.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙලමැදගම",
+      "en": "Welamedagama",
+      "slug": "welamedagama-lk8127130"
+    },
+    "code": {
+      "id": "LK8127130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90224"
+    ],
+    "geo": {
+      "lat": "6.952",
+      "lon": "80.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිඋල්ල",
+      "en": "Weliulla",
+      "slug": "weliulla-lk8127200"
+    },
+    "code": {
+      "id": "LK8127200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90302"
+    ],
+    "geo": {
+      "lat": "6.953",
+      "lon": "80.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑතලාව",
+      "en": "Wethalawa",
+      "slug": "wethalawa-lk8127015"
+    },
+    "code": {
+      "id": "LK8127015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90329"
+    ],
+    "geo": {
+      "lat": "7.033",
+      "lon": "80.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැවේගම",
+      "en": "Wewegama",
+      "slug": "wewegama-lk8127060"
+    },
+    "code": {
+      "id": "LK8127060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90324"
+    ],
+    "geo": {
+      "lat": "7.004",
+      "lon": "80.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහලඅරාව",
+      "en": "Yahala Arawa",
+      "slug": "yahala-arawa-lk8127315"
+    },
+    "code": {
+      "id": "LK8127315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90106"
+    ],
+    "geo": {
+      "lat": "6.934",
+      "lon": "80.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK8127005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාලගමුව",
+      "en": "Yalagamuwa",
+      "slug": "yalagamuwa-lk8127005"
+    },
+    "code": {
+      "id": "LK8127005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK8127",
+      "level": 3,
+      "name": {
+        "local": "ඌවපරණගම",
+        "en": "Uvaparanagama",
+        "slug": "uvaparanagama-lk8127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK8",
+        "level": 1,
+        "name": {
+          "local": "ඌව පළාත",
+          "en": "Uva",
+          "slug": "uva-lk8"
+        }
+      },
+      {
+        "id": "LK81",
+        "level": 2,
+        "name": {
+          "local": "බදුල්ල දිස්ත්‍රික",
+          "en": "Badulla",
+          "slug": "badulla-lk81"
+        }
+      },
+      {
+        "id": "LK8127",
+        "level": 3,
+        "name": {
+          "local": "ඌවපරණගම",
+          "en": "Uvaparanagama",
+          "slug": "uvaparanagama-lk8127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "90329"
+    ],
+    "geo": {
+      "lat": "7.048",
+      "lon": "80.952"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

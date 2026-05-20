@@ -1,0 +1,3382 @@
+[
+  {
+    "id": "LK2112255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අබසිංගම",
+      "en": "Abasingama",
+      "slug": "abasingama-lk2112255"
+    },
+    "code": {
+      "id": "LK2112255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "80.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්ගම",
+      "en": "Aluthgama",
+      "slug": "aluthgama-lk2112055"
+    },
+    "code": {
+      "id": "LK2112055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20816"
+    ],
+    "geo": {
+      "lat": "7.361",
+      "lon": "80.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹතැන්න",
+      "en": "Ambathenna",
+      "slug": "ambathenna-lk2112140"
+    },
+    "code": {
+      "id": "LK2112140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.351",
+      "lon": "80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලනගල",
+      "en": "Balanagala",
+      "slug": "balanagala-lk2112230"
+    },
+    "code": {
+      "id": "LK2112230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.332",
+      "lon": "80.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගහකුඹුර",
+      "en": "Bogahakumbura",
+      "slug": "bogahakumbura-lk2112030"
+    },
+    "code": {
+      "id": "LK2112030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.356",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දීගහවතුර",
+      "en": "Deegahawathura",
+      "slug": "deegahawathura-lk2112035"
+    },
+    "code": {
+      "id": "LK2112035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20822"
+    ],
+    "geo": {
+      "lat": "7.372",
+      "lon": "80.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරගමුව",
+      "en": "Doragamuwa",
+      "slug": "doragamuwa-lk2112025"
+    },
+    "code": {
+      "id": "LK2112025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20816"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩගම",
+      "en": "Egodagama",
+      "slug": "egodagama-lk2112155"
+    },
+    "code": {
+      "id": "LK2112155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.342",
+      "lon": "80.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඊරියගස්තැන්න",
+      "en": "Eriyagasthenna",
+      "slug": "eriyagasthenna-lk2112085"
+    },
+    "code": {
+      "id": "LK2112085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.344",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලදෙණිය",
+      "en": "Galadeniya",
+      "slug": "galadeniya-lk2112110"
+    },
+    "code": {
+      "id": "LK2112110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.348",
+      "lon": "80.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගාලේවත්ත",
+      "en": "Galewatta",
+      "slug": "galewatta-lk2112250"
+    },
+    "code": {
+      "id": "LK2112250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගිරාකඩුව",
+      "en": "Girakaduwa",
+      "slug": "girakaduwa-lk2112135"
+    },
+    "code": {
+      "id": "LK2112135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.358",
+      "lon": "80.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුනැම්බිල්",
+      "en": "Gunembill",
+      "slug": "gunembill-lk2112080"
+    },
+    "code": {
+      "id": "LK2112080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20810"
+    ],
+    "geo": {
+      "lat": "7.358",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුන්නෑපාන මඩිගේ",
+      "en": "Gunnepana Madige",
+      "slug": "gunnepana-madige-lk2112220"
+    },
+    "code": {
+      "id": "LK2112220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හමින්දගොඩ",
+      "en": "Hamindagoda",
+      "slug": "hamindagoda-lk2112260"
+    },
+    "code": {
+      "id": "LK2112260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.312",
+      "lon": "80.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ යටවර",
+      "en": "Ihala Yatawara",
+      "slug": "ihala-yatawara-lk2112015"
+    },
+    "code": {
+      "id": "LK2112015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.364",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහල්ල",
+      "en": "Kahalla",
+      "slug": "kahalla-lk2112240"
+    },
+    "code": {
+      "id": "LK2112240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුගලවත්ත",
+      "en": "Kalugalawatta",
+      "slug": "kalugalawatta-lk2112245"
+    },
+    "code": {
+      "id": "LK2112245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20800"
+    ],
+    "geo": {
+      "lat": "7.335",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දලියද්ද",
+      "en": "Kendaliyadda",
+      "slug": "kendaliyadda-lk2112130"
+    },
+    "code": {
+      "id": "LK2112130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.352",
+      "lon": "80.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැටකහල",
+      "en": "Ketakahala",
+      "slug": "ketakahala-lk2112195"
+    },
+    "code": {
+      "id": "LK2112195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලීමගහදෙණිය",
+      "en": "Leemagahadeniya",
+      "slug": "leemagahadeniya-lk2112210"
+    },
+    "code": {
+      "id": "LK2112210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩවල",
+      "en": "Madawala",
+      "slug": "madawala-lk2112185"
+    },
+    "code": {
+      "id": "LK2112185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "80.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩවල මඩිගේ",
+      "en": "Madawala Madige",
+      "slug": "madawala-madige-lk2112180"
+    },
+    "code": {
+      "id": "LK2112180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහකුඹුර",
+      "en": "Mahakumbura",
+      "slug": "mahakumbura-lk2112040"
+    },
+    "code": {
+      "id": "LK2112040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20822"
+    ],
+    "geo": {
+      "lat": "7.365",
+      "lon": "80.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මන්දණ්ඩාවල",
+      "en": "Mandandawela",
+      "slug": "mandandawela-lk2112045"
+    },
+    "code": {
+      "id": "LK2112045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.361",
+      "lon": "80.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගමවත්ත",
+      "en": "Meegamawatta",
+      "slug": "meegamawatta-lk2112175"
+    },
+    "code": {
+      "id": "LK2112175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.336",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගම්මන",
+      "en": "Meegammana",
+      "slug": "meegammana-lk2112100"
+    },
+    "code": {
+      "id": "LK2112100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගම්මන බටහිර",
+      "en": "Meegammana West",
+      "slug": "meegammana-west-lk2112105"
+    },
+    "code": {
+      "id": "LK2112105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.342",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෙගොඩගම",
+      "en": "Megodagama",
+      "slug": "megodagama-lk2112150"
+    },
+    "code": {
+      "id": "LK2112150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.341",
+      "lon": "80.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිල්ලංග",
+      "en": "Millanga",
+      "slug": "millanga-lk2112160"
+    },
+    "code": {
+      "id": "LK2112160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.344",
+      "lon": "80.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොලගොඩයාවත්ත",
+      "en": "Molagodayawatta",
+      "slug": "molagodayawatta-lk2112145"
+    },
+    "code": {
+      "id": "LK2112145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.342",
+      "lon": "80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මූණමලේ",
+      "en": "Moonamale",
+      "slug": "moonamale-lk2112125"
+    },
+    "code": {
+      "id": "LK2112125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.349",
+      "lon": "80.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාපාන",
+      "en": "Napana",
+      "slug": "napana-lk2112205"
+    },
+    "code": {
+      "id": "LK2112205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවයාලතැන්න",
+      "en": "Nawayalathenna",
+      "slug": "nawayalathenna-lk2112235"
+    },
+    "code": {
+      "id": "LK2112235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "80.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලෙතලවින්න",
+      "en": "Pallethalavinna",
+      "slug": "pallethalavinna-lk2112165"
+    },
+    "code": {
+      "id": "LK2112165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ පල්ලෙතලවින්න",
+      "en": "Pallethalavinna Ihala",
+      "slug": "pallethalavinna-ihala-lk2112120"
+    },
+    "code": {
+      "id": "LK2112120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.345",
+      "lon": "80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණගම",
+      "en": "Paranagama",
+      "slug": "paranagama-lk2112050"
+    },
+    "code": {
+      "id": "LK2112050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20136"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "80.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිහිල්ලදෙණිය",
+      "en": "Pihilladeniya",
+      "slug": "pihilladeniya-lk2112215"
+    },
+    "code": {
+      "id": "LK2112215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටියේගෙදර",
+      "en": "Pitiyegedara",
+      "slug": "pitiyegedara-lk2112090"
+    },
+    "code": {
+      "id": "LK2112090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.338",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගොල්ල",
+      "en": "Polgolla",
+      "slug": "polgolla-lk2112225"
+    },
+    "code": {
+      "id": "LK2112225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.329",
+      "lon": "80.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුවක්ගහදෙණිය",
+      "en": "Puwakgahadeniya",
+      "slug": "puwakgahadeniya-lk2112065"
+    },
+    "code": {
+      "id": "LK2112065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.358",
+      "lon": "80.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්කොටුව",
+      "en": "Thalkotuwa",
+      "slug": "thalkotuwa-lk2112200"
+    },
+    "code": {
+      "id": "LK2112200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "80.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩතලවින්න",
+      "en": "Udathalavinna",
+      "slug": "udathalavinna-lk2112115"
+    },
+    "code": {
+      "id": "LK2112115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.339",
+      "lon": "80.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩතලවින්න මඩිගේ",
+      "en": "Udathalavinna Madige",
+      "slug": "udathalavinna-madige-lk2112170"
+    },
+    "code": {
+      "id": "LK2112170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20802"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුරාවන",
+      "en": "Udurawana",
+      "slug": "udurawana-lk2112020"
+    },
+    "code": {
+      "id": "LK2112020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.363",
+      "lon": "80.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලල",
+      "en": "Walala",
+      "slug": "walala-lk2112190"
+    },
+    "code": {
+      "id": "LK2112190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.326",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පලදෙණිය",
+      "en": "Walpaladeniya",
+      "slug": "walpaladeniya-lk2112060"
+    },
+    "code": {
+      "id": "LK2112060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.351",
+      "lon": "80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගම",
+      "en": "Wattegama",
+      "slug": "wattegama-lk2112070"
+    },
+    "code": {
+      "id": "LK2112070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20810"
+    ],
+    "geo": {
+      "lat": "7.352",
+      "lon": "80.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තේගම උතුර",
+      "en": "Wattegama North",
+      "slug": "wattegama-north-lk2112075"
+    },
+    "code": {
+      "id": "LK2112075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20810"
+    ],
+    "geo": {
+      "lat": "7.353",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටවර",
+      "en": "Yatawara",
+      "slug": "yatawara-lk2112005"
+    },
+    "code": {
+      "id": "LK2112005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20816"
+    ],
+    "geo": {
+      "lat": "7.376",
+      "lon": "80.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටවර කන්දගම",
+      "en": "Yatawara Kandagama",
+      "slug": "yatawara-kandagama-lk2112010"
+    },
+    "code": {
+      "id": "LK2112010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20818"
+    ],
+    "geo": {
+      "lat": "7.376",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2112095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටිරාවන",
+      "en": "Yatirawana",
+      "slug": "yatirawana-lk2112095"
+    },
+    "code": {
+      "id": "LK2112095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2112",
+      "level": 3,
+      "name": {
+        "local": "පාතදුම්බර",
+        "en": "Pathadumbara",
+        "slug": "pathadumbara-lk2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2112",
+        "level": 3,
+        "name": {
+          "local": "පාතදුම්බර",
+          "en": "Pathadumbara",
+          "slug": "pathadumbara-lk2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.341",
+      "lon": "80.676"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

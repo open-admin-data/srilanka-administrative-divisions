@@ -1,0 +1,58 @@
+{
+  "id": "LK8212",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "සියඹලාණ්ඩුව",
+    "en": "Siyambalanduwa",
+    "slug": "siyambalanduwa-lk8212"
+  },
+  "code": {
+    "id": "LK8212",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK82",
+    "level": 2,
+    "name": {
+      "local": "මොණරාගල දිස්ත්‍රි",
+      "en": "Monaragala",
+      "slug": "monaragala-lk82"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    {
+      "id": "LK82",
+      "level": 2,
+      "name": {
+        "local": "මොණරාගල දිස්ත්‍රි",
+        "en": "Monaragala",
+        "slug": "monaragala-lk82"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 48
+  },
+  "zip_codes": [
+    "91030"
+  ],
+  "geo": {
+    "lat": "6.873",
+    "lon": "81.537"
+  },
+  "metadata": {},
+  "source": {}
+}

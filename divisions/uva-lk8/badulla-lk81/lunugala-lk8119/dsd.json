@@ -1,0 +1,58 @@
+{
+  "id": "LK8119",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ලුණුගල",
+    "en": "Lunugala",
+    "slug": "lunugala-lk8119"
+  },
+  "code": {
+    "id": "LK8119",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK81",
+    "level": 2,
+    "name": {
+      "local": "බදුල්ල දිස්ත්‍රික",
+      "en": "Badulla",
+      "slug": "badulla-lk81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 28
+  },
+  "zip_codes": [
+    "90530"
+  ],
+  "geo": {
+    "lat": "7.031",
+    "lon": "81.198"
+  },
+  "metadata": {},
+  "source": {}
+}

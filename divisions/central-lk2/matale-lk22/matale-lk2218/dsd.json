@@ -1,0 +1,58 @@
+{
+  "id": "LK2218",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාතලේ",
+    "en": "Matale",
+    "slug": "matale-lk2218"
+  },
+  "code": {
+    "id": "LK2218",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK22",
+    "level": 2,
+    "name": {
+      "local": "මාතලේ දිස්ත්‍රික්",
+      "en": "Matale",
+      "slug": "matale-lk22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK22",
+      "level": 2,
+      "name": {
+        "local": "මාතලේ දිස්ත්‍රික්",
+        "en": "Matale",
+        "slug": "matale-lk22"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 52
+  },
+  "zip_codes": [
+    "21062"
+  ],
+  "geo": {
+    "lat": "7.544",
+    "lon": "80.625"
+  },
+  "metadata": {},
+  "source": {}
+}

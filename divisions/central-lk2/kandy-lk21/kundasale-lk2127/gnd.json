@@ -1,0 +1,5202 @@
+[
+  {
+    "id": "LK2127255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අහස්පොකුණ උතුර",
+      "en": "Ahaspokuna North",
+      "slug": "ahaspokuna-north-lk2127255"
+    },
+    "code": {
+      "id": "LK2127255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අහස්පොකුණ දකුණ",
+      "en": "Ahaspokuna South",
+      "slug": "ahaspokuna-south-lk2127280"
+    },
+    "code": {
+      "id": "LK2127280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.3",
+      "lon": "80.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලවතුගිරිගම",
+      "en": "Alawathugirigama",
+      "slug": "alawathugirigama-lk2127020"
+    },
+    "code": {
+      "id": "LK2127020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුත්පල්ලේකැලේ",
+      "en": "Aluth Pallekele",
+      "slug": "aluth-pallekele-lk2127390"
+    },
+    "code": {
+      "id": "LK2127390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.269",
+      "lon": "80.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹකොටේ වත්ත",
+      "en": "Ambakotayawatta",
+      "slug": "ambakotayawatta-lk2127400"
+    },
+    "code": {
+      "id": "LK2127400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.271",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගම උතුර",
+      "en": "Amunugama North",
+      "slug": "amunugama-north-lk2127140"
+    },
+    "code": {
+      "id": "LK2127140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "80.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගම දකුණ",
+      "en": "Amunugama South",
+      "slug": "amunugama-south-lk2127145"
+    },
+    "code": {
+      "id": "LK2127145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.31",
+      "lon": "80.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරංගල උතුර",
+      "en": "Arangala North",
+      "slug": "arangala-north-lk2127330"
+    },
+    "code": {
+      "id": "LK2127330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.292",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරංගල දකුණ",
+      "en": "Arangala South",
+      "slug": "arangala-south-lk2127340"
+    },
+    "code": {
+      "id": "LK2127340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20164"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්වලපිටිය",
+      "en": "Aswalapitiya",
+      "slug": "aswalapitiya-lk2127375"
+    },
+    "code": {
+      "id": "LK2127375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.288",
+      "lon": "80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගොල්ල නැගෙනහිර",
+      "en": "Balagolla East",
+      "slug": "balagolla-east-lk2127370"
+    },
+    "code": {
+      "id": "LK2127370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.275",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලගොල්ල බටහිර",
+      "en": "Balagolla West",
+      "slug": "balagolla-west-lk2127365"
+    },
+    "code": {
+      "id": "LK2127365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.286",
+      "lon": "80.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගස්කුඹුර",
+      "en": "Bogaskumbura",
+      "slug": "bogaskumbura-lk2127130"
+    },
+    "code": {
+      "id": "LK2127130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.31",
+      "lon": "80.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දම්බරාව",
+      "en": "Dambarawa",
+      "slug": "dambarawa-lk2127300"
+    },
+    "code": {
+      "id": "LK2127300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.298",
+      "lon": "80.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දීකිරිමඩවල",
+      "en": "Deekirimadawala",
+      "slug": "deekirimadawala-lk2127205"
+    },
+    "code": {
+      "id": "LK2127205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙගල්දොරුව",
+      "en": "Degaldoruwa",
+      "slug": "degaldoruwa-lk2127200"
+    },
+    "code": {
+      "id": "LK2127200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගස්ලන්ද",
+      "en": "Delgaslanda",
+      "slug": "delgaslanda-lk2127060"
+    },
+    "code": {
+      "id": "LK2127060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "80.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දැලිවලතැන්න",
+      "en": "Deliwalathenna",
+      "slug": "deliwalathenna-lk2127095"
+    },
+    "code": {
+      "id": "LK2127095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.318",
+      "lon": "80.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියබුබුල",
+      "en": "Diyabubula",
+      "slug": "diyabubula-lk2127380"
+    },
+    "code": {
+      "id": "LK2127380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඩම්ගොල්ල",
+      "en": "Dodamgolla",
+      "slug": "dodamgolla-lk2127225"
+    },
+    "code": {
+      "id": "LK2127225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.302",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුණුහප්පාව",
+      "en": "Dunuhappawa",
+      "slug": "dunuhappawa-lk2127005"
+    },
+    "code": {
+      "id": "LK2127005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.357",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගබඩාගම උතුර",
+      "en": "Gabadagama North",
+      "slug": "gabadagama-north-lk2127165"
+    },
+    "code": {
+      "id": "LK2127165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.329",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගබඩාගම දකුණ",
+      "en": "Gabadagama South",
+      "slug": "gabadagama-south-lk2127160"
+    },
+    "code": {
+      "id": "LK2127160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "80.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්අමුණ",
+      "en": "Galamuna",
+      "slug": "galamuna-lk2127245"
+    },
+    "code": {
+      "id": "LK2127245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.309",
+      "lon": "80.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලපිටඅඹේ",
+      "en": "Galapitaambe",
+      "slug": "galapitaambe-lk2127215"
+    },
+    "code": {
+      "id": "LK2127215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්මඩුව",
+      "en": "Galmaduwa",
+      "slug": "galmaduwa-lk2127345"
+    },
+    "code": {
+      "id": "LK2127345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20164"
+    ],
+    "geo": {
+      "lat": "7.285",
+      "lon": "80.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පිහිල්ල",
+      "en": "Galpihilla",
+      "slug": "galpihilla-lk2127025"
+    },
+    "code": {
+      "id": "LK2127025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.352",
+      "lon": "80.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනවල උතුර",
+      "en": "Gonawala North",
+      "slug": "gonawala-north-lk2127090"
+    },
+    "code": {
+      "id": "LK2127090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.314",
+      "lon": "80.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනාවල දකුණ",
+      "en": "Gonawala South",
+      "slug": "gonawala-south-lk2127260"
+    },
+    "code": {
+      "id": "LK2127260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.307",
+      "lon": "80.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හපුවල",
+      "en": "Hapuwala",
+      "slug": "hapuwala-lk2127210"
+    },
+    "code": {
+      "id": "LK2127210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.298",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හතමුණ",
+      "en": "Hathamuna",
+      "slug": "hathamuna-lk2127220"
+    },
+    "code": {
+      "id": "LK2127220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.301",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හීපිටිය",
+      "en": "Heepitiya",
+      "slug": "heepitiya-lk2127100"
+    },
+    "code": {
+      "id": "LK2127100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.317",
+      "lon": "80.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුරීකඩුව නැගෙනහිර",
+      "en": "Hurikaduwa East",
+      "slug": "hurikaduwa-east-lk2127235"
+    },
+    "code": {
+      "id": "LK2127235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුරීකඩුව මඩිගේ",
+      "en": "Hurikaduwa Madige",
+      "slug": "hurikaduwa-madige-lk2127240"
+    },
+    "code": {
+      "id": "LK2127240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.303",
+      "lon": "80.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුරීකඩුව උතුර",
+      "en": "Hurikaduwa North",
+      "slug": "hurikaduwa-north-lk2127120"
+    },
+    "code": {
+      "id": "LK2127120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.312",
+      "lon": "80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුරීකඩුව දකුණ",
+      "en": "Hurikaduwa South",
+      "slug": "hurikaduwa-south-lk2127230"
+    },
+    "code": {
+      "id": "LK2127230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.307",
+      "lon": "80.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හුරීකඩුව බටහිර",
+      "en": "Hurikaduwa West",
+      "slug": "hurikaduwa-west-lk2127125"
+    },
+    "code": {
+      "id": "LK2127125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ගෝනාගම",
+      "en": "Ihala Gonagama",
+      "slug": "ihala-gonagama-lk2127055"
+    },
+    "code": {
+      "id": "LK2127055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "80.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළවෙල",
+      "en": "Ihalawela",
+      "slug": "ihalawela-lk2127285"
+    },
+    "code": {
+      "id": "LK2127285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.299",
+      "lon": "80.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දේකුඹුර",
+      "en": "Kandekumbura",
+      "slug": "kandekumbura-lk2127015"
+    },
+    "code": {
+      "id": "LK2127015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "80.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරත්තමඩ",
+      "en": "Karattamada",
+      "slug": "karattamada-lk2127335"
+    },
+    "code": {
+      "id": "LK2127335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20166"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "80.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙන්ගල්ල",
+      "en": "Kengalla",
+      "slug": "kengalla-lk2127290"
+    },
+    "code": {
+      "id": "LK2127290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "80.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුක්කඳුර උතුර",
+      "en": "Kumbukkandura North",
+      "slug": "kumbukkandura-north-lk2127270"
+    },
+    "code": {
+      "id": "LK2127270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.304",
+      "lon": "80.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුක්කඳුර දකුණ",
+      "en": "Kumbukkandura South",
+      "slug": "kumbukkandura-south-lk2127265"
+    },
+    "code": {
+      "id": "LK2127265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.307",
+      "lon": "80.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුණ්ඩසාලේ උතුර",
+      "en": "Kundasale North",
+      "slug": "kundasale-north-lk2127355"
+    },
+    "code": {
+      "id": "LK2127355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20168"
+    ],
+    "geo": {
+      "lat": "7.276",
+      "lon": "80.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුණ්ඩසාලේ දකුණ",
+      "en": "Kundasale South",
+      "slug": "kundasale-south-lk2127360"
+    },
+    "code": {
+      "id": "LK2127360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20168"
+    ],
+    "geo": {
+      "lat": "7.28",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුඅඹේමුදුන",
+      "en": "Kuruambemuduna",
+      "slug": "kuruambemuduna-lk2127075"
+    },
+    "code": {
+      "id": "LK2127075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.333",
+      "lon": "80.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේවැල්ලගම",
+      "en": "Lewellagama",
+      "slug": "lewellagama-lk2127195"
+    },
+    "code": {
+      "id": "LK2127195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20166"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණුකැටියමඩිත්ත",
+      "en": "Lunuketiyamaditta",
+      "slug": "lunuketiyamaditta-lk2127065"
+    },
+    "code": {
+      "id": "LK2127065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "80.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහරතැන්න නැගෙනහිර",
+      "en": "Maharathenna East",
+      "slug": "maharathenna-east-lk2127110"
+    },
+    "code": {
+      "id": "LK2127110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "80.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහරතැන්න බටහිර",
+      "en": "Maharathenna West",
+      "slug": "maharathenna-west-lk2127045"
+    },
+    "code": {
+      "id": "LK2127045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත නැගෙනහිර",
+      "en": "Mahawatta East",
+      "slug": "mahawatta-east-lk2127310"
+    },
+    "code": {
+      "id": "LK2127310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.293",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත උතුර",
+      "en": "Mahawatta North",
+      "slug": "mahawatta-north-lk2127315"
+    },
+    "code": {
+      "id": "LK2127315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "80.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත දකුණ",
+      "en": "Mahawatta South",
+      "slug": "mahawatta-south-lk2127325"
+    },
+    "code": {
+      "id": "LK2127325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.293",
+      "lon": "80.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහවත්ත බටහිර",
+      "en": "Mahawatta West",
+      "slug": "mahawatta-west-lk2127320"
+    },
+    "code": {
+      "id": "LK2127320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.29",
+      "lon": "80.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මක්කානිගම",
+      "en": "Makkanigama",
+      "slug": "makkanigama-lk2127030"
+    },
+    "code": {
+      "id": "LK2127030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්පාන",
+      "en": "Malpana",
+      "slug": "malpana-lk2127250"
+    },
+    "code": {
+      "id": "LK2127250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.309",
+      "lon": "80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මලුවේගම",
+      "en": "Maluwegama",
+      "slug": "maluwegama-lk2127080"
+    },
+    "code": {
+      "id": "LK2127080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.324",
+      "lon": "80.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැණික්හින්න",
+      "en": "Menikhinna",
+      "slug": "menikhinna-lk2127115"
+    },
+    "code": {
+      "id": "LK2127115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20170"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරම්පනාව නැගෙනහි",
+      "en": "Naranpanawa East",
+      "slug": "naranpanawa-east-lk2127070"
+    },
+    "code": {
+      "id": "LK2127070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.341",
+      "lon": "80.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරම්පනාව බටහිර",
+      "en": "Naranpanawa West",
+      "slug": "naranpanawa-west-lk2127010"
+    },
+    "code": {
+      "id": "LK2127010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20176"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "80.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නත්තරම්පොත",
+      "en": "Nattarampotha",
+      "slug": "nattarampotha-lk2127350"
+    },
+    "code": {
+      "id": "LK2127350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20164"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "80.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිතුලේතැන්න",
+      "en": "Nithulethenna",
+      "slug": "nithulethenna-lk2127295"
+    },
+    "code": {
+      "id": "LK2127295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20186"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "80.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේගම",
+      "en": "Pallegama",
+      "slug": "pallegama-lk2127040"
+    },
+    "code": {
+      "id": "LK2127040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20120"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "80.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේගුන්නෑපාන උත",
+      "en": "Pallegunnepana North",
+      "slug": "pallegunnepana-north-lk2127175"
+    },
+    "code": {
+      "id": "LK2127175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.315",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේගුන්නෑපාන දක",
+      "en": "Pallegunnepana South",
+      "slug": "pallegunnepana-south-lk2127170"
+    },
+    "code": {
+      "id": "LK2127170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.319",
+      "lon": "80.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලවල උතුර",
+      "en": "Pilawala North",
+      "slug": "pilawala-north-lk2127135"
+    },
+    "code": {
+      "id": "LK2127135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.305",
+      "lon": "80.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිලවල දකුණ",
+      "en": "Pilawala South",
+      "slug": "pilawala-south-lk2127305"
+    },
+    "code": {
+      "id": "LK2127305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "80.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රජවැල්ල උතුර",
+      "en": "Rajawella North",
+      "slug": "rajawella-north-lk2127275"
+    },
+    "code": {
+      "id": "LK2127275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.293",
+      "lon": "80.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රජවැල්ල දකුණ",
+      "en": "Rajawella South",
+      "slug": "rajawella-south-lk2127385"
+    },
+    "code": {
+      "id": "LK2127385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.282",
+      "lon": "80.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිමල්වත්ත නැගෙන",
+      "en": "Sirimalwatta East",
+      "slug": "sirimalwatta-east-lk2127185"
+    },
+    "code": {
+      "id": "LK2127185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.306",
+      "lon": "80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිමල්වත්ත පල්ලේ",
+      "en": "Sirimalwatta Pallegama",
+      "slug": "sirimalwatta-pallegama-lk2127190"
+    },
+    "code": {
+      "id": "LK2127190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.302",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිමල්වත්ත බටහිර",
+      "en": "Sirimalwatta West",
+      "slug": "sirimalwatta-west-lk2127180"
+    },
+    "code": {
+      "id": "LK2127180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20000"
+    ],
+    "geo": {
+      "lat": "7.306",
+      "lon": "80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම උතුර",
+      "en": "Udagama North",
+      "slug": "udagama-north-lk2127050"
+    },
+    "code": {
+      "id": "LK2127050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.329",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගම දකුණ",
+      "en": "Udagama South",
+      "slug": "udagama-south-lk2127105"
+    },
+    "code": {
+      "id": "LK2127105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.325",
+      "lon": "80.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගුන්නෑපාන උතුර",
+      "en": "Udagunnepana North",
+      "slug": "udagunnepana-north-lk2127155"
+    },
+    "code": {
+      "id": "LK2127155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20250"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "80.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩගුන්නෑපාන දකුණ",
+      "en": "Udagunnepana South",
+      "slug": "udagunnepana-south-lk2127150"
+    },
+    "code": {
+      "id": "LK2127150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20194"
+    ],
+    "geo": {
+      "lat": "7.317",
+      "lon": "80.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාවින්න",
+      "en": "Wavinna",
+      "slug": "wavinna-lk2127035"
+    },
+    "code": {
+      "id": "LK2127035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20172"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑපතන",
+      "en": "Wepathana",
+      "slug": "wepathana-lk2127085"
+    },
+    "code": {
+      "id": "LK2127085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20184"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "80.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2127395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විජය ශ්‍රී ගම",
+      "en": "Wijaya Sri Gama",
+      "slug": "wijaya-sri-gama-lk2127395"
+    },
+    "code": {
+      "id": "LK2127395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2127",
+      "level": 3,
+      "name": {
+        "local": "කුන්ඩසාලේ",
+        "en": "Kundasale",
+        "slug": "kundasale-lk2127"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2127",
+        "level": 3,
+        "name": {
+          "local": "කුන්ඩසාලේ",
+          "en": "Kundasale",
+          "slug": "kundasale-lk2127"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20180"
+    ],
+    "geo": {
+      "lat": "7.269",
+      "lon": "80.742"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

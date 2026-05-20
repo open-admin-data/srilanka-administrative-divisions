@@ -1,0 +1,2927 @@
+[
+  {
+    "id": "LK1327085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අධිකාරීගොඩ",
+      "en": "Adhikarigoda",
+      "slug": "adhikarigoda-lk1327085"
+    },
+    "code": {
+      "id": "LK1327085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12005"
+    ],
+    "geo": {
+      "lat": "6.607",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොලොස්සගම",
+      "en": "Bolossagama",
+      "slug": "bolossagama-lk1327015"
+    },
+    "code": {
+      "id": "LK1327015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12009"
+    ],
+    "geo": {
+      "lat": "6.602",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල උතුර - මධ්",
+      "en": "Bombuwala North - Central",
+      "slug": "bombuwala-north-central-lk1327100"
+    },
+    "code": {
+      "id": "LK1327100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12016"
+    ],
+    "geo": {
+      "lat": "6.583",
+      "lon": "80.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල උතුර - නැග",
+      "en": "Bombuwala North - East",
+      "slug": "bombuwala-north-east-lk1327105"
+    },
+    "code": {
+      "id": "LK1327105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12016"
+    ],
+    "geo": {
+      "lat": "6.585",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල උතුර- බටහ",
+      "en": "Bombuwala North - West",
+      "slug": "bombuwala-north-west-lk1327095"
+    },
+    "code": {
+      "id": "LK1327095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12024"
+    ],
+    "geo": {
+      "lat": "6.579",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල දකුණ - මධ්",
+      "en": "Bombuwala South - Central",
+      "slug": "bombuwala-south-central-lk1327115"
+    },
+    "code": {
+      "id": "LK1327115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12024"
+    ],
+    "geo": {
+      "lat": "6.572",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල දකුණ-නැගෙ",
+      "en": "Bombuwala South - East",
+      "slug": "bombuwala-south-east-lk1327120"
+    },
+    "code": {
+      "id": "LK1327120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12024"
+    ],
+    "geo": {
+      "lat": "6.573",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝම්බුවල දකුණ - බටහ",
+      "en": "Bombuwala South - West",
+      "slug": "bombuwala-south-west-lk1327110"
+    },
+    "code": {
+      "id": "LK1327110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12024"
+    ],
+    "geo": {
+      "lat": "6.569",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර දොඩන්ගොඩ",
+      "en": "Dodangoda East",
+      "slug": "dodangoda-east-lk1327205"
+    },
+    "code": {
+      "id": "LK1327205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.536",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර දොඩන්ගොඩ",
+      "en": "Dodangoda East - Central",
+      "slug": "dodangoda-east-central-lk1327210"
+    },
+    "code": {
+      "id": "LK1327210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.533",
+      "lon": "80.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර දොඩන්ගොඩ",
+      "en": "Dodangoda East - North",
+      "slug": "dodangoda-east-north-lk1327160"
+    },
+    "code": {
+      "id": "LK1327160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.552",
+      "lon": "80.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැගෙනහිර දොඩන්ගොඩ",
+      "en": "Dodangoda East - South",
+      "slug": "dodangoda-east-south-lk1327190"
+    },
+    "code": {
+      "id": "LK1327190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.536",
+      "lon": "80.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර දොඩන්ගොඩ",
+      "en": "Dodangoda West",
+      "slug": "dodangoda-west-lk1327175"
+    },
+    "code": {
+      "id": "LK1327175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.557",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර දොඩන්ගොඩ මධ්",
+      "en": "Dodangoda West - Central",
+      "slug": "dodangoda-west-central-lk1327180"
+    },
+    "code": {
+      "id": "LK1327180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.551",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර දොඩන්ගොඩ උතු",
+      "en": "Dodangoda West - North",
+      "slug": "dodangoda-west-north-lk1327165"
+    },
+    "code": {
+      "id": "LK1327165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.561",
+      "lon": "80.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර දොඩන්ගොඩ වයඹ",
+      "en": "Dodangoda West - North West",
+      "slug": "dodangoda-west-north-west-lk1327170"
+    },
+    "code": {
+      "id": "LK1327170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.562",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටහිර දොඩන්ගොඩ දක",
+      "en": "Dodangoda West - South",
+      "slug": "dodangoda-west-south-lk1327185"
+    },
+    "code": {
+      "id": "LK1327185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.546",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇලදූව",
+      "en": "Eladoowa",
+      "slug": "eladoowa-lk1327220"
+    },
+    "code": {
+      "id": "LK1327220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12050"
+    ],
+    "geo": {
+      "lat": "6.505",
+      "lon": "80.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්පොත්තාවිල",
+      "en": "Galpottavila",
+      "slug": "galpottavila-lk1327225"
+    },
+    "code": {
+      "id": "LK1327225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12050"
+    ],
+    "geo": {
+      "lat": "6.493",
+      "lon": "80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගමගොඩ නැගෙනහිර",
+      "en": "Gamagoda East",
+      "slug": "gamagoda-east-lk1327065"
+    },
+    "code": {
+      "id": "LK1327065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12007"
+    ],
+    "geo": {
+      "lat": "6.625",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගමගොඩ බටහිර",
+      "en": "Gamagoda West",
+      "slug": "gamagoda-west-lk1327090"
+    },
+    "code": {
+      "id": "LK1327090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12016"
+    ],
+    "geo": {
+      "lat": "6.597",
+      "lon": "80.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ නෑබඩ",
+      "en": "Ihala Nebada",
+      "slug": "ihala-nebada-lk1327135"
+    },
+    "code": {
+      "id": "LK1327135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.578",
+      "lon": "80.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහොලාන උතුර",
+      "en": "Koholana North",
+      "slug": "koholana-north-lk1327005"
+    },
+    "code": {
+      "id": "LK1327005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12005"
+    ],
+    "geo": {
+      "lat": "6.615",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොහොලාන දකුණ",
+      "en": "Koholana South",
+      "slug": "koholana-south-lk1327080"
+    },
+    "code": {
+      "id": "LK1327080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12005"
+    ],
+    "geo": {
+      "lat": "6.617",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෑබඩ",
+      "en": "Nebada",
+      "slug": "nebada-lk1327040"
+    },
+    "code": {
+      "id": "LK1327040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.592",
+      "lon": "80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෑබඩ බටහිර",
+      "en": "Nebada West",
+      "slug": "nebada-west-lk1327045"
+    },
+    "code": {
+      "id": "LK1327045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.588",
+      "lon": "80.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෑහින්න",
+      "en": "Nehinna",
+      "slug": "nehinna-lk1327145"
+    },
+    "code": {
+      "id": "LK1327145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12104"
+    ],
+    "geo": {
+      "lat": "6.547",
+      "lon": "80.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ නෑබඩ",
+      "en": "Pahala Nebada",
+      "slug": "pahala-nebada-lk1327035"
+    },
+    "code": {
+      "id": "LK1327035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.6",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලපිටියාගොඩ",
+      "en": "Pelapitiyagoda",
+      "slug": "pelapitiyagoda-lk1327025"
+    },
+    "code": {
+      "id": "LK1327025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12322"
+    ],
+    "geo": {
+      "lat": "6.617",
+      "lon": "80.073"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලපිටියාගොඩ උතුර",
+      "en": "Pelapitiyagoda North",
+      "slug": "pelapitiyagoda-north-lk1327030"
+    },
+    "code": {
+      "id": "LK1327030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12320"
+    ],
+    "geo": {
+      "lat": "6.619",
+      "lon": "80.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූහාඹුගොඩ නැගෙනහි",
+      "en": "Puhambugoda East",
+      "slug": "puhambugoda-east-lk1327200"
+    },
+    "code": {
+      "id": "LK1327200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12104"
+    ],
+    "geo": {
+      "lat": "6.521",
+      "lon": "80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පූහාඹුගොඩ බටහිර",
+      "en": "Puhambugoda West",
+      "slug": "puhambugoda-west-lk1327215"
+    },
+    "code": {
+      "id": "LK1327215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12050"
+    ],
+    "geo": {
+      "lat": "6.519",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රෙමුණගොඩ උතුර",
+      "en": "Remunagoda North",
+      "slug": "remunagoda-north-lk1327020"
+    },
+    "code": {
+      "id": "LK1327020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12007"
+    ],
+    "geo": {
+      "lat": "6.615",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රෙමුණගොඩ දකුණ",
+      "en": "Remunagoda South",
+      "slug": "remunagoda-south-lk1327060"
+    },
+    "code": {
+      "id": "LK1327060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12025"
+    ],
+    "geo": {
+      "lat": "6.593",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සපුගහවත්ත",
+      "en": "Sapugahawatta",
+      "slug": "sapugahawatta-lk1327195"
+    },
+    "code": {
+      "id": "LK1327195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12104"
+    ],
+    "geo": {
+      "lat": "6.538",
+      "lon": "80.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සේරුපිට නැගෙනහිර",
+      "en": "Serupita East",
+      "slug": "serupita-east-lk1327070"
+    },
+    "code": {
+      "id": "LK1327070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12009"
+    ],
+    "geo": {
+      "lat": "6.619",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සේරුපිට බටහිර",
+      "en": "Serupita West",
+      "slug": "serupita-west-lk1327075"
+    },
+    "code": {
+      "id": "LK1327075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12009"
+    ],
+    "geo": {
+      "lat": "6.614",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙබුවන නැගෙනහිර",
+      "en": "Thebuwana East",
+      "slug": "thebuwana-east-lk1327050"
+    },
+    "code": {
+      "id": "LK1327050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12322"
+    ],
+    "geo": {
+      "lat": "6.599",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙබුවන බටහිර",
+      "en": "Thebuwana West",
+      "slug": "thebuwana-west-lk1327055"
+    },
+    "code": {
+      "id": "LK1327055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12025"
+    ],
+    "geo": {
+      "lat": "6.582",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඩුගල නැගෙනහිර",
+      "en": "Thudugala East",
+      "slug": "thudugala-east-lk1327125"
+    },
+    "code": {
+      "id": "LK1327125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12025"
+    ],
+    "geo": {
+      "lat": "6.57",
+      "lon": "80.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුඩුගල බටහිර",
+      "en": "Thudugala West",
+      "slug": "thudugala-west-lk1327155"
+    },
+    "code": {
+      "id": "LK1327155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12025"
+    ],
+    "geo": {
+      "lat": "6.569",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උක්වත්ත",
+      "en": "Ukwatta",
+      "slug": "ukwatta-lk1327010"
+    },
+    "code": {
+      "id": "LK1327010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12009"
+    ],
+    "geo": {
+      "lat": "6.624",
+      "lon": "79.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වඩුගම",
+      "en": "Wadugama",
+      "slug": "wadugama-lk1327150"
+    },
+    "code": {
+      "id": "LK1327150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12020"
+    ],
+    "geo": {
+      "lat": "6.553",
+      "lon": "80.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තහේන",
+      "en": "Wattahena",
+      "slug": "wattahena-lk1327140"
+    },
+    "code": {
+      "id": "LK1327140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.566",
+      "lon": "80.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1327130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙල්ලත",
+      "en": "Wellatha",
+      "slug": "wellatha-lk1327130"
+    },
+    "code": {
+      "id": "LK1327130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1327",
+      "level": 3,
+      "name": {
+        "local": "දොඩංගොඩ",
+        "en": "Dodangoda",
+        "slug": "dodangoda-lk1327"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1327",
+        "level": 3,
+        "name": {
+          "local": "දොඩංගොඩ",
+          "en": "Dodangoda",
+          "slug": "dodangoda-lk1327"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12030"
+    ],
+    "geo": {
+      "lat": "6.571",
+      "lon": "80.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

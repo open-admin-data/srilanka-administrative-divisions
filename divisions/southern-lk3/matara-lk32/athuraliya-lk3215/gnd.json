@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "LK3215135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අතුරලිය නැගෙනහිර",
+      "en": "Athuraliya East",
+      "slug": "athuraliya-east-lk3215135"
+    },
+    "code": {
+      "id": "LK3215135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.077",
+      "lon": "80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අතුරලිය බටහිර",
+      "en": "Athuraliya West",
+      "slug": "athuraliya-west-lk3215130"
+    },
+    "code": {
+      "id": "LK3215130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.069",
+      "lon": "80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලකාවල",
+      "en": "Balakawala",
+      "slug": "balakawala-lk3215120"
+    },
+    "code": {
+      "id": "LK3215120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81402"
+    ],
+    "geo": {
+      "lat": "6.09",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙමටපස්ස",
+      "en": "Dematapassa",
+      "slug": "dematapassa-lk3215020"
+    },
+    "code": {
+      "id": "LK3215020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81416"
+    ],
+    "geo": {
+      "lat": "6.151",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිවිතුර",
+      "en": "Divithura",
+      "slug": "divithura-lk3215025"
+    },
+    "code": {
+      "id": "LK3215025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81412"
+    ],
+    "geo": {
+      "lat": "6.159",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩපිටිය",
+      "en": "Godapitiya",
+      "slug": "godapitiya-lk3215070"
+    },
+    "code": {
+      "id": "LK3215070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81408"
+    ],
+    "geo": {
+      "lat": "6.123",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හවුපේ",
+      "en": "Hawpe",
+      "slug": "hawpe-lk3215035"
+    },
+    "code": {
+      "id": "LK3215035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80130"
+    ],
+    "geo": {
+      "lat": "6.133",
+      "lon": "80.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ අතුරලිය",
+      "en": "Ihala Athuraliya",
+      "slug": "ihala-athuraliya-lk3215115"
+    },
+    "code": {
+      "id": "LK3215115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.081",
+      "lon": "80.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කණහලාගම",
+      "en": "Kanahalagama",
+      "slug": "kanahalagama-lk3215065"
+    },
+    "code": {
+      "id": "LK3215065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81402"
+    ],
+    "geo": {
+      "lat": "6.114",
+      "lon": "80.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්වල",
+      "en": "Kehelwala",
+      "slug": "kehelwala-lk3215005"
+    },
+    "code": {
+      "id": "LK3215005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81416"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරගොඩ",
+      "en": "Maragoda",
+      "slug": "maragoda-lk3215075"
+    },
+    "code": {
+      "id": "LK3215075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81402"
+    ],
+    "geo": {
+      "lat": "6.112",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාඹුරුකන්ද",
+      "en": "Namburukanda",
+      "slug": "namburukanda-lk3215110"
+    },
+    "code": {
+      "id": "LK3215110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.086",
+      "lon": "80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ අතුරලිය",
+      "en": "Pahala Athuraliya",
+      "slug": "pahala-athuraliya-lk3215140"
+    },
+    "code": {
+      "id": "LK3215140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.065",
+      "lon": "80.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පානදුගම",
+      "en": "Panadugama",
+      "slug": "panadugama-lk3215080"
+    },
+    "code": {
+      "id": "LK3215080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81402"
+    ],
+    "geo": {
+      "lat": "6.111",
+      "lon": "80.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලහගම නැගෙනහිර",
+      "en": "Thalahagama East",
+      "slug": "thalahagama-east-lk3215050"
+    },
+    "code": {
+      "id": "LK3215050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81070"
+    ],
+    "geo": {
+      "lat": "6.13",
+      "lon": "80.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තලහගම බටහිර",
+      "en": "Thalahagama West",
+      "slug": "thalahagama-west-lk3215040"
+    },
+    "code": {
+      "id": "LK3215040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80130"
+    ],
+    "geo": {
+      "lat": "6.133",
+      "lon": "80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිබ්බොටුවාව",
+      "en": "Thibbotuwawa",
+      "slug": "thibbotuwawa-lk3215125"
+    },
+    "code": {
+      "id": "LK3215125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81400"
+    ],
+    "geo": {
+      "lat": "6.092",
+      "lon": "80.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිබ්බොටුවාව උතුර",
+      "en": "Thibbotuwawa North",
+      "slug": "thibbotuwawa-north-lk3215085"
+    },
+    "code": {
+      "id": "LK3215085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81402"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගස්හේන",
+      "en": "Uggashena",
+      "slug": "uggashena-lk3215055"
+    },
+    "code": {
+      "id": "LK3215055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.113",
+      "lon": "80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුමුත්ත",
+      "en": "Urumutta",
+      "slug": "urumutta-lk3215010"
+    },
+    "code": {
+      "id": "LK3215010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81414"
+    ],
+    "geo": {
+      "lat": "6.165",
+      "lon": "80.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුමුත්ත දකුණ",
+      "en": "Urumutta South",
+      "slug": "urumutta-south-lk3215015"
+    },
+    "code": {
+      "id": "LK3215015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81414"
+    ],
+    "geo": {
+      "lat": "6.15",
+      "lon": "80.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විල්පිට නැගෙනහිර 1",
+      "en": "Vilpita East 1",
+      "slug": "vilpita-east-1-lk3215095"
+    },
+    "code": {
+      "id": "LK3215095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.103",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විල්පිට නැගෙනහිර 11",
+      "en": "Vilpita East 11",
+      "slug": "vilpita-east-11-lk3215100"
+    },
+    "code": {
+      "id": "LK3215100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.089",
+      "lon": "80.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විල්පිට බටහිර",
+      "en": "Vilpita West",
+      "slug": "vilpita-west-lk3215060"
+    },
+    "code": {
+      "id": "LK3215060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.113",
+      "lon": "80.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලගෙපියද්ද",
+      "en": "Walagepiyadda",
+      "slug": "walagepiyadda-lk3215090"
+    },
+    "code": {
+      "id": "LK3215090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.098",
+      "lon": "80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිහේන",
+      "en": "Welihena",
+      "slug": "welihena-lk3215030"
+    },
+    "code": {
+      "id": "LK3215030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81412"
+    ],
+    "geo": {
+      "lat": "6.143",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේනගම",
+      "en": "Wenagama",
+      "slug": "wenagama-lk3215045"
+    },
+    "code": {
+      "id": "LK3215045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81414"
+    ],
+    "geo": {
+      "lat": "6.134",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3215105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යහමුල්ල",
+      "en": "Yahamulla",
+      "slug": "yahamulla-lk3215105"
+    },
+    "code": {
+      "id": "LK3215105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK3215",
+      "level": 3,
+      "name": {
+        "local": "අතුරලිය",
+        "en": "Athuraliya",
+        "slug": "athuraliya-lk3215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK32",
+        "level": 2,
+        "name": {
+          "local": "මාතර දිස්ත්‍රික්ක",
+          "en": "Matara",
+          "slug": "matara-lk32"
+        }
+      },
+      {
+        "id": "LK3215",
+        "level": 3,
+        "name": {
+          "local": "අතුරලිය",
+          "en": "Athuraliya",
+          "slug": "athuraliya-lk3215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "81404"
+    ],
+    "geo": {
+      "lat": "6.088",
+      "lon": "80.519"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

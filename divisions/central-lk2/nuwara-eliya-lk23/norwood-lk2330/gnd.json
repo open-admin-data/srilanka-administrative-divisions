@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "LK2330225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇනිෆිල්ඩ්",
+      "en": "Annfield",
+      "slug": "annfield-lk2330225"
+    },
+    "code": {
+      "id": "LK2330225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22050"
+    ],
+    "geo": {
+      "lat": "6.877",
+      "lon": "80.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕල්ටන්වත්ත",
+      "en": "Aulton Watta",
+      "slug": "aulton-watta-lk2330330"
+    },
+    "code": {
+      "id": "LK2330330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොගවන්තලාව",
+      "en": "Bagawanthalawa South",
+      "slug": "bagawanthalawa-south-lk2330325"
+    },
+    "code": {
+      "id": "LK2330325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.786",
+      "lon": "80.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොගවන",
+      "en": "Bogawana",
+      "slug": "bogawana-lk2330310"
+    },
+    "code": {
+      "id": "LK2330310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.789",
+      "lon": "80.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බ්‍රවුන්ලෝ",
+      "en": "Brownlow",
+      "slug": "brownlow-lk2330260"
+    },
+    "code": {
+      "id": "LK2330260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.84",
+      "lon": "80.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බ්‍රවුන්ස්වික්",
+      "en": "Brownswick",
+      "slug": "brownswick-lk2330280"
+    },
+    "code": {
+      "id": "LK2330280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.82",
+      "lon": "80.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්ඔය",
+      "en": "Dickoya",
+      "slug": "dickoya-lk2330220"
+    },
+    "code": {
+      "id": "LK2330220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22050"
+    ],
+    "geo": {
+      "lat": "6.87",
+      "lon": "80.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්ඔය",
+      "en": "Dickoya South",
+      "slug": "dickoya-south-lk2330230"
+    },
+    "code": {
+      "id": "LK2330230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22050"
+    ],
+    "geo": {
+      "lat": "6.882",
+      "lon": "80.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගවරවිල",
+      "en": "Gawarawila",
+      "slug": "gawarawila-lk2330285"
+    },
+    "code": {
+      "id": "LK2330285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22058"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "80.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැටන් නැගෙනහිර",
+      "en": "Hatton East",
+      "slug": "hatton-east-lk2330190"
+    },
+    "code": {
+      "id": "LK2330190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.888",
+      "lon": "80.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැටන් උතුර",
+      "en": "Hatton North",
+      "slug": "hatton-north-lk2330215"
+    },
+    "code": {
+      "id": "LK2330215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.899",
+      "lon": "80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැටන් දකුණ",
+      "en": "Hatton South",
+      "slug": "hatton-south-lk2330195"
+    },
+    "code": {
+      "id": "LK2330195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.894",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැටන් බටහිර",
+      "en": "Hatton West",
+      "slug": "hatton-west-lk2330210"
+    },
+    "code": {
+      "id": "LK2330210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.9",
+      "lon": "80.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉන්ජස්ටර්",
+      "en": "Injuster",
+      "slug": "injuster-lk2330235"
+    },
+    "code": {
+      "id": "LK2330235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22058"
+    ],
+    "geo": {
+      "lat": "6.849",
+      "lon": "80.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කර්කස්වර්ල්ඩ්",
+      "en": "Kirkoswald",
+      "slug": "kirkoswald-lk2330305"
+    },
+    "code": {
+      "id": "LK2330305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.823",
+      "lon": "80.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටියාගල",
+      "en": "Kotiyagala",
+      "slug": "kotiyagala-lk2330320"
+    },
+    "code": {
+      "id": "LK2330320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.788",
+      "lon": "80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලෙතන් (මිඩ්ෆෝඩ්)",
+      "en": "Lethant",
+      "slug": "lethant-lk2330180"
+    },
+    "code": {
+      "id": "LK2330180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.889",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලොයිනන්",
+      "en": "Loinon",
+      "slug": "loinon-lk2330315"
+    },
+    "code": {
+      "id": "LK2330315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.775",
+      "lon": "80.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහනෙලු",
+      "en": "Mahanelu",
+      "slug": "mahanelu-lk2330290"
+    },
+    "code": {
+      "id": "LK2330290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22058"
+    ],
+    "geo": {
+      "lat": "6.812",
+      "lon": "80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මස්කෙළිය",
+      "en": "Maskeliya",
+      "slug": "maskeliya-lk2330255"
+    },
+    "code": {
+      "id": "LK2330255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.831",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාවුස්සාකැලේ",
+      "en": "Maussakele",
+      "slug": "maussakele-lk2330175"
+    },
+    "code": {
+      "id": "LK2330175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.875",
+      "lon": "80.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරේ",
+      "en": "Mocha",
+      "slug": "mocha-lk2330275"
+    },
+    "code": {
+      "id": "LK2330275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70005"
+    ],
+    "geo": {
+      "lat": "6.797",
+      "lon": "80.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොකා",
+      "en": "Moray",
+      "slug": "moray-lk2330270"
+    },
+    "code": {
+      "id": "LK2330270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.792",
+      "lon": "80.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවවැලිගම",
+      "en": "Newvalleygama",
+      "slug": "newvalleygama-lk2330245"
+    },
+    "code": {
+      "id": "LK2330245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22058"
+    ],
+    "geo": {
+      "lat": "6.845",
+      "lon": "80.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෝර්වුඩ්",
+      "en": "Norwood",
+      "slug": "norwood-lk2330250"
+    },
+    "code": {
+      "id": "LK2330250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22058"
+    ],
+    "geo": {
+      "lat": "6.843",
+      "lon": "80.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්මූර්",
+      "en": "Panmur",
+      "slug": "panmur-lk2330200"
+    },
+    "code": {
+      "id": "LK2330200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.908",
+      "lon": "80.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොසැල්ල",
+      "en": "Rosella",
+      "slug": "rosella-lk2330165"
+    },
+    "code": {
+      "id": "LK2330165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22008"
+    ],
+    "geo": {
+      "lat": "6.928",
+      "lon": "80.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රුවන්පුර",
+      "en": "Ruwanpura",
+      "slug": "ruwanpura-lk2330205"
+    },
+    "code": {
+      "id": "LK2330205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22008"
+    ],
+    "geo": {
+      "lat": "6.924",
+      "lon": "80.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සීතගඟුල",
+      "en": "Seethagangula",
+      "slug": "seethagangula-lk2330265"
+    },
+    "code": {
+      "id": "LK2330265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22070"
+    ],
+    "geo": {
+      "lat": "6.835",
+      "lon": "80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සැනොන්",
+      "en": "Shanon",
+      "slug": "shanon-lk2330185"
+    },
+    "code": {
+      "id": "LK2330185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22000"
+    ],
+    "geo": {
+      "lat": "6.899",
+      "lon": "80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ස්ට්‍රෙත්ස්පෙ",
+      "en": "Strathspey",
+      "slug": "strathspey-lk2330335"
+    },
+    "code": {
+      "id": "LK2330335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70138"
+    ],
+    "geo": {
+      "lat": "6.777",
+      "lon": "80.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ටිලරි",
+      "en": "Tillary",
+      "slug": "tillary-lk2330300"
+    },
+    "code": {
+      "id": "LK2330300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.838",
+      "lon": "80.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙන්චර්",
+      "en": "Venture",
+      "slug": "venture-lk2330295"
+    },
+    "code": {
+      "id": "LK2330295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22060"
+    ],
+    "geo": {
+      "lat": "6.811",
+      "lon": "80.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වනරාජ",
+      "en": "Wanarajah",
+      "slug": "wanarajah-lk2330240"
+    },
+    "code": {
+      "id": "LK2330240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22050"
+    ],
+    "geo": {
+      "lat": "6.865",
+      "lon": "80.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2330170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිඔය",
+      "en": "Welioya",
+      "slug": "welioya-lk2330170"
+    },
+    "code": {
+      "id": "LK2330170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2330",
+      "level": 3,
+      "name": {
+        "local": "නෝර්වුඩ්",
+        "en": "Norwood",
+        "slug": "norwood-lk2330"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK23",
+        "level": 2,
+        "name": {
+          "local": "නුවරඑළිය දිස්ත්‍ර",
+          "en": "Nuwara Eliya",
+          "slug": "nuwara-eliya-lk23"
+        }
+      },
+      {
+        "id": "LK2330",
+        "level": 3,
+        "name": {
+          "local": "නෝර්වුඩ්",
+          "en": "Norwood",
+          "slug": "norwood-lk2330"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "22010"
+    ],
+    "geo": {
+      "lat": "6.94",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

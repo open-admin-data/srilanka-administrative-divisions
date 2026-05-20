@@ -1,0 +1,58 @@
+{
+  "id": "LK2148",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "දෙල්තොට",
+    "en": "Deltota",
+    "slug": "deltota-lk2148"
+  },
+  "code": {
+    "id": "LK2148",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK21",
+    "level": 2,
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 29
+  },
+  "zip_codes": [
+    "20430"
+  ],
+  "geo": {
+    "lat": "7.179",
+    "lon": "80.715"
+  },
+  "metadata": {},
+  "source": {}
+}

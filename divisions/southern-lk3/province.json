@@ -1,0 +1,31 @@
+{
+  "id": "LK3",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "දකුණු පළාත",
+    "en": "Southern",
+    "slug": "southern-lk3"
+  },
+  "code": {
+    "id": "LK3",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "gnd": 2121,
+    "dsd": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.249",
+    "lon": "80.461"
+  },
+  "metadata": {},
+  "source": {}
+}

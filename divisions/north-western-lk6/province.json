@@ -1,0 +1,31 @@
+{
+  "id": "LK6",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "වයඹ පළාත",
+    "en": "North Western",
+    "slug": "north-western-lk6"
+  },
+  "code": {
+    "id": "LK6",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "gnd": 2158,
+    "dsd": 46
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.913",
+    "lon": "80.107"
+  },
+  "metadata": {},
+  "source": {}
+}

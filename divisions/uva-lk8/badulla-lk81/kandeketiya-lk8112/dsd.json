@@ -1,0 +1,58 @@
+{
+  "id": "LK8112",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කන්දෙකැටිය",
+    "en": "Kandeketiya",
+    "slug": "kandeketiya-lk8112"
+  },
+  "code": {
+    "id": "LK8112",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK81",
+    "level": 2,
+    "name": {
+      "local": "බදුල්ල දිස්ත්‍රික",
+      "en": "Badulla",
+      "slug": "badulla-lk81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK8",
+      "level": 1,
+      "name": {
+        "local": "ඌව පළාත",
+        "en": "Uva",
+        "slug": "uva-lk8"
+      }
+    },
+    {
+      "id": "LK81",
+      "level": 2,
+      "name": {
+        "local": "බදුල්ල දිස්ත්‍රික",
+        "en": "Badulla",
+        "slug": "badulla-lk81"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 26
+  },
+  "zip_codes": [
+    "90020"
+  ],
+  "geo": {
+    "lat": "7.121",
+    "lon": "80.999"
+  },
+  "metadata": {},
+  "source": {}
+}

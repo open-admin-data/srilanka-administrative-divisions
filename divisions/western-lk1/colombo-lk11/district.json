@@ -1,0 +1,50 @@
+{
+  "id": "LK11",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "කොළඹ දිස්ත්‍රික්ක",
+    "en": "Colombo",
+    "slug": "colombo-lk11"
+  },
+  "code": {
+    "id": "LK11",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK1",
+    "level": 1,
+    "name": {
+      "local": "බස්නාහිර පළාත",
+      "en": "Western",
+      "slug": "western-lk1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK1",
+      "level": 1,
+      "name": {
+        "local": "බස්නාහිර පළාත",
+        "en": "Western",
+        "slug": "western-lk1"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 13,
+    "gnd": 557
+  },
+  "zip_codes": [
+    "10206"
+  ],
+  "geo": {
+    "lat": "6.848",
+    "lon": "80.029"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "LK9230105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අල්ගොඩ",
+      "en": "Algoda",
+      "slug": "algoda-lk9230105"
+    },
+    "code": {
+      "id": "LK9230105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71417"
+    ],
+    "geo": {
+      "lat": "6.944",
+      "lon": "80.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලම්පිටිය",
+      "en": "Ambalampitiya",
+      "slug": "ambalampitiya-lk9230175"
+    },
+    "code": {
+      "id": "LK9230175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70556"
+    ],
+    "geo": {
+      "lat": "6.873",
+      "lon": "80.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අටුළුගම",
+      "en": "Atulugama",
+      "slug": "atulugama-lk9230060"
+    },
+    "code": {
+      "id": "LK9230060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "80.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අටුළුගම්වෙල",
+      "en": "Atulugamwela",
+      "slug": "atulugamwela-lk9230055"
+    },
+    "code": {
+      "id": "LK9230055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.984",
+      "lon": "80.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටංගල",
+      "en": "Batangala",
+      "slug": "batangala-lk9230115"
+    },
+    "code": {
+      "id": "LK9230115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71417"
+    ],
+    "geo": {
+      "lat": "6.932",
+      "lon": "80.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝමළුව",
+      "en": "Bomaluwa",
+      "slug": "bomaluwa-lk9230145"
+    },
+    "code": {
+      "id": "LK9230145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70620"
+    ],
+    "geo": {
+      "lat": "6.929",
+      "lon": "80.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලංකඩ",
+      "en": "Boralankada",
+      "slug": "boralankada-lk9230035"
+    },
+    "code": {
+      "id": "LK9230035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71418"
+    ],
+    "geo": {
+      "lat": "6.98",
+      "lon": "80.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දයිගල",
+      "en": "Daigala",
+      "slug": "daigala-lk9230010"
+    },
+    "code": {
+      "id": "LK9230010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71300"
+    ],
+    "geo": {
+      "lat": "7.017",
+      "lon": "80.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙබෑගම",
+      "en": "Debegama",
+      "slug": "debegama-lk9230095"
+    },
+    "code": {
+      "id": "LK9230095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.981",
+      "lon": "80.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිඕවිට",
+      "en": "Dehiovita",
+      "slug": "dehiovita-lk9230050"
+    },
+    "code": {
+      "id": "LK9230050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.969",
+      "lon": "80.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දික්ඇල්ල",
+      "en": "Dikella",
+      "slug": "dikella-lk9230040"
+    },
+    "code": {
+      "id": "LK9230040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71401"
+    ],
+    "geo": {
+      "lat": "6.951",
+      "lon": "80.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එලවුල්ල",
+      "en": "Elavulla",
+      "slug": "elavulla-lk9230195"
+    },
+    "code": {
+      "id": "LK9230195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70062"
+    ],
+    "geo": {
+      "lat": "6.844",
+      "lon": "80.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එළුවාන",
+      "en": "Eluwana",
+      "slug": "eluwana-lk9230015"
+    },
+    "code": {
+      "id": "LK9230015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71300"
+    ],
+    "geo": {
+      "lat": "7.011",
+      "lon": "80.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇපලපිටිය",
+      "en": "Epalapitiya",
+      "slug": "epalapitiya-lk9230080"
+    },
+    "code": {
+      "id": "LK9230080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.984",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලබලනකන්ද",
+      "en": "Galabalana Kanda",
+      "slug": "galabalana-kanda-lk9230125"
+    },
+    "code": {
+      "id": "LK9230125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.953",
+      "lon": "80.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම්පල",
+      "en": "Godagampala",
+      "slug": "godagampala-lk9230170"
+    },
+    "code": {
+      "id": "LK9230170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70556"
+    ],
+    "geo": {
+      "lat": "6.89",
+      "lon": "80.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිගුරලකන්ද නැගෙනහ",
+      "en": "Hinguralakanda East",
+      "slug": "hinguralakanda-east-lk9230110"
+    },
+    "code": {
+      "id": "LK9230110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71417"
+    ],
+    "geo": {
+      "lat": "6.917",
+      "lon": "80.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිගුරලකන්ද බටහිර",
+      "en": "Hinguralakanda West",
+      "slug": "hinguralakanda-west-lk9230160"
+    },
+    "code": {
+      "id": "LK9230160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71417"
+    ],
+    "geo": {
+      "lat": "6.914",
+      "lon": "80.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ තල්දූව",
+      "en": "Ihala Thaldoowa",
+      "slug": "ihala-thaldoowa-lk9230090"
+    },
+    "code": {
+      "id": "LK9230090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.967",
+      "lon": "80.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඹුල්පිටිය",
+      "en": "Imbulpitiya",
+      "slug": "imbulpitiya-lk9230190"
+    },
+    "code": {
+      "id": "LK9230190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70062"
+    ],
+    "geo": {
+      "lat": "6.867",
+      "lon": "80.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහනාවිට",
+      "en": "Kahanavita",
+      "slug": "kahanavita-lk9230045"
+    },
+    "code": {
+      "id": "LK9230045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.966",
+      "lon": "80.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කනන්ගම",
+      "en": "Kanangama",
+      "slug": "kanangama-lk9230025"
+    },
+    "code": {
+      "id": "LK9230025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.995",
+      "lon": "80.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැලෑගම",
+      "en": "Kelegama",
+      "slug": "kelegama-lk9230065"
+    },
+    "code": {
+      "id": "LK9230065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "7.001",
+      "lon": "80.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුපැත්ත",
+      "en": "Kurupetta",
+      "slug": "kurupetta-lk9230005"
+    },
+    "code": {
+      "id": "LK9230005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71300"
+    ],
+    "geo": {
+      "lat": "7.03",
+      "lon": "80.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩගම්මන",
+      "en": "Madagammana",
+      "slug": "madagammana-lk9230180"
+    },
+    "code": {
+      "id": "LK9230180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70612"
+    ],
+    "geo": {
+      "lat": "6.868",
+      "lon": "80.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදොල",
+      "en": "Madola",
+      "slug": "madola-lk9230135"
+    },
+    "code": {
+      "id": "LK9230135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70620"
+    ],
+    "geo": {
+      "lat": "6.929",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාගම්මන",
+      "en": "Magammana",
+      "slug": "magammana-lk9230020"
+    },
+    "code": {
+      "id": "LK9230020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71300"
+    ],
+    "geo": {
+      "lat": "7.012",
+      "lon": "80.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මානියන්ගම",
+      "en": "Maniyangama",
+      "slug": "maniyangama-lk9230130"
+    },
+    "code": {
+      "id": "LK9230130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.943",
+      "lon": "80.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාපාවල",
+      "en": "Napawala",
+      "slug": "napawala-lk9230070"
+    },
+    "code": {
+      "id": "LK9230070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71318"
+    ],
+    "geo": {
+      "lat": "6.996",
+      "lon": "80.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ තල්දූව",
+      "en": "Pahala Thaldoowa",
+      "slug": "pahala-thaldoowa-lk9230085"
+    },
+    "code": {
+      "id": "LK9230085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.964",
+      "lon": "80.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පනාවල",
+      "en": "Panawala",
+      "slug": "panawala-lk9230155"
+    },
+    "code": {
+      "id": "LK9230155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70612"
+    ],
+    "geo": {
+      "lat": "6.891",
+      "lon": "80.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නිල",
+      "en": "Pannila",
+      "slug": "pannila-lk9230185"
+    },
+    "code": {
+      "id": "LK9230185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70552"
+    ],
+    "geo": {
+      "lat": "6.866",
+      "lon": "80.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුකුණුවල",
+      "en": "Pukunuwala",
+      "slug": "pukunuwala-lk9230165"
+    },
+    "code": {
+      "id": "LK9230165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70612"
+    ],
+    "geo": {
+      "lat": "6.891",
+      "lon": "80.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රංගේගම",
+      "en": "Rangegama",
+      "slug": "rangegama-lk9230150"
+    },
+    "code": {
+      "id": "LK9230150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70612"
+    ],
+    "geo": {
+      "lat": "6.903",
+      "lon": "80.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිඹිරිපොල",
+      "en": "Thimbiripola",
+      "slug": "thimbiripola-lk9230100"
+    },
+    "code": {
+      "id": "LK9230100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.955",
+      "lon": "80.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුවිල",
+      "en": "Uduvila",
+      "slug": "uduvila-lk9230075"
+    },
+    "code": {
+      "id": "LK9230075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10700"
+    ],
+    "geo": {
+      "lat": "6.98",
+      "lon": "80.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විහාරකන්ද",
+      "en": "Viharakanda",
+      "slug": "viharakanda-lk9230120"
+    },
+    "code": {
+      "id": "LK9230120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71400"
+    ],
+    "geo": {
+      "lat": "6.94",
+      "lon": "80.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පොල",
+      "en": "Walpola",
+      "slug": "walpola-lk9230030"
+    },
+    "code": {
+      "id": "LK9230030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "71401"
+    ],
+    "geo": {
+      "lat": "6.979",
+      "lon": "80.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙලන්ගල්ල",
+      "en": "Welangalla",
+      "slug": "welangalla-lk9230140"
+    },
+    "code": {
+      "id": "LK9230140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK9230",
+      "level": 3,
+      "name": {
+        "local": "දෙහිඕවිට",
+        "en": "Dehiowita",
+        "slug": "dehiowita-lk9230"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      },
+      {
+        "id": "LK9230",
+        "level": 3,
+        "name": {
+          "local": "දෙහිඕවිට",
+          "en": "Dehiowita",
+          "slug": "dehiowita-lk9230"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "70620"
+    ],
+    "geo": {
+      "lat": "6.92",
+      "lon": "80.238"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

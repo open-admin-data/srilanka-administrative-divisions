@@ -1,0 +1,58 @@
+{
+  "id": "LK4203",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මන්නාරම නගර",
+    "en": "Mannar Town",
+    "slug": "mannar-town-lk4203"
+  },
+  "code": {
+    "id": "LK4203",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK42",
+    "level": 2,
+    "name": {
+      "local": "මන්නාරම දිස්ත්‍රි",
+      "en": "Mannar",
+      "slug": "mannar-lk42"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    },
+    {
+      "id": "LK42",
+      "level": 2,
+      "name": {
+        "local": "මන්නාරම දිස්ත්‍රි",
+        "en": "Mannar",
+        "slug": "mannar-lk42"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 49
+  },
+  "zip_codes": [
+    "41000"
+  ],
+  "geo": {
+    "lat": "9.035",
+    "lon": "79.843"
+  },
+  "metadata": {},
+  "source": {}
+}

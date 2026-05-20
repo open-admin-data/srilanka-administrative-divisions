@@ -1,0 +1,6567 @@
+[
+  {
+    "id": "LK1224045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අකරවිට",
+      "en": "Akaravita",
+      "slug": "akaravita-lk1224045"
+    },
+    "code": {
+      "id": "LK1224045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.094",
+      "lon": "79.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්ගම බෝගමුව උතු",
+      "en": "Aluthgama Bogamuwa North",
+      "slug": "aluthgama-bogamuwa-north-lk1224095"
+    },
+    "code": {
+      "id": "LK1224095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11875"
+    ],
+    "geo": {
+      "lat": "7.11",
+      "lon": "80.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අළුත්ගම බෝගමුව දකු",
+      "en": "Aluthgama Bogamuwa South",
+      "slug": "aluthgama-bogamuwa-south-lk1224100"
+    },
+    "code": {
+      "id": "LK1224100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11875"
+    ],
+    "geo": {
+      "lat": "7.107",
+      "lon": "80.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹන්විට",
+      "en": "Ambanvita",
+      "slug": "ambanvita-lk1224035"
+    },
+    "code": {
+      "id": "LK1224035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.091",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගොඩ උතුර",
+      "en": "Amunugoda North",
+      "slug": "amunugoda-north-lk1224360"
+    },
+    "code": {
+      "id": "LK1224360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුගොඩ දකුණ",
+      "en": "Amunugoda South",
+      "slug": "amunugoda-south-lk1224420"
+    },
+    "code": {
+      "id": "LK1224420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බදුවතුගොඩ",
+      "en": "Baduwathugoda",
+      "slug": "baduwathugoda-lk1224080"
+    },
+    "code": {
+      "id": "LK1224080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.109",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැලුම්මහර",
+      "en": "Belummahara",
+      "slug": "belummahara-lk1224395"
+    },
+    "code": {
+      "id": "LK1224395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.058",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැන්ඩියමුල්ල නැගෙ",
+      "en": "Bendiyamulla East",
+      "slug": "bendiyamulla-east-lk1224265"
+    },
+    "code": {
+      "id": "LK1224265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.088",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැන්ඩියමුල්ල උතුර",
+      "en": "Bendiyamulla North",
+      "slug": "bendiyamulla-north-lk1224135"
+    },
+    "code": {
+      "id": "LK1224135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බැන්ඩියමුල්ල බටහි",
+      "en": "Bendiyamulla West",
+      "slug": "bendiyamulla-west-lk1224255"
+    },
+    "code": {
+      "id": "LK1224255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.083",
+      "lon": "79.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොල්ලත උතුර",
+      "en": "Bollatha North",
+      "slug": "bollatha-north-lk1224195"
+    },
+    "code": {
+      "id": "LK1224195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොල්ලත දකුණ",
+      "en": "Bollatha South",
+      "slug": "bollatha-south-lk1224210"
+    },
+    "code": {
+      "id": "LK1224210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.065",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොල්ලත බටහිර",
+      "en": "Bollatha West",
+      "slug": "bollatha-west-lk1224205"
+    },
+    "code": {
+      "id": "LK1224205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.071",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලියවත",
+      "en": "Boraliyawatha",
+      "slug": "boraliyawatha-lk1224085"
+    },
+    "code": {
+      "id": "LK1224085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.112",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුළුගහගොඩ නැගෙනහි",
+      "en": "Bulugahagoda East",
+      "slug": "bulugahagoda-east-lk1224220"
+    },
+    "code": {
+      "id": "LK1224220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුළුගහගොඩ බටහිර",
+      "en": "Bulugahagoda West",
+      "slug": "bulugahagoda-west-lk1224215"
+    },
+    "code": {
+      "id": "LK1224215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.067",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224470",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹරළුව උතුර 01",
+      "en": "Embaraluwa North 1",
+      "slug": "embaraluwa-north-1-lk1224470"
+    },
+    "code": {
+      "id": "LK1224470",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.031",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224465",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹරළුව උතුර 02",
+      "en": "Embaraluwa North 2",
+      "slug": "embaraluwa-north-2-lk1224465"
+    },
+    "code": {
+      "id": "LK1224465",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224500",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹරළුව දකුණ 01",
+      "en": "Embaraluwa South 1",
+      "slug": "embaraluwa-south-1-lk1224500"
+    },
+    "code": {
+      "id": "LK1224500",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.021",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224505",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇඹරළුව දකුණ 02",
+      "en": "Embaraluwa South 2",
+      "slug": "embaraluwa-south-2-lk1224505"
+    },
+    "code": {
+      "id": "LK1224505",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.019",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටියාව නැගෙනහි",
+      "en": "Galahitiyawa East",
+      "slug": "galahitiyawa-east-lk1224345"
+    },
+    "code": {
+      "id": "LK1224345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටියාව උතුර",
+      "en": "Galahitiyawa North",
+      "slug": "galahitiyawa-north-lk1224225"
+    },
+    "code": {
+      "id": "LK1224225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.074",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලහිටියාව දකුණ",
+      "en": "Galahitiyawa South",
+      "slug": "galahitiyawa-south-lk1224350"
+    },
+    "code": {
+      "id": "LK1224350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.062",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලොලුව",
+      "en": "Galloluwa",
+      "slug": "galloluwa-lk1224390"
+    },
+    "code": {
+      "id": "LK1224390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "80.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්තොටමුල්ල",
+      "en": "Galthotamulla",
+      "slug": "galthotamulla-lk1224285"
+    },
+    "code": {
+      "id": "LK1224285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.088",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පහ අළුත්ගම නැගෙ",
+      "en": "Gampaha Aluthgama East",
+      "slug": "gampaha-aluthgama-east-lk1224270"
+    },
+    "code": {
+      "id": "LK1224270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.088",
+      "lon": "80.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පහ අළුත්ගම උතු",
+      "en": "Gampaha Aluthgama North",
+      "slug": "gampaha-aluthgama-north-lk1224070"
+    },
+    "code": {
+      "id": "LK1224070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.103",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්පහ අළුත්ගම බටහ",
+      "en": "Gampaha Aluthgama West",
+      "slug": "gampaha-aluthgama-west-lk1224130"
+    },
+    "code": {
+      "id": "LK1224130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.095",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේමුල්ල උතුර",
+      "en": "Ganemulla North",
+      "slug": "ganemulla-north-lk1224340"
+    },
+    "code": {
+      "id": "LK1224340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.065",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේමුල්ල දකුණ",
+      "en": "Ganemulla South",
+      "slug": "ganemulla-south-lk1224335"
+    },
+    "code": {
+      "id": "LK1224335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.062",
+      "lon": "79.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගෙදර",
+      "en": "Godagedara",
+      "slug": "godagedara-lk1224380"
+    },
+    "code": {
+      "id": "LK1224380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.063",
+      "lon": "80.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනගහ 01",
+      "en": "Gonagaha I",
+      "slug": "gonagaha-i-lk1224030"
+    },
+    "code": {
+      "id": "LK1224030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.098",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනගහ 02",
+      "en": "Gonagaha II",
+      "slug": "gonagaha-ii-lk1224020"
+    },
+    "code": {
+      "id": "LK1224020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11358"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙනරත්ගොඩ",
+      "en": "Henarathgoda",
+      "slug": "henarathgoda-lk1224310"
+    },
+    "code": {
+      "id": "LK1224310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගොල්ල උතුර",
+      "en": "Horagolla North",
+      "slug": "horagolla-north-lk1224175"
+    },
+    "code": {
+      "id": "LK1224175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරගොල්ල දකුණ",
+      "en": "Horagolla South",
+      "slug": "horagolla-south-lk1224230"
+    },
+    "code": {
+      "id": "LK1224230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.074",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ඉඹුල්ගොඩ උතුර",
+      "en": "Ihala Imbulgoda North",
+      "slug": "ihala-imbulgoda-north-lk1224400"
+    },
+    "code": {
+      "id": "LK1224400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ඉඹුල්ගොඩ දකුණ",
+      "en": "Ihala Imbulgoda South",
+      "slug": "ihala-imbulgoda-south-lk1224405"
+    },
+    "code": {
+      "id": "LK1224405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ යාගොඩ උතුර",
+      "en": "Ihala Yagoda North",
+      "slug": "ihala-yagoda-north-lk1224325"
+    },
+    "code": {
+      "id": "LK1224325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.067",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළයාගොඩ දකුණ",
+      "en": "Ihala Yagoda South",
+      "slug": "ihala-yagoda-south-lk1224365"
+    },
+    "code": {
+      "id": "LK1224365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.056",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළගම නැගෙනහිර",
+      "en": "Ihalagama East",
+      "slug": "ihalagama-east-lk1224065"
+    },
+    "code": {
+      "id": "LK1224065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.1",
+      "lon": "80.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළගම බටහිර",
+      "en": "Ihalagama West",
+      "slug": "ihalagama-west-lk1224060"
+    },
+    "code": {
+      "id": "LK1224060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිගොල්ල",
+      "en": "Indigolla",
+      "slug": "indigolla-lk1224125"
+    },
+    "code": {
+      "id": "LK1224125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරණෑයකමුල්ල",
+      "en": "Karanekamulla",
+      "slug": "karanekamulla-lk1224075"
+    },
+    "code": {
+      "id": "LK1224075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.109",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224435",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවාලමුල්ල උතුර",
+      "en": "Katuwalamulla North",
+      "slug": "katuwalamulla-north-lk1224435"
+    },
+    "code": {
+      "id": "LK1224435",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.041",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුවාලමුල්ල දකුණ",
+      "en": "Katuwalamulla South",
+      "slug": "katuwalamulla-south-lk1224445"
+    },
+    "code": {
+      "id": "LK1224445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.038",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙසෙල්වතුගොඩ උතුර",
+      "en": "Keselwathugoda North",
+      "slug": "keselwathugoda-north-lk1224120"
+    },
+    "code": {
+      "id": "LK1224120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.097",
+      "lon": "80.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙසෙල්වතුගොඩ දකුණ",
+      "en": "Keselwathugoda South",
+      "slug": "keselwathugoda-south-lk1224275"
+    },
+    "code": {
+      "id": "LK1224275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඩගම්මුල්ල",
+      "en": "Kidagammulla",
+      "slug": "kidagammulla-lk1224260"
+    },
+    "code": {
+      "id": "LK1224260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.082",
+      "lon": "80.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිදිවිට",
+      "en": "Kirindivita",
+      "slug": "kirindivita-lk1224040"
+    },
+    "code": {
+      "id": "LK1224040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.088",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්ඕවිට",
+      "en": "Kosovita",
+      "slug": "kosovita-lk1224160"
+    },
+    "code": {
+      "id": "LK1224160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.085",
+      "lon": "79.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්සින්න නැගෙනහි",
+      "en": "Kossinna East",
+      "slug": "kossinna-east-lk1224355"
+    },
+    "code": {
+      "id": "LK1224355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.053",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224430",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්සින්න බටහිර 01",
+      "en": "Kossinna West 1",
+      "slug": "kossinna-west-1-lk1224430"
+    },
+    "code": {
+      "id": "LK1224430",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224440",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොස්සින්න බටහිර 02",
+      "en": "Kossinna West 2",
+      "slug": "kossinna-west-2-lk1224440"
+    },
+    "code": {
+      "id": "LK1224440",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.049",
+      "lon": "79.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාබොල්ලත",
+      "en": "Kudabollatha",
+      "slug": "kudabollatha-lk1224190"
+    },
+    "code": {
+      "id": "LK1224190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.081",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබිම",
+      "en": "Mabima",
+      "slug": "mabima-lk1224015"
+    },
+    "code": {
+      "id": "LK1224015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11358"
+    ],
+    "geo": {
+      "lat": "7.105",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාහේන",
+      "en": "Mahena",
+      "slug": "mahena-lk1224330"
+    },
+    "code": {
+      "id": "LK1224330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.058",
+      "lon": "79.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහීපාලගොඩ",
+      "en": "Mahipalagoda",
+      "slug": "mahipalagoda-lk1224105"
+    },
+    "code": {
+      "id": "LK1224105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11875"
+    ],
+    "geo": {
+      "lat": "7.101",
+      "lon": "80.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකේවිට උතුර",
+      "en": "Makevita North",
+      "slug": "makevita-north-lk1224005"
+    },
+    "code": {
+      "id": "LK1224005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11358"
+    ],
+    "geo": {
+      "lat": "7.109",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකේවිට දකුණ",
+      "en": "Makevita South",
+      "slug": "makevita-south-lk1224010"
+    },
+    "code": {
+      "id": "LK1224010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11358"
+    ],
+    "geo": {
+      "lat": "7.102",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකිලංගමුව",
+      "en": "Makilangamuwa",
+      "slug": "makilangamuwa-lk1224170"
+    },
+    "code": {
+      "id": "LK1224170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම 01",
+      "en": "Medagama I",
+      "slug": "medagama-i-lk1224150"
+    },
+    "code": {
+      "id": "LK1224150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.093",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම 02",
+      "en": "Medagama II",
+      "slug": "medagama-ii-lk1224055"
+    },
+    "code": {
+      "id": "LK1224055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.093",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම 03",
+      "en": "Medagama III",
+      "slug": "medagama-iii-lk1224145"
+    },
+    "code": {
+      "id": "LK1224145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.09",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම 04",
+      "en": "Medagama IV",
+      "slug": "medagama-iv-lk1224140"
+    },
+    "code": {
+      "id": "LK1224140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.093",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිදෙල්ලවිට",
+      "en": "Midellavita",
+      "slug": "midellavita-lk1224185"
+    },
+    "code": {
+      "id": "LK1224185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.087",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොඩ 01",
+      "en": "Moragoda 1",
+      "slug": "moragoda-1-lk1224250"
+    },
+    "code": {
+      "id": "LK1224250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.075",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගොඩ 02",
+      "en": "Moragoda 2",
+      "slug": "moragoda-2-lk1224320"
+    },
+    "code": {
+      "id": "LK1224320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.074",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරැන්න",
+      "en": "Morenna",
+      "slug": "morenna-lk1224110"
+    },
+    "code": {
+      "id": "LK1224110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.093",
+      "lon": "80.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදුන්ගොඩ උතුර",
+      "en": "Mudungoda North",
+      "slug": "mudungoda-north-lk1224375"
+    },
+    "code": {
+      "id": "LK1224375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.067",
+      "lon": "80.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදුන්ගොඩ දකුණ",
+      "en": "Mudungoda South",
+      "slug": "mudungoda-south-lk1224370"
+    },
+    "code": {
+      "id": "LK1224370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.066",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුදුන්ගොඩ බටහිර",
+      "en": "Mudungoda West",
+      "slug": "mudungoda-west-lk1224315"
+    },
+    "code": {
+      "id": "LK1224315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.073",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදුන",
+      "en": "Neduna",
+      "slug": "neduna-lk1224235"
+    },
+    "code": {
+      "id": "LK1224235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.071",
+      "lon": "79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224480",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදුන්ගමුව",
+      "en": "Nedungamuwa",
+      "slug": "nedungamuwa-lk1224480"
+    },
+    "code": {
+      "id": "LK1224480",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.043",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔරුතොට උතුර",
+      "en": "Oruthota North",
+      "slug": "oruthota-north-lk1224245"
+    },
+    "code": {
+      "id": "LK1224245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඔරුතොට දකුණ",
+      "en": "Oruthota South",
+      "slug": "oruthota-south-lk1224155"
+    },
+    "code": {
+      "id": "LK1224155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.078",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ඉඹුල්ගොඩ නැගෙන",
+      "en": "Pahala Imbulgoda East",
+      "slug": "pahala-imbulgoda-east-lk1224460"
+    },
+    "code": {
+      "id": "LK1224460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.033",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ඉඹුල්ගොඩ දකුණ",
+      "en": "Pahala Imbulgoda South",
+      "slug": "pahala-imbulgoda-south-lk1224410"
+    },
+    "code": {
+      "id": "LK1224410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.035",
+      "lon": "80"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ ඉඹුල්ගොඩ බටහිර",
+      "en": "Pahala Imbulgoda West",
+      "slug": "pahala-imbulgoda-west-lk1224415"
+    },
+    "code": {
+      "id": "LK1224415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.039",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ යාගොඩ",
+      "en": "Pahala Yagoda",
+      "slug": "pahala-yagoda-lk1224240"
+    },
+    "code": {
+      "id": "LK1224240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.072",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළගම",
+      "en": "Pahalagama",
+      "slug": "pahalagama-lk1224050"
+    },
+    "code": {
+      "id": "LK1224050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.092",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරකන්දෙණිය දකුණ",
+      "en": "Parakandeniya",
+      "slug": "parakandeniya-lk1224455"
+    },
+    "code": {
+      "id": "LK1224455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224425",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරකන්දෙණිය උතුර 01",
+      "en": "Parakandeniya North 1",
+      "slug": "parakandeniya-north-1-lk1224425"
+    },
+    "code": {
+      "id": "LK1224425",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.038",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරකන්දෙණිය උතුර 02",
+      "en": "Parakandeniya North 2",
+      "slug": "parakandeniya-north-2-lk1224450"
+    },
+    "code": {
+      "id": "LK1224450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.038",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැපොල්ගස්දෙනිය",
+      "en": "Pepolgasdeniya",
+      "slug": "pepolgasdeniya-lk1224295"
+    },
+    "code": {
+      "id": "LK1224295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.076",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රත්මල්විට",
+      "en": "Rathmalavita",
+      "slug": "rathmalavita-lk1224165"
+    },
+    "code": {
+      "id": "LK1224165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.083",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රතුපස්වල",
+      "en": "Rathupaswala",
+      "slug": "rathupaswala-lk1224385"
+    },
+    "code": {
+      "id": "LK1224385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11056"
+    ],
+    "geo": {
+      "lat": "7.058",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිබ්බොටුගොඩ",
+      "en": "Thibbotugoda",
+      "slug": "thibbotugoda-lk1224180"
+    },
+    "code": {
+      "id": "LK1224180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.083",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිත්තලපිටිගොඩ",
+      "en": "Thittalapitigoda",
+      "slug": "thittalapitigoda-lk1224090"
+    },
+    "code": {
+      "id": "LK1224090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11875"
+    ],
+    "geo": {
+      "lat": "7.112",
+      "lon": "80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදියවත්ත",
+      "en": "Weediyawatta",
+      "slug": "weediyawatta-lk1224115"
+    },
+    "code": {
+      "id": "LK1224115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.095",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිකඩ",
+      "en": "Welikada",
+      "slug": "welikada-lk1224025"
+    },
+    "code": {
+      "id": "LK1224025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11358"
+    ],
+    "geo": {
+      "lat": "7.093",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224485",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිවේරිය නැ‍ගෙනහ",
+      "en": "Weliweriya East",
+      "slug": "weliweriya-east-lk1224485"
+    },
+    "code": {
+      "id": "LK1224485",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.034",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224490",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිවේරිය උතුර",
+      "en": "Weliweriya North",
+      "slug": "weliweriya-north-lk1224490"
+    },
+    "code": {
+      "id": "LK1224490",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.04",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224495",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිවේරිය දකුණ",
+      "en": "Weliweriya South",
+      "slug": "weliweriya-south-lk1224495"
+    },
+    "code": {
+      "id": "LK1224495",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.03",
+      "lon": "80.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224475",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැලිවේරිය බටහිර",
+      "en": "Weliweriya West",
+      "slug": "weliweriya-west-lk1224475"
+    },
+    "code": {
+      "id": "LK1224475",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.04",
+      "lon": "80.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේවැල් අගාර",
+      "en": "Wewel Agara",
+      "slug": "wewel-agara-lk1224200"
+    },
+    "code": {
+      "id": "LK1224200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11354"
+    ],
+    "geo": {
+      "lat": "7.075",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කල නැගෙනහිර",
+      "en": "Yakkala East",
+      "slug": "yakkala-east-lk1224300"
+    },
+    "code": {
+      "id": "LK1224300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.081",
+      "lon": "80.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කල උතුර",
+      "en": "Yakkala North",
+      "slug": "yakkala-north-lk1224280"
+    },
+    "code": {
+      "id": "LK1224280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.085",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කල දකුණ",
+      "en": "Yakkala South",
+      "slug": "yakkala-south-lk1224305"
+    },
+    "code": {
+      "id": "LK1224305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.079",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1224290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යක්කල බටහිර",
+      "en": "Yakkala West",
+      "slug": "yakkala-west-lk1224290"
+    },
+    "code": {
+      "id": "LK1224290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1224",
+      "level": 3,
+      "name": {
+        "local": "ගම්පහ",
+        "en": "Gampaha",
+        "slug": "gampaha-lk1224"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1224",
+        "level": 3,
+        "name": {
+          "local": "ගම්පහ",
+          "en": "Gampaha",
+          "slug": "gampaha-lk1224"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11870"
+    ],
+    "geo": {
+      "lat": "7.08",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

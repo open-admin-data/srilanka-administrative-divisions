@@ -1,0 +1,7867 @@
+[
+  {
+    "id": "LK1215290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹගහවත්ත",
+      "en": "Ambagahawatta",
+      "slug": "ambagahawatta-lk1215290"
+    },
+    "code": {
+      "id": "LK1215290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.164",
+      "lon": "79.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215555",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආරච්චිවත්ත",
+      "en": "Arachchiwatta",
+      "slug": "arachchiwatta-lk1215555"
+    },
+    "code": {
+      "id": "LK1215555",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.132",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ආරංගාව",
+      "en": "Arangawa",
+      "slug": "arangawa-lk1215025"
+    },
+    "code": {
+      "id": "LK1215025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.184",
+      "lon": "79.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215475",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිවල්පොල උතු",
+      "en": "Asgiriwalpola North",
+      "slug": "asgiriwalpola-north-lk1215475"
+    },
+    "code": {
+      "id": "LK1215475",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.114",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215520",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිවල්පොල දක",
+      "en": "Asgiriwalpola South",
+      "slug": "asgiriwalpola-south-lk1215520"
+    },
+    "code": {
+      "id": "LK1215520",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.102",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215525",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිවල්පොල බටහ",
+      "en": "Asgiriwalpola West",
+      "slug": "asgiriwalpola-west-lk1215525"
+    },
+    "code": {
+      "id": "LK1215525",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.107",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215510",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිය",
+      "en": "Asgiriya",
+      "slug": "asgiriya-lk1215510"
+    },
+    "code": {
+      "id": "LK1215510",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.108",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215500",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිය උතුර",
+      "en": "Asgiriya North",
+      "slug": "asgiriya-north-lk1215500"
+    },
+    "code": {
+      "id": "LK1215500",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.111",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215505",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිය දකුණ",
+      "en": "Asgiriya South",
+      "slug": "asgiriya-south-lk1215505"
+    },
+    "code": {
+      "id": "LK1215505",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.105",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215515",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අස්ගිරිය බටහිර",
+      "en": "Asgiriya West",
+      "slug": "asgiriya-west-lk1215515"
+    },
+    "code": {
+      "id": "LK1215515",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11000"
+    ],
+    "geo": {
+      "lat": "7.099",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලබෝව",
+      "en": "Balabowa",
+      "slug": "balabowa-lk1215250"
+    },
+    "code": {
+      "id": "LK1215250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.156",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලබෝව බටහිර",
+      "en": "Balabowa West",
+      "slug": "balabowa-west-lk1215255"
+    },
+    "code": {
+      "id": "LK1215255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.154",
+      "lon": "80.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215535",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටපොත",
+      "en": "Batapotha",
+      "slug": "batapotha-lk1215535"
+    },
+    "code": {
+      "id": "LK1215535",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.12",
+      "lon": "79.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝධිපිහිටුවල",
+      "en": "Bodhipihituwala",
+      "slug": "bodhipihituwala-lk1215040"
+    },
+    "code": {
+      "id": "LK1215040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.189",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරගොඩවත්ත උතුර",
+      "en": "Boragodawatta North",
+      "slug": "boragodawatta-north-lk1215135"
+    },
+    "code": {
+      "id": "LK1215135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.188",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරගොඩවත්ත දකුණ",
+      "en": "Boragodawatta South",
+      "slug": "boragodawatta-south-lk1215170"
+    },
+    "code": {
+      "id": "LK1215170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.177",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුරුල්ලපිටිය",
+      "en": "Burullapitiya",
+      "slug": "burullapitiya-lk1215330"
+    },
+    "code": {
+      "id": "LK1215330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.159",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙවලපොල",
+      "en": "Dewalapola",
+      "slug": "dewalapola-lk1215205"
+    },
+    "code": {
+      "id": "LK1215205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215480",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොඹවල",
+      "en": "Dombawala",
+      "slug": "dombawala-lk1215480"
+    },
+    "code": {
+      "id": "LK1215480",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.117",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරණගොඩ නැගෙනහිර",
+      "en": "Doranagoda East",
+      "slug": "doranagoda-east-lk1215380"
+    },
+    "code": {
+      "id": "LK1215380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.13",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරණගොඩ උතුර",
+      "en": "Doranagoda North",
+      "slug": "doranagoda-north-lk1215390"
+    },
+    "code": {
+      "id": "LK1215390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.133",
+      "lon": "80.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215490",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරණගොඩ දකුණ",
+      "en": "Doranagoda South",
+      "slug": "doranagoda-south-lk1215490"
+    },
+    "code": {
+      "id": "LK1215490",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "80.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොරණගොඩ බටහිර",
+      "en": "Doranagoda West",
+      "slug": "doranagoda-west-lk1215395"
+    },
+    "code": {
+      "id": "LK1215395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.129",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එල්ලංගල",
+      "en": "Ellangala",
+      "slug": "ellangala-lk1215325"
+    },
+    "code": {
+      "id": "LK1215325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.158",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එස්සැල්ල",
+      "en": "Essella",
+      "slug": "essella-lk1215220"
+    },
+    "code": {
+      "id": "LK1215220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.18",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්කන්ද",
+      "en": "Galkanda",
+      "slug": "galkanda-lk1215035"
+    },
+    "code": {
+      "id": "LK1215035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.192",
+      "lon": "79.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලෙගෙදර",
+      "en": "Gallegedara",
+      "slug": "gallegedara-lk1215265"
+    },
+    "code": {
+      "id": "LK1215265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.151",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලොලුව",
+      "en": "Galloluwa",
+      "slug": "galloluwa-lk1215300"
+    },
+    "code": {
+      "id": "LK1215300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.165",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලොලුව නැගෙනහිර",
+      "en": "Galloluwa East",
+      "slug": "galloluwa-east-lk1215295"
+    },
+    "code": {
+      "id": "LK1215295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගණිහිමුල්ල",
+      "en": "Ganihimulla",
+      "slug": "ganihimulla-lk1215270"
+    },
+    "code": {
+      "id": "LK1215270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.156",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොයිගම",
+      "en": "Goigama",
+      "slug": "goigama-lk1215345"
+    },
+    "code": {
+      "id": "LK1215345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.146",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හැලකන්දන",
+      "en": "Helakandana",
+      "slug": "helakandana-lk1215195"
+    },
+    "code": {
+      "id": "LK1215195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හෙන්ඩිමහර",
+      "en": "Hendimahara",
+      "slug": "hendimahara-lk1215275"
+    },
+    "code": {
+      "id": "LK1215275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.149",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරම්පැල්ල උතුර",
+      "en": "Horampella North",
+      "slug": "horampella-north-lk1215030"
+    },
+    "code": {
+      "id": "LK1215030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.186",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරම්පැල්ල දකුණ",
+      "en": "Horampella South",
+      "slug": "horampella-south-lk1215105"
+    },
+    "code": {
+      "id": "LK1215105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.172",
+      "lon": "79.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ උඩුගම්පොල",
+      "en": "Ihala Udugampala",
+      "slug": "ihala-udugampala-lk1215350"
+    },
+    "code": {
+      "id": "LK1215350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.138",
+      "lon": "79.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ විතානමුල්ල",
+      "en": "Ihala Vithanamulla",
+      "slug": "ihala-vithanamulla-lk1215060"
+    },
+    "code": {
+      "id": "LK1215060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11114"
+    ],
+    "geo": {
+      "lat": "7.202",
+      "lon": "80.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලහුගොඩ",
+      "en": "Kalahugoda",
+      "slug": "kalahugoda-lk1215305"
+    },
+    "code": {
+      "id": "LK1215305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11558"
+    ],
+    "geo": {
+      "lat": "7.162",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කලවාන",
+      "en": "Kalawana",
+      "slug": "kalawana-lk1215280"
+    },
+    "code": {
+      "id": "LK1215280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.161",
+      "lon": "79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කමරාගොඩ",
+      "en": "Kamaragoda",
+      "slug": "kamaragoda-lk1215095"
+    },
+    "code": {
+      "id": "LK1215095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.175",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215465",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්බද්දර නැගෙන",
+      "en": "Kehelbaddara East",
+      "slug": "kehelbaddara-east-lk1215465"
+    },
+    "code": {
+      "id": "LK1215465",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙහෙල්බද්දර බටහිර",
+      "en": "Kehelbaddara West",
+      "slug": "kehelbaddara-west-lk1215460"
+    },
+    "code": {
+      "id": "LK1215460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.128",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝපිවත්ත",
+      "en": "Kopiwatta",
+      "slug": "kopiwatta-lk1215165"
+    },
+    "code": {
+      "id": "LK1215165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.181",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරස",
+      "en": "Korase",
+      "slug": "korase-lk1215360"
+    },
+    "code": {
+      "id": "LK1215360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.143",
+      "lon": "80.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරස නැගෙනහිර",
+      "en": "Korase East",
+      "slug": "korase-east-lk1215385"
+    },
+    "code": {
+      "id": "LK1215385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.134",
+      "lon": "80.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරස මධ්‍යම",
+      "en": "Korase Meda",
+      "slug": "korase-meda-lk1215365"
+    },
+    "code": {
+      "id": "LK1215365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.144",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215580",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටුගොඩ 01",
+      "en": "Kotugoda 1",
+      "slug": "kotugoda-1-lk1215580"
+    },
+    "code": {
+      "id": "LK1215580",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.117",
+      "lon": "79.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215575",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොටුගොඩ 02",
+      "en": "Kotugoda 2",
+      "slug": "kotugoda-2-lk1215575"
+    },
+    "code": {
+      "id": "LK1215575",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.125",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩාගොඩ",
+      "en": "Kudagoda",
+      "slug": "kudagoda-lk1215100"
+    },
+    "code": {
+      "id": "LK1215100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.176",
+      "lon": "79.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබෝදල නැගෙනහිර",
+      "en": "Mabodala East",
+      "slug": "mabodala-east-lk1215075"
+    },
+    "code": {
+      "id": "LK1215075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11114"
+    ],
+    "geo": {
+      "lat": "7.197",
+      "lon": "80.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබෝදල උතුර",
+      "en": "Mabodala North",
+      "slug": "mabodala-north-lk1215055"
+    },
+    "code": {
+      "id": "LK1215055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11114"
+    ],
+    "geo": {
+      "lat": "7.21",
+      "lon": "80.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබෝදල දකුණ",
+      "en": "Mabodala South",
+      "slug": "mabodala-south-lk1215080"
+    },
+    "code": {
+      "id": "LK1215080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.188",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාබෝදල බටහිර",
+      "en": "Mabodala West",
+      "slug": "mabodala-west-lk1215050"
+    },
+    "code": {
+      "id": "LK1215050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11114"
+    ],
+    "geo": {
+      "lat": "7.202",
+      "lon": "80.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215530",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදෙල්ගමුව නැගෙනහ",
+      "en": "Madelgamuwa East",
+      "slug": "madelgamuwa-east-lk1215530"
+    },
+    "code": {
+      "id": "LK1215530",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.112",
+      "lon": "79.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215595",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාදෙල්ගමුව බටහිර",
+      "en": "Madelgamuwa West",
+      "slug": "madelgamuwa-west-lk1215595"
+    },
+    "code": {
+      "id": "LK1215595",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.11",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215585",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මදුරුවිට",
+      "en": "Maduruvita",
+      "slug": "maduruvita-lk1215585"
+    },
+    "code": {
+      "id": "LK1215585",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.12",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගම",
+      "en": "Mahagama",
+      "slug": "mahagama-lk1215110"
+    },
+    "code": {
+      "id": "LK1215110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.175",
+      "lon": "79.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාරපොල",
+      "en": "Marapola",
+      "slug": "marapola-lk1215370"
+    },
+    "code": {
+      "id": "LK1215370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.147",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාතම්මන",
+      "en": "Mathammana",
+      "slug": "mathammana-lk1215335"
+    },
+    "code": {
+      "id": "LK1215335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.151",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද මිනුවන්ගොඩ",
+      "en": "Meda Minuwangoda",
+      "slug": "meda-minuwangoda-lk1215180"
+    },
+    "code": {
+      "id": "LK1215180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.171",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැඩෑමුල්ල උතුර",
+      "en": "Medemulla North",
+      "slug": "medemulla-north-lk1215005"
+    },
+    "code": {
+      "id": "LK1215005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.196",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැඩෑමුල්ල දකුණ",
+      "en": "Medemulla South",
+      "slug": "medemulla-south-lk1215130"
+    },
+    "code": {
+      "id": "LK1215130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.183",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැටිකොටුමුල්ල",
+      "en": "Metikotumulla",
+      "slug": "metikotumulla-lk1215215"
+    },
+    "code": {
+      "id": "LK1215215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.174",
+      "lon": "80.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිනුවන්ගොඩ නැගෙනහ",
+      "en": "Minuwangoda East",
+      "slug": "minuwangoda-east-lk1215120"
+    },
+    "code": {
+      "id": "LK1215120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.178",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිනුවන්ගොඩ උතුර",
+      "en": "Minuwangoda North",
+      "slug": "minuwangoda-north-lk1215125"
+    },
+    "code": {
+      "id": "LK1215125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.178",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිනුවන්ගොඩ බටහිර",
+      "en": "Minuwangoda West",
+      "slug": "minuwangoda-west-lk1215175"
+    },
+    "code": {
+      "id": "LK1215175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.171",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයිවල නැගෙනහිර",
+      "en": "Naiwala East",
+      "slug": "naiwala-east-lk1215235"
+    },
+    "code": {
+      "id": "LK1215235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11100"
+    ],
+    "geo": {
+      "lat": "7.159",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයිවල උතුර",
+      "en": "Naiwala North",
+      "slug": "naiwala-north-lk1215230"
+    },
+    "code": {
+      "id": "LK1215230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.171",
+      "lon": "80.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයිවල බටහිර",
+      "en": "Naiwala West",
+      "slug": "naiwala-west-lk1215240"
+    },
+    "code": {
+      "id": "LK1215240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාලපහ",
+      "en": "Nalapaha",
+      "slug": "nalapaha-lk1215065"
+    },
+    "code": {
+      "id": "LK1215065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11112"
+    ],
+    "geo": {
+      "lat": "7.193",
+      "lon": "80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215540",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදගමුව උතුර",
+      "en": "Nedagamuwa North",
+      "slug": "nedagamuwa-north-lk1215540"
+    },
+    "code": {
+      "id": "LK1215540",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.131",
+      "lon": "79.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215545",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදගමුව දකුණ",
+      "en": "Nedagamuwa South",
+      "slug": "nedagamuwa-south-lk1215545"
+    },
+    "code": {
+      "id": "LK1215545",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "79.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215550",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැදගමුව බටහිර",
+      "en": "Nedagamuwa West",
+      "slug": "nedagamuwa-west-lk1215550"
+    },
+    "code": {
+      "id": "LK1215550",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.13",
+      "lon": "79.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිල්පනාගොඩ",
+      "en": "Nilpanagoda",
+      "slug": "nilpanagoda-lk1215020"
+    },
+    "code": {
+      "id": "LK1215020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.19",
+      "lon": "79.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිල්පනාගොඩ නැගෙනහ",
+      "en": "Nilpanagoda East",
+      "slug": "nilpanagoda-east-lk1215015"
+    },
+    "code": {
+      "id": "LK1215015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.197",
+      "lon": "79.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිල්පනාගොඩ බටහිර",
+      "en": "Nilpanagoda West",
+      "slug": "nilpanagoda-west-lk1215010"
+    },
+    "code": {
+      "id": "LK1215010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11526"
+    ],
+    "geo": {
+      "lat": "7.201",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215570",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපාත",
+      "en": "Opatha",
+      "slug": "opatha-lk1215570"
+    },
+    "code": {
+      "id": "LK1215570",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.133",
+      "lon": "79.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ උඩුගම්පොල නැගෙ",
+      "en": "Pahala Udugampola East",
+      "slug": "pahala-udugampola-east-lk1215400"
+    },
+    "code": {
+      "id": "LK1215400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.129",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ උඩුගම්පොල උතු",
+      "en": "Pahala Udugampola North",
+      "slug": "pahala-udugampola-north-lk1215405"
+    },
+    "code": {
+      "id": "LK1215405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.131",
+      "lon": "79.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215470",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ උඩුගම්පොල දකුණ",
+      "en": "Pahala Udugampola South",
+      "slug": "pahala-udugampola-south-lk1215470"
+    },
+    "code": {
+      "id": "LK1215470",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.121",
+      "lon": "79.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ උඩුගම්පොල බටහි",
+      "en": "Pahala Udugampola West",
+      "slug": "pahala-udugampola-west-lk1215410"
+    },
+    "code": {
+      "id": "LK1215410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.131",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ විතානමුල්ල",
+      "en": "Pahala Vithanamulla",
+      "slug": "pahala-vithanamulla-lk1215070"
+    },
+    "code": {
+      "id": "LK1215070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11114"
+    ],
+    "geo": {
+      "lat": "7.191",
+      "lon": "80.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්සිල්ගොඩ",
+      "en": "Pansilgoda",
+      "slug": "pansilgoda-lk1215185"
+    },
+    "code": {
+      "id": "LK1215185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.167",
+      "lon": "79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215430",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පත්තඬුවන",
+      "en": "Pattanduwana",
+      "slug": "pattanduwana-lk1215430"
+    },
+    "code": {
+      "id": "LK1215430",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.143",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පත්තඬුවන උතුර",
+      "en": "Pattanduwana North",
+      "slug": "pattanduwana-north-lk1215320"
+    },
+    "code": {
+      "id": "LK1215320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.154",
+      "lon": "79.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215435",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පත්තඬුවන බටහිර",
+      "en": "Pattanduwana West",
+      "slug": "pattanduwana-west-lk1215435"
+    },
+    "code": {
+      "id": "LK1215435",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.148",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215485",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේඩිපොල",
+      "en": "Pedipola",
+      "slug": "pedipola-lk1215485"
+    },
+    "code": {
+      "id": "LK1215485",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.123",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පීල්ලවත්ත",
+      "en": "Peellawatta",
+      "slug": "peellawatta-lk1215145"
+    },
+    "code": {
+      "id": "LK1215145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11558"
+    ],
+    "geo": {
+      "lat": "7.181",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේරලන්ද",
+      "en": "Peralanda",
+      "slug": "peralanda-lk1215200"
+    },
+    "code": {
+      "id": "LK1215200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.166",
+      "lon": "79.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙතියාගොඩ උතුර",
+      "en": "Pethiyagoda North",
+      "slug": "pethiyagoda-north-lk1215260"
+    },
+    "code": {
+      "id": "LK1215260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11102"
+    ],
+    "geo": {
+      "lat": "7.147",
+      "lon": "79.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙතියාගොඩ දකුණ",
+      "en": "Pethiyagoda South",
+      "slug": "pethiyagoda-south-lk1215355"
+    },
+    "code": {
+      "id": "LK1215355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.137",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත නැගෙනහිර",
+      "en": "Polwatta East",
+      "slug": "polwatta-east-lk1215315"
+    },
+    "code": {
+      "id": "LK1215315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.155",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්වත්ත බටහිර",
+      "en": "Polwatta West",
+      "slug": "polwatta-west-lk1215310"
+    },
+    "code": {
+      "id": "LK1215310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.157",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215565",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සමෘද්ධිගම",
+      "en": "Samurdhigama",
+      "slug": "samurdhigama-lk1215565"
+    },
+    "code": {
+      "id": "LK1215565",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.14",
+      "lon": "79.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215590",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාපිටිය",
+      "en": "Siyambalapitiya",
+      "slug": "siyambalapitiya-lk1215590"
+    },
+    "code": {
+      "id": "LK1215590",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.116",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215605",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මිට",
+      "en": "Thammita",
+      "slug": "thammita-lk1215605"
+    },
+    "code": {
+      "id": "LK1215605",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.105",
+      "lon": "79.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215600",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මිට බටහිර",
+      "en": "Thammita West",
+      "slug": "thammita-west-lk1215600"
+    },
+    "code": {
+      "id": "LK1215600",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11033"
+    ],
+    "geo": {
+      "lat": "7.101",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්බඩ",
+      "en": "Uggalboda",
+      "slug": "uggalboda-lk1215455"
+    },
+    "code": {
+      "id": "LK1215455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.132",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උග්ගල්බඩ බටහිර",
+      "en": "Uggalboda West",
+      "slug": "uggalboda-west-lk1215450"
+    },
+    "code": {
+      "id": "LK1215450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.138",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උන්නාරුව",
+      "en": "Unnaruwa",
+      "slug": "unnaruwa-lk1215150"
+    },
+    "code": {
+      "id": "LK1215150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11558"
+    ],
+    "geo": {
+      "lat": "7.172",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විගොඩ",
+      "en": "Vigoda",
+      "slug": "vigoda-lk1215375"
+    },
+    "code": {
+      "id": "LK1215375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11040"
+    ],
+    "geo": {
+      "lat": "7.137",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වඩුමුල්ල",
+      "en": "Wadumulla",
+      "slug": "wadumulla-lk1215210"
+    },
+    "code": {
+      "id": "LK1215210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.169",
+      "lon": "80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වල්පිටමුල්ල",
+      "en": "Walpitamulla",
+      "slug": "walpitamulla-lk1215245"
+    },
+    "code": {
+      "id": "LK1215245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.159",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වන්කැපුමුල්ල",
+      "en": "Wankepumulla",
+      "slug": "wankepumulla-lk1215090"
+    },
+    "code": {
+      "id": "LK1215090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.183",
+      "lon": "79.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215495",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වතුමුල්ල",
+      "en": "Wathumulla",
+      "slug": "wathumulla-lk1215495"
+    },
+    "code": {
+      "id": "LK1215495",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11030"
+    ],
+    "geo": {
+      "lat": "7.112",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටිනාපහ",
+      "en": "Watinapaha",
+      "slug": "watinapaha-lk1215045"
+    },
+    "code": {
+      "id": "LK1215045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.194",
+      "lon": "79.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වටිනාපහ දකුණ",
+      "en": "Watinapaha South",
+      "slug": "watinapaha-south-lk1215085"
+    },
+    "code": {
+      "id": "LK1215085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "7.181",
+      "lon": "80.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තෙගෙදර",
+      "en": "Wattegedara",
+      "slug": "wattegedara-lk1215285"
+    },
+    "code": {
+      "id": "LK1215285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.163",
+      "lon": "79.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදියවත්ත නැගෙනහි",
+      "en": "Weediyawatta East",
+      "slug": "weediyawatta-east-lk1215340"
+    },
+    "code": {
+      "id": "LK1215340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.142",
+      "lon": "79.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීදියවත්ත බටහිර",
+      "en": "Weediyawatta West",
+      "slug": "weediyawatta-west-lk1215415"
+    },
+    "code": {
+      "id": "LK1215415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.139",
+      "lon": "79.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑගොව්ව නැගෙනහිර",
+      "en": "Wegowwa East",
+      "slug": "wegowwa-east-lk1215190"
+    },
+    "code": {
+      "id": "LK1215190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.17",
+      "lon": "79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑගොව්ව දකුණ",
+      "en": "Wegowwa South",
+      "slug": "wegowwa-south-lk1215115"
+    },
+    "code": {
+      "id": "LK1215115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11562"
+    ],
+    "geo": {
+      "lat": "7.18",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වැල්හේන",
+      "en": "Welhena",
+      "slug": "welhena-lk1215420"
+    },
+    "code": {
+      "id": "LK1215420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11034"
+    ],
+    "geo": {
+      "lat": "7.145",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215425",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑලිය",
+      "en": "Weliya",
+      "slug": "weliya-lk1215425"
+    },
+    "code": {
+      "id": "LK1215425",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.151",
+      "lon": "79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාගොඩමුල්ල",
+      "en": "Yagodamulla",
+      "slug": "yagodamulla-lk1215445"
+    },
+    "code": {
+      "id": "LK1215445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.141",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215440",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාගොඩමුල්ල උතුර",
+      "en": "Yagodamulla North",
+      "slug": "yagodamulla-north-lk1215440"
+    },
+    "code": {
+      "id": "LK1215440",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.15",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215560",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යාගොඩමුල්ල දකුණ",
+      "en": "Yagodamulla South",
+      "slug": "yagodamulla-south-lk1215560"
+    },
+    "code": {
+      "id": "LK1215560",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11390"
+    ],
+    "geo": {
+      "lat": "7.138",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටගම",
+      "en": "Yatagama",
+      "slug": "yatagama-lk1215225"
+    },
+    "code": {
+      "id": "LK1215225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11108"
+    ],
+    "geo": {
+      "lat": "7.183",
+      "lon": "80.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටියන",
+      "en": "Yatiyana",
+      "slug": "yatiyana-lk1215140"
+    },
+    "code": {
+      "id": "LK1215140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.186",
+      "lon": "79.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටියන මැද",
+      "en": "Yatiyana Central",
+      "slug": "yatiyana-central-lk1215155"
+    },
+    "code": {
+      "id": "LK1215155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.176",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1215160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යටියන නැගෙනහිර",
+      "en": "Yatiyana East",
+      "slug": "yatiyana-east-lk1215160"
+    },
+    "code": {
+      "id": "LK1215160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1215",
+      "level": 3,
+      "name": {
+        "local": "මිනුවන්ගොඩ",
+        "en": "Minuwangoda",
+        "slug": "minuwangoda-lk1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1215",
+        "level": 3,
+        "name": {
+          "local": "මිනුවන්ගොඩ",
+          "en": "Minuwangoda",
+          "slug": "minuwangoda-lk1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11550"
+    ],
+    "geo": {
+      "lat": "7.176",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

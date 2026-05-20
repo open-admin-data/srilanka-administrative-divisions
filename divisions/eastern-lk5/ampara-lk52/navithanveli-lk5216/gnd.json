@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "LK5216100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අන්නමලේ 1",
+      "en": "Annamalai 01",
+      "slug": "annamalai-01-lk5216100"
+    },
+    "code": {
+      "id": "LK5216100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30250"
+    ],
+    "geo": {
+      "lat": "7.463",
+      "lon": "81.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අන්නමලේ 2",
+      "en": "Annamalai 02",
+      "slug": "annamalai-02-lk5216090"
+    },
+    "code": {
+      "id": "LK5216090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30220"
+    ],
+    "geo": {
+      "lat": "7.452",
+      "lon": "81.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අන්නමලේ 3",
+      "en": "Annamalai 03",
+      "slug": "annamalai-03-lk5216085"
+    },
+    "code": {
+      "id": "LK5216085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30220"
+    ],
+    "geo": {
+      "lat": "7.447",
+      "lon": "81.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 1",
+      "en": "Central Camp 01",
+      "slug": "central-camp-01-lk5216005"
+    },
+    "code": {
+      "id": "LK5216005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.391",
+      "lon": "81.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 2",
+      "en": "Central Camp 02",
+      "slug": "central-camp-02-lk5216010"
+    },
+    "code": {
+      "id": "LK5216010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.406",
+      "lon": "81.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 3",
+      "en": "Central Camp 03",
+      "slug": "central-camp-03-lk5216015"
+    },
+    "code": {
+      "id": "LK5216015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.419",
+      "lon": "81.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 4",
+      "en": "Central Camp 04",
+      "slug": "central-camp-04-lk5216030"
+    },
+    "code": {
+      "id": "LK5216030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.427",
+      "lon": "81.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 5",
+      "en": "Central Camp 05",
+      "slug": "central-camp-05-lk5216020"
+    },
+    "code": {
+      "id": "LK5216020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "81.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මධ්‍යම කඳවුර 6",
+      "en": "Central Camp 06",
+      "slug": "central-camp-06-lk5216025"
+    },
+    "code": {
+      "id": "LK5216025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "30220"
+    ],
+    "geo": {
+      "lat": "7.436",
+      "lon": "81.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චාලම්බක්කර්ණි 1",
+      "en": "Chalambaikerny 01",
+      "slug": "chalambaikerny-01-lk5216050"
+    },
+    "code": {
+      "id": "LK5216050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.407",
+      "lon": "81.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චාලම්බක්කර්ණි 2",
+      "en": "Chalambaikerny 02",
+      "slug": "chalambaikerny-02-lk5216055"
+    },
+    "code": {
+      "id": "LK5216055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.409",
+      "lon": "81.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චාලම්බක්කර්ණි 3",
+      "en": "Chalambaikerny 03",
+      "slug": "chalambaikerny-03-lk5216035"
+    },
+    "code": {
+      "id": "LK5216035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.438",
+      "lon": "81.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චාලම්බක්කර්ණි 4",
+      "en": "Chalambaikerny 04",
+      "slug": "chalambaikerny-04-lk5216040"
+    },
+    "code": {
+      "id": "LK5216040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.424",
+      "lon": "81.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චාලම්බක්කර්ණි 5",
+      "en": "Chalambaikerny 05",
+      "slug": "chalambaikerny-05-lk5216045"
+    },
+    "code": {
+      "id": "LK5216045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.417",
+      "lon": "81.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "චවලකඩේ",
+      "en": "Chavalakade",
+      "slug": "chavalakade-lk5216075"
+    },
+    "code": {
+      "id": "LK5216075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.418",
+      "lon": "81.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවිදන්වේලි 1",
+      "en": "Navithanveli 01",
+      "slug": "navithanveli-01-lk5216095"
+    },
+    "code": {
+      "id": "LK5216095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.435",
+      "lon": "81.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නවිදන්වේලි 2",
+      "en": "Navithanveli 02",
+      "slug": "navithanveli-02-lk5216080"
+    },
+    "code": {
+      "id": "LK5216080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.432",
+      "lon": "81.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සොරිකල්මුණ 1",
+      "en": "Sorikalmunai 1",
+      "slug": "sorikalmunai-1-lk5216065"
+    },
+    "code": {
+      "id": "LK5216065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.39",
+      "lon": "81.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සොරිකල්මුණ 2",
+      "en": "Sorikalmunai 2",
+      "slug": "sorikalmunai-2-lk5216070"
+    },
+    "code": {
+      "id": "LK5216070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32198"
+    ],
+    "geo": {
+      "lat": "7.376",
+      "lon": "81.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK5216060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සොරිකල්මුණ 3",
+      "en": "Sorikalmunai 3",
+      "slug": "sorikalmunai-3-lk5216060"
+    },
+    "code": {
+      "id": "LK5216060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK5216",
+      "level": 3,
+      "name": {
+        "local": "නවිදන්වැලි",
+        "en": "Navithanveli",
+        "slug": "navithanveli-lk5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK5",
+        "level": 1,
+        "name": {
+          "local": "නැගෙනහිර පළාත",
+          "en": "Eastern",
+          "slug": "eastern-lk5"
+        }
+      },
+      {
+        "id": "LK52",
+        "level": 2,
+        "name": {
+          "local": "අම්පාර දිස්ත්‍රික",
+          "en": "Ampara",
+          "slug": "ampara-lk52"
+        }
+      },
+      {
+        "id": "LK5216",
+        "level": 3,
+        "name": {
+          "local": "නවිදන්වැලි",
+          "en": "Navithanveli",
+          "slug": "navithanveli-lk5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "32308"
+    ],
+    "geo": {
+      "lat": "7.403",
+      "lon": "81.788"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

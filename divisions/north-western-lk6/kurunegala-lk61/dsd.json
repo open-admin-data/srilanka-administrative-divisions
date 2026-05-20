@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "LK6184",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අලව්ව",
+      "en": "Alawwa",
+      "slug": "alawwa-lk6184"
+    },
+    "code": {
+      "id": "LK6184",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 66
+    },
+    "zip_codes": [
+      "60286"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "80.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අඹන්පොළ",
+      "en": "Ambanpola",
+      "slug": "ambanpola-lk6112"
+    },
+    "code": {
+      "id": "LK6112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "60344"
+    ],
+    "geo": {
+      "lat": "7.912",
+      "lon": "80.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6149",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බමුණුකොටුව",
+      "en": "Bamunakotuwa",
+      "slug": "bamunakotuwa-lk6149"
+    },
+    "code": {
+      "id": "LK6149",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "60024"
+    ],
+    "geo": {
+      "lat": "7.544",
+      "lon": "80.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බිංගිරිය",
+      "en": "Bingiriya",
+      "slug": "bingiriya-lk6142"
+    },
+    "code": {
+      "id": "LK6142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 52
+    },
+    "zip_codes": [
+      "60453"
+    ],
+    "geo": {
+      "lat": "7.611",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇහැටුවැව",
+      "en": "Ehetuwewa",
+      "slug": "ehetuwewa-lk6109"
+    },
+    "code": {
+      "id": "LK6109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "60750"
+    ],
+    "geo": {
+      "lat": "7.972",
+      "lon": "80.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගල්ගමුව",
+      "en": "Galgamuwa",
+      "slug": "galgamuwa-lk6106"
+    },
+    "code": {
+      "id": "LK6106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 62
+    },
+    "zip_codes": [
+      "60721"
+    ],
+    "geo": {
+      "lat": "8.031",
+      "lon": "80.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගනේවත්ත",
+      "en": "Ganewatta",
+      "slug": "ganewatta-lk6133"
+    },
+    "code": {
+      "id": "LK6133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 42
+    },
+    "zip_codes": [
+      "60630"
+    ],
+    "geo": {
+      "lat": "7.66",
+      "lon": "80.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගිරිබාව",
+      "en": "Giribawa",
+      "slug": "giribawa-lk6103"
+    },
+    "code": {
+      "id": "LK6103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "60739"
+    ],
+    "geo": {
+      "lat": "8.11",
+      "lon": "80.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉබ්බාගමුව",
+      "en": "Ibbagamuwa",
+      "slug": "ibbagamuwa-lk6130"
+    },
+    "code": {
+      "id": "LK6130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 74
+    },
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.611",
+      "lon": "80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොබෙයිගනේ",
+      "en": "Kobeigane",
+      "slug": "kobeigane-lk6139"
+    },
+    "code": {
+      "id": "LK6139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 35
+    },
+    "zip_codes": [
+      "60416"
+    ],
+    "geo": {
+      "lat": "7.677",
+      "lon": "80.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කොටවෙහෙර",
+      "en": "Kotawehera",
+      "slug": "kotawehera-lk6115"
+    },
+    "code": {
+      "id": "LK6115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 31
+    },
+    "zip_codes": [
+      "60485"
+    ],
+    "geo": {
+      "lat": "7.876",
+      "lon": "80.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6169",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කුලියාපිටිය නැගෙන",
+      "en": "Kuliyapitiya East",
+      "slug": "kuliyapitiya-east-lk6169"
+    },
+    "code": {
+      "id": "LK6169",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 45
+    },
+    "zip_codes": [
+      "60188"
+    ],
+    "geo": {
+      "lat": "7.465",
+      "lon": "80.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6172",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කුලියාපිටිය බටහිර",
+      "en": "Kuliyapitiya West",
+      "slug": "kuliyapitiya-west-lk6172"
+    },
+    "code": {
+      "id": "LK6172",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 68
+    },
+    "zip_codes": [
+      "60200"
+    ],
+    "geo": {
+      "lat": "7.477",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6154",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කුරුණෑගල",
+      "en": "Kurunegala",
+      "slug": "kurunegala-lk6154"
+    },
+    "code": {
+      "id": "LK6154",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 54
+    },
+    "zip_codes": [
+      "60572"
+    ],
+    "geo": {
+      "lat": "7.577",
+      "lon": "80.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මහව",
+      "en": "Maho",
+      "slug": "maho-lk6124"
+    },
+    "code": {
+      "id": "LK6124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 68
+    },
+    "zip_codes": [
+      "60606"
+    ],
+    "geo": {
+      "lat": "7.8",
+      "lon": "80.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6157",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මල්ලවපිටිය",
+      "en": "Mallawapitiya",
+      "slug": "mallawapitiya-lk6157"
+    },
+    "code": {
+      "id": "LK6157",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 45
+    },
+    "zip_codes": [
+      "60013"
+    ],
+    "geo": {
+      "lat": "7.469",
+      "lon": "80.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6151",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාස්පොත",
+      "en": "Maspotha",
+      "slug": "maspotha-lk6151"
+    },
+    "code": {
+      "id": "LK6151",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 33
+    },
+    "zip_codes": [
+      "60004"
+    ],
+    "geo": {
+      "lat": "7.58",
+      "lon": "80.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6160",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාවතගම",
+      "en": "Mawathagama",
+      "slug": "mawathagama-lk6160"
+    },
+    "code": {
+      "id": "LK6160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 71
+    },
+    "zip_codes": [
+      "60058"
+    ],
+    "geo": {
+      "lat": "7.434",
+      "lon": "80.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6181",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නාරම්මල",
+      "en": "Narammala",
+      "slug": "narammala-lk6181"
+    },
+    "code": {
+      "id": "LK6181",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 54
+    },
+    "zip_codes": [
+      "60284"
+    ],
+    "geo": {
+      "lat": "7.398",
+      "lon": "80.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නිකවැරටිය",
+      "en": "Nikaweratiya",
+      "slug": "nikaweratiya-lk6121"
+    },
+    "code": {
+      "id": "LK6121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 42
+    },
+    "zip_codes": [
+      "60478"
+    ],
+    "geo": {
+      "lat": "7.771",
+      "lon": "80.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6148",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පඩුවස්නුවර නැගෙනහ",
+      "en": "Panduwasnuwara East",
+      "slug": "panduwasnuwara-east-lk6148"
+    },
+    "code": {
+      "id": "LK6148",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "60354"
+    ],
+    "geo": {
+      "lat": "7.559",
+      "lon": "80.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6145",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පඩුවස්නුවර බටහිර",
+      "en": "Panduwasnuwara West",
+      "slug": "panduwasnuwara-west-lk6145"
+    },
+    "code": {
+      "id": "LK6145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 67
+    },
+    "zip_codes": [
+      "60430"
+    ],
+    "geo": {
+      "lat": "7.585",
+      "lon": "80.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6178",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පන්නල",
+      "en": "Pannala",
+      "slug": "pannala-lk6178"
+    },
+    "code": {
+      "id": "LK6178",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 87
+    },
+    "zip_codes": [
+      "60160"
+    ],
+    "geo": {
+      "lat": "7.353",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6187",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පොල්ගහවෙල",
+      "en": "Polgahawela",
+      "slug": "polgahawela-lk6187"
+    },
+    "code": {
+      "id": "LK6187",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 84
+    },
+    "zip_codes": [
+      "60306"
+    ],
+    "geo": {
+      "lat": "7.379",
+      "lon": "80.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "පොල්පිතිගම",
+      "en": "Polpitigama",
+      "slug": "polpitigama-lk6127"
+    },
+    "code": {
+      "id": "LK6127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 82
+    },
+    "zip_codes": [
+      "60622"
+    ],
+    "geo": {
+      "lat": "7.822",
+      "lon": "80.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රස්නායකපුර",
+      "en": "Rasnayakapura",
+      "slug": "rasnayakapura-lk6118"
+    },
+    "code": {
+      "id": "LK6118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 28
+    },
+    "zip_codes": [
+      "60486"
+    ],
+    "geo": {
+      "lat": "7.764",
+      "lon": "80.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6163",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රිදිගම",
+      "en": "Rideegama",
+      "slug": "rideegama-lk6163"
+    },
+    "code": {
+      "id": "LK6163",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 113
+    },
+    "zip_codes": [
+      "21044"
+    ],
+    "geo": {
+      "lat": "7.524",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6175",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "උඩුබැද්දාව",
+      "en": "Udubaddawa",
+      "slug": "udubaddawa-lk6175"
+    },
+    "code": {
+      "id": "LK6175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 43
+    },
+    "zip_codes": [
+      "60250"
+    ],
+    "geo": {
+      "lat": "7.481",
+      "lon": "79.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වාරියපොල",
+      "en": "Wariyapola",
+      "slug": "wariyapola-lk6136"
+    },
+    "code": {
+      "id": "LK6136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 56
+    },
+    "zip_codes": [
+      "60461"
+    ],
+    "geo": {
+      "lat": "7.661",
+      "lon": "80.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6166",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වීරඹුගෙදර",
+      "en": "Weerabugedara",
+      "slug": "weerabugedara-lk6166"
+    },
+    "code": {
+      "id": "LK6166",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK61",
+      "level": 2,
+      "name": {
+        "local": "කුරුණෑගල දිස්ත්‍ර",
+        "en": "Kurunegala",
+        "slug": "kurunegala-lk61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "60094"
+    ],
+    "geo": {
+      "lat": "7.469",
+      "lon": "80.272"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

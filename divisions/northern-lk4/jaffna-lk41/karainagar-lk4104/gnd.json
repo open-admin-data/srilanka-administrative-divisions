@@ -1,0 +1,587 @@
+[
+  {
+    "id": "LK4104020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් මධ්‍යම",
+      "en": "Karainagar Centre",
+      "slug": "karainagar-centre-lk4104020"
+    },
+    "code": {
+      "id": "LK4104020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.748",
+      "lon": "79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් නැගෙනහ",
+      "en": "Karainagar East",
+      "slug": "karainagar-east-lk4104015"
+    },
+    "code": {
+      "id": "LK4104015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.729",
+      "lon": "79.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් උතුර",
+      "en": "Karainagar North",
+      "slug": "karainagar-north-lk4104005"
+    },
+    "code": {
+      "id": "LK4104005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.753",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් ඊසාන",
+      "en": "Karainagar North East",
+      "slug": "karainagar-north-east-lk4104010"
+    },
+    "code": {
+      "id": "LK4104010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.753",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් වයඹ",
+      "en": "Karainagar North West",
+      "slug": "karainagar-north-west-lk4104025"
+    },
+    "code": {
+      "id": "LK4104025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.752",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් දකුණ",
+      "en": "Karainagar South",
+      "slug": "karainagar-south-lk4104040"
+    },
+    "code": {
+      "id": "LK4104040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.712",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් ගිනිකො",
+      "en": "Karainagar South East",
+      "slug": "karainagar-south-east-lk4104035"
+    },
+    "code": {
+      "id": "LK4104035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.717",
+      "lon": "79.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් නිරිත",
+      "en": "Karainagar South West",
+      "slug": "karainagar-south-west-lk4104045"
+    },
+    "code": {
+      "id": "LK4104045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.722",
+      "lon": "79.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4104030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කාරෙයිනගර් බටහිර",
+      "en": "Karainagar West",
+      "slug": "karainagar-west-lk4104030"
+    },
+    "code": {
+      "id": "LK4104030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4104",
+      "level": 3,
+      "name": {
+        "local": "කාරෛනගර්",
+        "en": "Karainagar",
+        "slug": "karainagar-lk4104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4104",
+        "level": 3,
+        "name": {
+          "local": "කාරෛනගර්",
+          "en": "Karainagar",
+          "slug": "karainagar-lk4104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.744",
+      "lon": "79.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

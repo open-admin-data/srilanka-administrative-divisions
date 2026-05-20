@@ -1,0 +1,4812 @@
+[
+  {
+    "id": "LK6130220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹන්පොල",
+      "en": "Ambanpola",
+      "slug": "ambanpola-lk6130220"
+    },
+    "code": {
+      "id": "LK6130220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.621",
+      "lon": "80.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරගම",
+      "en": "Aragama",
+      "slug": "aragama-lk6130195"
+    },
+    "code": {
+      "id": "LK6130195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.596",
+      "lon": "80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බක්මීගොල්ල",
+      "en": "Bakmeegolla",
+      "slug": "bakmeegolla-lk6130360"
+    },
+    "code": {
+      "id": "LK6130360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.52",
+      "lon": "80.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බංඩිපොල",
+      "en": "Bandipola",
+      "slug": "bandipola-lk6130105"
+    },
+    "code": {
+      "id": "LK6130105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.641",
+      "lon": "80.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගමුව",
+      "en": "Bogamuwa",
+      "slug": "bogamuwa-lk6130315"
+    },
+    "code": {
+      "id": "LK6130315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60570"
+    ],
+    "geo": {
+      "lat": "7.556",
+      "lon": "80.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දරමිටිපල",
+      "en": "Daramitipola",
+      "slug": "daramitipola-lk6130235"
+    },
+    "code": {
+      "id": "LK6130235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60502"
+    ],
+    "geo": {
+      "lat": "7.584",
+      "lon": "80.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දීයාව",
+      "en": "Deeyawa",
+      "slug": "deeyawa-lk6130190"
+    },
+    "code": {
+      "id": "LK6130190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.603",
+      "lon": "80.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහෙල්ගමුව",
+      "en": "Dehelgamuwa",
+      "slug": "dehelgamuwa-lk6130305"
+    },
+    "code": {
+      "id": "LK6130305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.556",
+      "lon": "80.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දේවගිරිය",
+      "en": "Dewagiriya",
+      "slug": "dewagiriya-lk6130065"
+    },
+    "code": {
+      "id": "LK6130065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60546"
+    ],
+    "geo": {
+      "lat": "7.66",
+      "lon": "80.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිද්දෙණිය",
+      "en": "Diddeniya",
+      "slug": "diddeniya-lk6130020"
+    },
+    "code": {
+      "id": "LK6130020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60646"
+    ],
+    "geo": {
+      "lat": "7.687",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිග්ගලවත්ත",
+      "en": "Diggalawatta",
+      "slug": "diggalawatta-lk6130030"
+    },
+    "code": {
+      "id": "LK6130030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60544"
+    ],
+    "geo": {
+      "lat": "7.683",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියතුරේ",
+      "en": "Diyathure",
+      "slug": "diyathure-lk6130120"
+    },
+    "code": {
+      "id": "LK6130120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.654",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දොළුව",
+      "en": "Doluwa",
+      "slug": "doluwa-lk6130180"
+    },
+    "code": {
+      "id": "LK6130180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.622",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්කැටිගම",
+      "en": "Galketigama",
+      "slug": "galketigama-lk6130355"
+    },
+    "code": {
+      "id": "LK6130355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.526",
+      "lon": "80.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගනේගොඩ",
+      "en": "Ganegoda",
+      "slug": "ganegoda-lk6130095"
+    },
+    "code": {
+      "id": "LK6130095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.632",
+      "lon": "80.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩගම",
+      "en": "Godagama",
+      "slug": "godagama-lk6130245"
+    },
+    "code": {
+      "id": "LK6130245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.59",
+      "lon": "80.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොඩරත්මලේ",
+      "en": "Godarathmale",
+      "slug": "godarathmale-lk6130165"
+    },
+    "code": {
+      "id": "LK6130165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.619",
+      "lon": "80.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුරුස්ස",
+      "en": "Gurussa",
+      "slug": "gurussa-lk6130035"
+    },
+    "code": {
+      "id": "LK6130035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60552"
+    ],
+    "geo": {
+      "lat": "7.685",
+      "lon": "80.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හංගමුව",
+      "en": "Hangamuwa",
+      "slug": "hangamuwa-lk6130320"
+    },
+    "code": {
+      "id": "LK6130320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60499"
+    ],
+    "geo": {
+      "lat": "7.54",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනේගෙදර",
+      "en": "Henegedara",
+      "slug": "henegedara-lk6130345"
+    },
+    "code": {
+      "id": "LK6130345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.539",
+      "lon": "80.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිද්දන",
+      "en": "Hiddana",
+      "slug": "hiddana-lk6130240"
+    },
+    "code": {
+      "id": "LK6130240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.585",
+      "lon": "80.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිපව්ව",
+      "en": "Hipawwa",
+      "slug": "hipawwa-lk6130080"
+    },
+    "code": {
+      "id": "LK6130080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.631",
+      "lon": "80.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉබ්බාගමුව",
+      "en": "Ibbagamuwa",
+      "slug": "ibbagamuwa-lk6130300"
+    },
+    "code": {
+      "id": "LK6130300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.554",
+      "lon": "80.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ ගොකරැල්ල",
+      "en": "Ihala Gokarella",
+      "slug": "ihala-gokarella-lk6130205"
+    },
+    "code": {
+      "id": "LK6130205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.598",
+      "lon": "80.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉපලව",
+      "en": "Ipalawa",
+      "slug": "ipalawa-lk6130275"
+    },
+    "code": {
+      "id": "LK6130275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.57",
+      "lon": "80.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහටවෙල",
+      "en": "Kahatawela",
+      "slug": "kahatawela-lk6130155"
+    },
+    "code": {
+      "id": "LK6130155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.626",
+      "lon": "80.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙගෙදර",
+      "en": "Kandegedara",
+      "slug": "kandegedara-lk6130215"
+    },
+    "code": {
+      "id": "LK6130215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.609",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුලව",
+      "en": "Kandulawa",
+      "slug": "kandulawa-lk6130270"
+    },
+    "code": {
+      "id": "LK6130270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.572",
+      "lon": "80.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරඳගොල්ල",
+      "en": "Karandagolla",
+      "slug": "karandagolla-lk6130150"
+    },
+    "code": {
+      "id": "LK6130150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.633",
+      "lon": "80.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුපොත",
+      "en": "Katupotha",
+      "slug": "katupotha-lk6130070"
+    },
+    "code": {
+      "id": "LK6130070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60549"
+    ],
+    "geo": {
+      "lat": "7.678",
+      "lon": "80.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දවල",
+      "en": "Kendawala",
+      "slug": "kendawala-lk6130135"
+    },
+    "code": {
+      "id": "LK6130135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.635",
+      "lon": "80.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඹුල්වානාඔය",
+      "en": "Kimbulwana Oya",
+      "slug": "kimbulwana-oya-lk6130010"
+    },
+    "code": {
+      "id": "LK6130010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60549"
+    ],
+    "geo": {
+      "lat": "7.699",
+      "lon": "80.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබමුණ",
+      "en": "Kiribamuna",
+      "slug": "kiribamuna-lk6130250"
+    },
+    "code": {
+      "id": "LK6130250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.587",
+      "lon": "80.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිදිගල්ල",
+      "en": "Kirindigalla",
+      "slug": "kirindigalla-lk6130340"
+    },
+    "code": {
+      "id": "LK6130340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60502"
+    ],
+    "geo": {
+      "lat": "7.555",
+      "lon": "80.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹල්අංග",
+      "en": "Kumbalanga",
+      "slug": "kumbalanga-lk6130365"
+    },
+    "code": {
+      "id": "LK6130365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60036"
+    ],
+    "geo": {
+      "lat": "7.515",
+      "lon": "80.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලේනව",
+      "en": "Lenawa",
+      "slug": "lenawa-lk6130100"
+    },
+    "code": {
+      "id": "LK6130100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.634",
+      "lon": "80.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මඩිගේදේතිලිඅංග",
+      "en": "Madigedethilianga",
+      "slug": "madigedethilianga-lk6130350"
+    },
+    "code": {
+      "id": "LK6130350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60040"
+    ],
+    "geo": {
+      "lat": "7.533",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහගම",
+      "en": "Mahagama",
+      "slug": "mahagama-lk6130140"
+    },
+    "code": {
+      "id": "LK6130140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.627",
+      "lon": "80.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහමූකලන්යාය",
+      "en": "Mahamookalanyaya",
+      "slug": "mahamookalanyaya-lk6130310"
+    },
+    "code": {
+      "id": "LK6130310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.559",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මානපාය",
+      "en": "Manapaya",
+      "slug": "manapaya-lk6130175"
+    },
+    "code": {
+      "id": "LK6130175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.612",
+      "lon": "80.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගම්පොල",
+      "en": "Medagampola",
+      "slug": "medagampola-lk6130210"
+    },
+    "code": {
+      "id": "LK6130210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.611",
+      "lon": "80.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදගෙදර",
+      "en": "Medagedara",
+      "slug": "medagedara-lk6130290"
+    },
+    "code": {
+      "id": "LK6130290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60502"
+    ],
+    "geo": {
+      "lat": "7.576",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැදමුල්ල",
+      "en": "Medamulla",
+      "slug": "medamulla-lk6130115"
+    },
+    "code": {
+      "id": "LK6130115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.646",
+      "lon": "80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද්දේකැටිය",
+      "en": "Meddeketiya",
+      "slug": "meddeketiya-lk6130225"
+    },
+    "code": {
+      "id": "LK6130225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.608",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෙගොඩදියතුරේ",
+      "en": "Megodadiyathure",
+      "slug": "megodadiyathure-lk6130125"
+    },
+    "code": {
+      "id": "LK6130125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.643",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරුතව",
+      "en": "Muruthawa",
+      "slug": "muruthawa-lk6130265"
+    },
+    "code": {
+      "id": "LK6130265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.568",
+      "lon": "80.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාබැට",
+      "en": "Nabeta",
+      "slug": "nabeta-lk6130050"
+    },
+    "code": {
+      "id": "LK6130050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.669",
+      "lon": "80.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීරම්මුල්ල",
+      "en": "Neerammulla",
+      "slug": "neerammulla-lk6130060"
+    },
+    "code": {
+      "id": "LK6130060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60546"
+    ],
+    "geo": {
+      "lat": "7.659",
+      "lon": "80.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැකැත්ත",
+      "en": "Neketta",
+      "slug": "neketta-lk6130160"
+    },
+    "code": {
+      "id": "LK6130160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.617",
+      "lon": "80.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නෙල්ලිය",
+      "en": "Nelliya",
+      "slug": "nelliya-lk6130015"
+    },
+    "code": {
+      "id": "LK6130015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60549"
+    ],
+    "geo": {
+      "lat": "7.691",
+      "lon": "80.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැඹිලිකුඹුර",
+      "en": "Nembilikumbura",
+      "slug": "nembilikumbura-lk6130370"
+    },
+    "code": {
+      "id": "LK6130370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60038"
+    ],
+    "geo": {
+      "lat": "7.522",
+      "lon": "80.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නින්දපැල්ල",
+      "en": "Nindapella",
+      "slug": "nindapella-lk6130200"
+    },
+    "code": {
+      "id": "LK6130200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.607",
+      "lon": "80.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕමාරගොල්ල",
+      "en": "Omaragolla",
+      "slug": "omaragolla-lk6130040"
+    },
+    "code": {
+      "id": "LK6130040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21214"
+    ],
+    "geo": {
+      "lat": "7.696",
+      "lon": "80.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්ලියද්ද",
+      "en": "Panliyadda",
+      "slug": "panliyadda-lk6130045"
+    },
+    "code": {
+      "id": "LK6130045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "21156"
+    ],
+    "geo": {
+      "lat": "7.674",
+      "lon": "80.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නල",
+      "en": "Pannala",
+      "slug": "pannala-lk6130330"
+    },
+    "code": {
+      "id": "LK6130330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.538",
+      "lon": "80.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පේද්දව",
+      "en": "Peddawa",
+      "slug": "peddawa-lk6130260"
+    },
+    "code": {
+      "id": "LK6130260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60570"
+    ],
+    "geo": {
+      "lat": "7.572",
+      "lon": "80.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරිය කඩුනැලව",
+      "en": "Periyakadunelawa",
+      "slug": "periyakadunelawa-lk6130255"
+    },
+    "code": {
+      "id": "LK6130255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.583",
+      "lon": "80.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටපහමුන",
+      "en": "Pitapahamuna",
+      "slug": "pitapahamuna-lk6130110"
+    },
+    "code": {
+      "id": "LK6130110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.642",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්ගොල්ල",
+      "en": "Polgolla",
+      "slug": "polgolla-lk6130280"
+    },
+    "code": {
+      "id": "LK6130280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60502"
+    ],
+    "geo": {
+      "lat": "7.578",
+      "lon": "80.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොල්කටුව",
+      "en": "Polkatuwa",
+      "slug": "polkatuwa-lk6130025"
+    },
+    "code": {
+      "id": "LK6130025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60552"
+    ],
+    "geo": {
+      "lat": "7.705",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුදුක්කුලම",
+      "en": "Pudukkulama",
+      "slug": "pudukkulama-lk6130170"
+    },
+    "code": {
+      "id": "LK6130170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60500"
+    ],
+    "geo": {
+      "lat": "7.618",
+      "lon": "80.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුස්වැල්ලේගම",
+      "en": "Puswellegama",
+      "slug": "puswellegama-lk6130145"
+    },
+    "code": {
+      "id": "LK6130145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60540"
+    ],
+    "geo": {
+      "lat": "7.632",
+      "lon": "80.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාගෙදර",
+      "en": "Ragedara",
+      "slug": "ragedara-lk6130130"
+    },
+    "code": {
+      "id": "LK6130130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "50261"
+    ],
+    "geo": {
+      "lat": "7.644",
+      "lon": "80.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සියඹලාවැහැර",
+      "en": "Siyambalawehera",
+      "slug": "siyambalawehera-lk6130230"
+    },
+    "code": {
+      "id": "LK6130230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60650"
+    ],
+    "geo": {
+      "lat": "7.6",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්ගොඩපිටිය",
+      "en": "Thalgodapitiya",
+      "slug": "thalgodapitiya-lk6130295"
+    },
+    "code": {
+      "id": "LK6130295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.557",
+      "lon": "80.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තම්මිට",
+      "en": "Thammita",
+      "slug": "thammita-lk6130085"
+    },
+    "code": {
+      "id": "LK6130085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.636",
+      "lon": "80.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තිහව",
+      "en": "Thihawa",
+      "slug": "thihawa-lk6130090"
+    },
+    "code": {
+      "id": "LK6130090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60506"
+    ],
+    "geo": {
+      "lat": "7.638",
+      "lon": "80.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩතම්මිට",
+      "en": "Udathammita",
+      "slug": "udathammita-lk6130285"
+    },
+    "code": {
+      "id": "LK6130285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60502"
+    ],
+    "geo": {
+      "lat": "7.573",
+      "lon": "80.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩවෙල",
+      "en": "Udawela",
+      "slug": "udawela-lk6130335"
+    },
+    "code": {
+      "id": "LK6130335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.54",
+      "lon": "80.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඹුල්වානාඔය යාය 3",
+      "en": "Unit 3",
+      "slug": "unit-3-lk6130075"
+    },
+    "code": {
+      "id": "LK6130075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60546"
+    ],
+    "geo": {
+      "lat": "7.658",
+      "lon": "80.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්සව",
+      "en": "Ussawa",
+      "slug": "ussawa-lk6130055"
+    },
+    "code": {
+      "id": "LK6130055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60546"
+    ],
+    "geo": {
+      "lat": "7.667",
+      "lon": "80.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වඩුපල",
+      "en": "Wadupola",
+      "slug": "wadupola-lk6130325"
+    },
+    "code": {
+      "id": "LK6130325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60052"
+    ],
+    "geo": {
+      "lat": "7.547",
+      "lon": "80.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙල්ගාල",
+      "en": "Welgala",
+      "slug": "welgala-lk6130005"
+    },
+    "code": {
+      "id": "LK6130005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60549"
+    ],
+    "geo": {
+      "lat": "7.691",
+      "lon": "80.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6130185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑවලගම",
+      "en": "Wewalagama",
+      "slug": "wewalagama-lk6130185"
+    },
+    "code": {
+      "id": "LK6130185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6130",
+      "level": 3,
+      "name": {
+        "local": "ඉබ්බාගමුව",
+        "en": "Ibbagamuwa",
+        "slug": "ibbagamuwa-lk6130"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK61",
+        "level": 2,
+        "name": {
+          "local": "කුරුණෑගල දිස්ත්‍ර",
+          "en": "Kurunegala",
+          "slug": "kurunegala-lk61"
+        }
+      },
+      {
+        "id": "LK6130",
+        "level": 3,
+        "name": {
+          "local": "ඉබ්බාගමුව",
+          "en": "Ibbagamuwa",
+          "slug": "ibbagamuwa-lk6130"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60580"
+    ],
+    "geo": {
+      "lat": "7.604",
+      "lon": "80.42"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

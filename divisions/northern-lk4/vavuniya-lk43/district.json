@@ -1,0 +1,50 @@
+{
+  "id": "LK43",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "වවුනියා දිස්ත්‍රි",
+    "en": "Vavuniya",
+    "slug": "vavuniya-lk43"
+  },
+  "code": {
+    "id": "LK43",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK4",
+    "level": 1,
+    "name": {
+      "local": "උතුරු පළාත",
+      "en": "Northern",
+      "slug": "northern-lk4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK4",
+      "level": 1,
+      "name": {
+        "local": "උතුරු පළාත",
+        "en": "Northern",
+        "slug": "northern-lk4"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 4,
+    "gnd": 102
+  },
+  "zip_codes": [
+    "43000"
+  ],
+  "geo": {
+    "lat": "8.836",
+    "lon": "80.486"
+  },
+  "metadata": {},
+  "source": {}
+}

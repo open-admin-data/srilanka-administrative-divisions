@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "LK3145",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අක්මීමණ",
+      "en": "Akmeemana",
+      "slug": "akmeemana-lk3145"
+    },
+    "code": {
+      "id": "LK3145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 63
+    },
+    "zip_codes": [
+      "80046"
+    ],
+    "geo": {
+      "lat": "6.054",
+      "lon": "80.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3133",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අම්බලන්ගොඩ",
+      "en": "Ambalangoda",
+      "slug": "ambalangoda-lk3133"
+    },
+    "code": {
+      "id": "LK3133",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "80320"
+    ],
+    "geo": {
+      "lat": "6.214",
+      "lon": "80.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3127",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බද්දේගම",
+      "en": "Baddegama",
+      "slug": "baddegama-lk3127"
+    },
+    "code": {
+      "id": "LK3127",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 48
+    },
+    "zip_codes": [
+      "80200"
+    ],
+    "geo": {
+      "lat": "6.14",
+      "lon": "80.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3106",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බලපිටිය",
+      "en": "Balapitiya",
+      "slug": "balapitiya-lk3106"
+    },
+    "code": {
+      "id": "LK3106",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "80562"
+    ],
+    "geo": {
+      "lat": "6.307",
+      "lon": "80.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3103",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බෙන්තොට",
+      "en": "Bentota",
+      "slug": "bentota-lk3103"
+    },
+    "code": {
+      "id": "LK3103",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "80508"
+    ],
+    "geo": {
+      "lat": "6.389",
+      "lon": "80.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3142",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බෝපෙ-පෝද්දල",
+      "en": "Bope-Poddala",
+      "slug": "bope-poddala-lk3142"
+    },
+    "code": {
+      "id": "LK3142",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "80042"
+    ],
+    "geo": {
+      "lat": "6.087",
+      "lon": "80.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3112",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඇල්පිටිය",
+      "en": "Elpitiya",
+      "slug": "elpitiya-lk3112"
+    },
+    "code": {
+      "id": "LK3112",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "80400"
+    ],
+    "geo": {
+      "lat": "6.286",
+      "lon": "80.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3139",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කඩවත්සතර",
+      "en": "Galle 4 Gravets",
+      "slug": "galle-4-gravets-lk3139"
+    },
+    "code": {
+      "id": "LK3139",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 50
+    },
+    "zip_codes": [
+      "80000"
+    ],
+    "geo": {
+      "lat": "6.057",
+      "lon": "80.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3134",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගෝනපීනුවල",
+      "en": "Gonapinuwala",
+      "slug": "gonapinuwala-lk3134"
+    },
+    "code": {
+      "id": "LK3134",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 19
+    },
+    "zip_codes": [
+      "80332"
+    ],
+    "geo": {
+      "lat": "6.168",
+      "lon": "80.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3154",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හබරාදුව",
+      "en": "Habaraduwa",
+      "slug": "habaraduwa-lk3154"
+    },
+    "code": {
+      "id": "LK3154",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 59
+    },
+    "zip_codes": [
+      "80630"
+    ],
+    "geo": {
+      "lat": "6.001",
+      "lon": "80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3136",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "හික්කඩුව",
+      "en": "Hikkaduwa",
+      "slug": "hikkaduwa-lk3136"
+    },
+    "code": {
+      "id": "LK3136",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 27
+    },
+    "zip_codes": [
+      "80244"
+    ],
+    "geo": {
+      "lat": "6.124",
+      "lon": "80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3151",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ඉමදුව",
+      "en": "Imaduwa",
+      "slug": "imaduwa-lk3151"
+    },
+    "code": {
+      "id": "LK3151",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 43
+    },
+    "zip_codes": [
+      "80654"
+    ],
+    "geo": {
+      "lat": "6.032",
+      "lon": "80.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3109",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කරන්දෙනිය",
+      "en": "Karandeniya",
+      "slug": "karandeniya-lk3109"
+    },
+    "code": {
+      "id": "LK3109",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 40
+    },
+    "zip_codes": [
+      "80350"
+    ],
+    "geo": {
+      "lat": "6.311",
+      "lon": "80.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3160",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාදම්පාගම",
+      "en": "Madampagama",
+      "slug": "madampagama-lk3160"
+    },
+    "code": {
+      "id": "LK3160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "80312"
+    ],
+    "geo": {
+      "lat": "6.193",
+      "lon": "80.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3124",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නාගොඩ",
+      "en": "Nagoda",
+      "slug": "nagoda-lk3124"
+    },
+    "code": {
+      "id": "LK3124",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 53
+    },
+    "zip_codes": [
+      "80070"
+    ],
+    "geo": {
+      "lat": "6.21",
+      "lon": "80.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3121",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නෙළුව",
+      "en": "Neluwa",
+      "slug": "neluwa-lk3121"
+    },
+    "code": {
+      "id": "LK3121",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 34
+    },
+    "zip_codes": [
+      "80084"
+    ],
+    "geo": {
+      "lat": "6.355",
+      "lon": "80.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3115",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "නියාගම",
+      "en": "Niyagama",
+      "slug": "niyagama-lk3115"
+    },
+    "code": {
+      "id": "LK3115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 34
+    },
+    "zip_codes": [
+      "80216"
+    ],
+    "geo": {
+      "lat": "6.292",
+      "lon": "80.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3163",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රත්ගම",
+      "en": "Rathgama",
+      "slug": "rathgama-lk3163"
+    },
+    "code": {
+      "id": "LK3163",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "80260"
+    ],
+    "geo": {
+      "lat": "6.099",
+      "lon": "80.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3118",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "තවලම",
+      "en": "Thawalama",
+      "slug": "thawalama-lk3118"
+    },
+    "code": {
+      "id": "LK3118",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 36
+    },
+    "zip_codes": [
+      "80148"
+    ],
+    "geo": {
+      "lat": "6.306",
+      "lon": "80.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3157",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වඳුරාඹ",
+      "en": "Wanduramba",
+      "slug": "wanduramba-lk3157"
+    },
+    "code": {
+      "id": "LK3157",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 22
+    },
+    "zip_codes": [
+      "80100"
+    ],
+    "geo": {
+      "lat": "6.125",
+      "lon": "80.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3130",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වැලිවිටිය-දිවිතුර",
+      "en": "Welivitiya-Divitura",
+      "slug": "welivitiya-divitura-lk3130"
+    },
+    "code": {
+      "id": "LK3130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 20
+    },
+    "zip_codes": [
+      "80204"
+    ],
+    "geo": {
+      "lat": "6.217",
+      "lon": "80.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK3148",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "යක්කලමුල්ල",
+      "en": "Yakkalamulla",
+      "slug": "yakkalamulla-lk3148"
+    },
+    "code": {
+      "id": "LK3148",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK3",
+        "level": 1,
+        "name": {
+          "local": "දකුණු පළාත",
+          "en": "Southern",
+          "slug": "southern-lk3"
+        }
+      },
+      {
+        "id": "LK31",
+        "level": 2,
+        "name": {
+          "local": "ගාල්ල දිස්ත්‍රික්",
+          "en": "Galle",
+          "slug": "galle-lk31"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 44
+    },
+    "zip_codes": [
+      "80150"
+    ],
+    "geo": {
+      "lat": "6.109",
+      "lon": "80.358"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

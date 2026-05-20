@@ -1,0 +1,31 @@
+{
+  "id": "LK9",
+  "level": 1,
+  "level_name": {
+    "local": "පළාත",
+    "en": "Province"
+  },
+  "name": {
+    "local": "සබරගමුව පළාත",
+    "en": "Sabaragamuwa",
+    "slug": "sabaragamuwa-lk9"
+  },
+  "code": {
+    "id": "LK9",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "gnd": 1148,
+    "dsd": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.813",
+    "lon": "80.335"
+  },
+  "metadata": {},
+  "source": {}
+}

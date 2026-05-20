@@ -1,0 +1,2732 @@
+[
+  {
+    "id": "LK1133005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඟුලාන උතුර",
+      "en": "Angulana North",
+      "slug": "angulana-north-lk1133005"
+    },
+    "code": {
+      "id": "LK1133005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.802",
+      "lon": "79.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඟුලාන දකුණ",
+      "en": "Angulana South",
+      "slug": "angulana-south-lk1133055"
+    },
+    "code": {
+      "id": "LK1133055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.797",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරුපන",
+      "en": "Borupana",
+      "slug": "borupana-lk1133035"
+    },
+    "code": {
+      "id": "LK1133035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10290"
+    ],
+    "geo": {
+      "lat": "6.813",
+      "lon": "79.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දහම්පුර",
+      "en": "Dahampura",
+      "slug": "dahampura-lk1133025"
+    },
+    "code": {
+      "id": "LK1133025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.803",
+      "lon": "79.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩ උයන මධ්‍යම",
+      "en": "Egoda Uyana Central",
+      "slug": "egoda-uyana-central-lk1133205"
+    },
+    "code": {
+      "id": "LK1133205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.728",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩ උයන උතුර",
+      "en": "Egoda Uyana North",
+      "slug": "egoda-uyana-north-lk1133200"
+    },
+    "code": {
+      "id": "LK1133200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.735",
+      "lon": "79.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එගොඩ උයන දකුණ",
+      "en": "Egoda Uyana South",
+      "slug": "egoda-uyana-south-lk1133210"
+    },
+    "code": {
+      "id": "LK1133210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.721",
+      "lon": "79.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඩම",
+      "en": "Idama",
+      "slug": "idama-lk1133115"
+    },
+    "code": {
+      "id": "LK1133115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.78",
+      "lon": "79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිබැද්ද නැගෙනහිර",
+      "en": "Indibedda East",
+      "slug": "indibedda-east-lk1133155"
+    },
+    "code": {
+      "id": "LK1133155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.775",
+      "lon": "79.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඳිබැද්ද බටහිර",
+      "en": "Indibedda West",
+      "slug": "indibedda-west-lk1133130"
+    },
+    "code": {
+      "id": "LK1133130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.778",
+      "lon": "79.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩලාන",
+      "en": "Kadalana",
+      "slug": "kadalana-lk1133105"
+    },
+    "code": {
+      "id": "LK1133105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "79.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්දෙමුල්ල",
+      "en": "Kaldemulla",
+      "slug": "kaldemulla-lk1133010"
+    },
+    "code": {
+      "id": "LK1133010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10370"
+    ],
+    "geo": {
+      "lat": "6.806",
+      "lon": "79.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුබැද්ද",
+      "en": "Katubedda",
+      "slug": "katubedda-lk1133090"
+    },
+    "code": {
+      "id": "LK1133090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.8",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකුරුන්ද උතුර",
+      "en": "Katukurunda North",
+      "slug": "katukurunda-north-lk1133190"
+    },
+    "code": {
+      "id": "LK1133190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.747",
+      "lon": "79.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකුරුන්ද දකුණ",
+      "en": "Katukurunda South",
+      "slug": "katukurunda-south-lk1133195"
+    },
+    "code": {
+      "id": "LK1133195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.741",
+      "lon": "79.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරළවැල්ල නැගෙනහි",
+      "en": "Koralawella East",
+      "slug": "koralawella-east-lk1133175"
+    },
+    "code": {
+      "id": "LK1133175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.762",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරළවැල්ල උතුර",
+      "en": "Koralawella North",
+      "slug": "koralawella-north-lk1133170"
+    },
+    "code": {
+      "id": "LK1133170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.761",
+      "lon": "79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරළවැල්ල දකුණ",
+      "en": "Koralawella South",
+      "slug": "koralawella-south-lk1133185"
+    },
+    "code": {
+      "id": "LK1133185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.752",
+      "lon": "79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොරළවැල්ල බටහිර",
+      "en": "Koralawella West",
+      "slug": "koralawella-west-lk1133180"
+    },
+    "code": {
+      "id": "LK1133180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.756",
+      "lon": "79.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩුවාමුල්ල",
+      "en": "Kuduwamulla",
+      "slug": "kuduwamulla-lk1133085"
+    },
+    "code": {
+      "id": "LK1133085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.795",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලක්ෂපතිය මධ්‍යම",
+      "en": "Lakshapathiya Central",
+      "slug": "lakshapathiya-central-lk1133050"
+    },
+    "code": {
+      "id": "LK1133050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.796",
+      "lon": "79.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලක්ෂපතිය උතුර",
+      "en": "Lakshapathiya North",
+      "slug": "lakshapathiya-north-lk1133045"
+    },
+    "code": {
+      "id": "LK1133045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.801",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලක්ෂපතිය දකුණ",
+      "en": "Lakshapathiya South",
+      "slug": "lakshapathiya-south-lk1133080"
+    },
+    "code": {
+      "id": "LK1133080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.794",
+      "lon": "79.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මෝල්පේ",
+      "en": "Molpe",
+      "slug": "molpe-lk1133095"
+    },
+    "code": {
+      "id": "LK1133095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.792",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුමුල්ල නැගෙනහ",
+      "en": "Moratumulla East",
+      "slug": "moratumulla-east-lk1133135"
+    },
+    "code": {
+      "id": "LK1133135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.784",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුමුල්ල උතුර",
+      "en": "Moratumulla North",
+      "slug": "moratumulla-north-lk1133100"
+    },
+    "code": {
+      "id": "LK1133100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.79",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුමුල්ල බටහිර",
+      "en": "Moratumulla West",
+      "slug": "moratumulla-west-lk1133140"
+    },
+    "code": {
+      "id": "LK1133140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.781",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුවැල්ල උතුර",
+      "en": "Moratuwella North",
+      "slug": "moratuwella-north-lk1133160"
+    },
+    "code": {
+      "id": "LK1133160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.775",
+      "lon": "79.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුවැල්ල දකුණ",
+      "en": "Moratuwella South",
+      "slug": "moratuwella-south-lk1133125"
+    },
+    "code": {
+      "id": "LK1133125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.768",
+      "lon": "79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරටුවැල්ල බටහිර",
+      "en": "Moratuwella West",
+      "slug": "moratuwella-west-lk1133165"
+    },
+    "code": {
+      "id": "LK1133165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.767",
+      "lon": "79.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාවතාවත්ත නැගෙනහි",
+      "en": "Rawathawatta East",
+      "slug": "rawathawatta-east-lk1133075"
+    },
+    "code": {
+      "id": "LK1133075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.793",
+      "lon": "79.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාවතාවත්ත දකුණ",
+      "en": "Rawathawatta South",
+      "slug": "rawathawatta-south-lk1133070"
+    },
+    "code": {
+      "id": "LK1133070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.786",
+      "lon": "79.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රාවතාවත්ත බටහිර",
+      "en": "Rawathawatta West",
+      "slug": "rawathawatta-west-lk1133110"
+    },
+    "code": {
+      "id": "LK1133110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.789",
+      "lon": "79.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සොයිසාපුර උතුර",
+      "en": "Soysapura North",
+      "slug": "soysapura-north-lk1133015"
+    },
+    "code": {
+      "id": "LK1133015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "79.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සොයිසාපුර දකුණ",
+      "en": "Soysapura South",
+      "slug": "soysapura-south-lk1133020"
+    },
+    "code": {
+      "id": "LK1133020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "79.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලවල උතුර",
+      "en": "Thelawala North",
+      "slug": "thelawala-north-lk1133030"
+    },
+    "code": {
+      "id": "LK1133030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.809",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෙලවල දකුණ",
+      "en": "Thelawala South",
+      "slug": "thelawala-south-lk1133040"
+    },
+    "code": {
+      "id": "LK1133040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.804",
+      "lon": "79.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උස්වත්ත",
+      "en": "Uswatta",
+      "slug": "uswatta-lk1133120"
+    },
+    "code": {
+      "id": "LK1133120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.774",
+      "lon": "79.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයන උතුර",
+      "en": "Uyana North",
+      "slug": "uyana-north-lk1133065"
+    },
+    "code": {
+      "id": "LK1133065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.791",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයන දකුණ",
+      "en": "Uyana South",
+      "slug": "uyana-south-lk1133060"
+    },
+    "code": {
+      "id": "LK1133060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.783",
+      "lon": "79.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විල්ලෝරාවත්ත නැගෙ",
+      "en": "Villorawatta East",
+      "slug": "villorawatta-east-lk1133145"
+    },
+    "code": {
+      "id": "LK1133145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.785",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1133150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විල්ලෝරාවත්ත බටහි",
+      "en": "Villorawatta West",
+      "slug": "villorawatta-west-lk1133150"
+    },
+    "code": {
+      "id": "LK1133150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1133",
+      "level": 3,
+      "name": {
+        "local": "මොරටුව",
+        "en": "Moratuwa",
+        "slug": "moratuwa-lk1133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK11",
+        "level": 2,
+        "name": {
+          "local": "කොළඹ දිස්ත්‍රික්ක",
+          "en": "Colombo",
+          "slug": "colombo-lk11"
+        }
+      },
+      {
+        "id": "LK1133",
+        "level": 3,
+        "name": {
+          "local": "මොරටුව",
+          "en": "Moratuwa",
+          "slug": "moratuwa-lk1133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10302"
+    ],
+    "geo": {
+      "lat": "6.785",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

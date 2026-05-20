@@ -1,0 +1,50 @@
+{
+  "id": "LK51",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මඩකලපුව දිස්ත්‍රි",
+    "en": "Batticaloa",
+    "slug": "batticaloa-lk51"
+  },
+  "code": {
+    "id": "LK51",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK5",
+    "level": 1,
+    "name": {
+      "local": "නැගෙනහිර පළාත",
+      "en": "Eastern",
+      "slug": "eastern-lk5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 14,
+    "gnd": 368
+  },
+  "zip_codes": [
+    "30424"
+  ],
+  "geo": {
+    "lat": "7.834",
+    "lon": "81.386"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK5245",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "තිරුක්කෝවිල්",
+    "en": "Tirukkovil",
+    "slug": "tirukkovil-lk5245"
+  },
+  "code": {
+    "id": "LK5245",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK52",
+    "level": 2,
+    "name": {
+      "local": "අම්පාර දිස්ත්‍රික",
+      "en": "Ampara",
+      "slug": "ampara-lk52"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK5",
+      "level": 1,
+      "name": {
+        "local": "නැගෙනහිර පළාත",
+        "en": "Eastern",
+        "slug": "eastern-lk5"
+      }
+    },
+    {
+      "id": "LK52",
+      "level": 2,
+      "name": {
+        "local": "අම්පාර දිස්ත්‍රික",
+        "en": "Ampara",
+        "slug": "ampara-lk52"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 22
+  },
+  "zip_codes": [
+    "32420"
+  ],
+  "geo": {
+    "lat": "7.096",
+    "lon": "81.784"
+  },
+  "metadata": {},
+  "source": {}
+}

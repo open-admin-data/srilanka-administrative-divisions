@@ -1,0 +1,3382 @@
+[
+  {
+    "id": "LK6245230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලුත්තොට",
+      "en": "Aluttota",
+      "slug": "aluttota-lk6245230"
+    },
+    "code": {
+      "id": "LK6245230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.285",
+      "lon": "79.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්පිටිය නැගෙනහ",
+      "en": "Angampitiya East",
+      "slug": "angampitiya-east-lk6245220"
+    },
+    "code": {
+      "id": "LK6245220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.291",
+      "lon": "79.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අංගම්පිටිය බටහිර",
+      "en": "Angampitiya West",
+      "slug": "angampitiya-west-lk6245225"
+    },
+    "code": {
+      "id": "LK6245225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.287",
+      "lon": "79.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩිරිප්පුව නැගෙ",
+      "en": "Bandirippuwa East",
+      "slug": "bandirippuwa-east-lk6245135"
+    },
+    "code": {
+      "id": "LK6245135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.324",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩිරිප්පුව උතුර",
+      "en": "Bandirippuwa North",
+      "slug": "bandirippuwa-north-lk6245095"
+    },
+    "code": {
+      "id": "LK6245095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.332",
+      "lon": "79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බණ්ඩිරිප්පුව බටහි",
+      "en": "Bandirippuwa West",
+      "slug": "bandirippuwa-west-lk6245100"
+    },
+    "code": {
+      "id": "LK6245100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.331",
+      "lon": "79.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලාන",
+      "en": "Bolana",
+      "slug": "bolana-lk6245250"
+    },
+    "code": {
+      "id": "LK6245250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.279",
+      "lon": "79.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝලවත්ත",
+      "en": "Bolawatta",
+      "slug": "bolawatta-lk6245205"
+    },
+    "code": {
+      "id": "LK6245205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.298",
+      "lon": "79.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ස නැගෙනහිර",
+      "en": "Boralessa East",
+      "slug": "boralessa-east-lk6245175"
+    },
+    "code": {
+      "id": "LK6245175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "79.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ස උතුර",
+      "en": "Boralessa North",
+      "slug": "boralessa-north-lk6245170"
+    },
+    "code": {
+      "id": "LK6245170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.319",
+      "lon": "79.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ස දකුණ",
+      "en": "Boralessa South",
+      "slug": "boralessa-south-lk6245180"
+    },
+    "code": {
+      "id": "LK6245180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.312",
+      "lon": "79.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බොරලැස්ස බටහිර",
+      "en": "Boralessa West",
+      "slug": "boralessa-west-lk6245165"
+    },
+    "code": {
+      "id": "LK6245165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.32",
+      "lon": "79.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුම්මලදෙණිය නැගෙන",
+      "en": "Dummaladeniya East",
+      "slug": "dummaladeniya-east-lk6245140"
+    },
+    "code": {
+      "id": "LK6245140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.323",
+      "lon": "79.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුම්මලදෙණිය උතුර",
+      "en": "Dummaladeniya North",
+      "slug": "dummaladeniya-north-lk6245130"
+    },
+    "code": {
+      "id": "LK6245130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.328",
+      "lon": "79.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුම්මලදෙණිය දකුණ",
+      "en": "Dummaladeniya South",
+      "slug": "dummaladeniya-south-lk6245145"
+    },
+    "code": {
+      "id": "LK6245145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.321",
+      "lon": "79.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දුම්මලදෙණිය බටහිර",
+      "en": "Dummaladeniya West",
+      "slug": "dummaladeniya-west-lk6245120"
+    },
+    "code": {
+      "id": "LK6245120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "79.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හනතොටුපල",
+      "en": "Hanathotupola",
+      "slug": "hanathotupola-lk6245160"
+    },
+    "code": {
+      "id": "LK6245160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.313",
+      "lon": "79.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවත",
+      "en": "Kadawatha",
+      "slug": "kadawatha-lk6245115"
+    },
+    "code": {
+      "id": "LK6245115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "79.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කම්මල",
+      "en": "Kammala",
+      "slug": "kammala-lk6245215"
+    },
+    "code": {
+      "id": "LK6245215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.297",
+      "lon": "79.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලින්ජාඩිය නැගෙන",
+      "en": "Kolinjadiya East",
+      "slug": "kolinjadiya-east-lk6245050"
+    },
+    "code": {
+      "id": "LK6245050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.35",
+      "lon": "79.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලින්ජාඩිය උතුර",
+      "en": "Kolinjadiya North",
+      "slug": "kolinjadiya-north-lk6245010"
+    },
+    "code": {
+      "id": "LK6245010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "79.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලින්ජාඩිය දකුණ",
+      "en": "Kolinjadiya South",
+      "slug": "kolinjadiya-south-lk6245055"
+    },
+    "code": {
+      "id": "LK6245055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.35",
+      "lon": "79.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොලින්ජාඩිය බටහිර",
+      "en": "Kolinjadiya West",
+      "slug": "kolinjadiya-west-lk6245005"
+    },
+    "code": {
+      "id": "LK6245005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.354",
+      "lon": "79.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණුවිල නැගෙනහිර",
+      "en": "Lunuvila East",
+      "slug": "lunuvila-east-lk6245025"
+    },
+    "code": {
+      "id": "LK6245025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.356",
+      "lon": "79.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණුවිල දකුණ",
+      "en": "Lunuvila South",
+      "slug": "lunuvila-south-lk6245090"
+    },
+    "code": {
+      "id": "LK6245090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "79.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලුණුවිල බටහිර",
+      "en": "Lunuvila West",
+      "slug": "lunuvila-west-lk6245040"
+    },
+    "code": {
+      "id": "LK6245040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.351",
+      "lon": "79.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද දුම්මලදෙණිය",
+      "en": "Meda Dummaladeniya",
+      "slug": "meda-dummaladeniya-lk6245125"
+    },
+    "code": {
+      "id": "LK6245125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.327",
+      "lon": "79.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද ලුණුවිල",
+      "en": "Meda Lunuvila",
+      "slug": "meda-lunuvila-lk6245035"
+    },
+    "code": {
+      "id": "LK6245035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.354",
+      "lon": "79.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද නයිනමඩම",
+      "en": "Meda Nainamadama",
+      "slug": "meda-nainamadama-lk6245155"
+    },
+    "code": {
+      "id": "LK6245155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.315",
+      "lon": "79.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද උල්හිටියාව",
+      "en": "Meda Ulhitiyawa",
+      "slug": "meda-ulhitiyawa-lk6245070"
+    },
+    "code": {
+      "id": "LK6245070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.34",
+      "lon": "79.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මැද වෙන්නප්පුව",
+      "en": "Meda Wennappuwa",
+      "slug": "meda-wennappuwa-lk6245080"
+    },
+    "code": {
+      "id": "LK6245080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "79.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිසන්කොටුව උතුර",
+      "en": "Mirissankotuwa North",
+      "slug": "mirissankotuwa-north-lk6245195"
+    },
+    "code": {
+      "id": "LK6245195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.307",
+      "lon": "79.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිසන්කොටුව දකුණ",
+      "en": "Mirissankotuwa South",
+      "slug": "mirissankotuwa-south-lk6245200"
+    },
+    "code": {
+      "id": "LK6245200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.302",
+      "lon": "79.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයිනමඩම නැගෙනහිර",
+      "en": "Nainamadama East",
+      "slug": "nainamadama-east-lk6245190"
+    },
+    "code": {
+      "id": "LK6245190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61130"
+    ],
+    "geo": {
+      "lat": "7.306",
+      "lon": "79.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නයිනමඩම බටහිර",
+      "en": "Nainamadama West",
+      "slug": "nainamadama-west-lk6245185"
+    },
+    "code": {
+      "id": "LK6245185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.306",
+      "lon": "79.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රංගම්මුල්ල",
+      "en": "Rangammulla",
+      "slug": "rangammulla-lk6245210"
+    },
+    "code": {
+      "id": "LK6245210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.296",
+      "lon": "79.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සින්දාත්‍රිය",
+      "en": "Sindathriya",
+      "slug": "sindathriya-lk6245235"
+    },
+    "code": {
+      "id": "LK6245235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.276",
+      "lon": "79.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිගම්පල උතුර",
+      "en": "Sirigampala North",
+      "slug": "sirigampala-north-lk6245020"
+    },
+    "code": {
+      "id": "LK6245020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.361",
+      "lon": "79.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිරිගම්පල දකුණ",
+      "en": "Sirigampala South",
+      "slug": "sirigampala-south-lk6245030"
+    },
+    "code": {
+      "id": "LK6245030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61120"
+    ],
+    "geo": {
+      "lat": "7.366",
+      "lon": "79.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තඹරවිල",
+      "en": "Thambaravila",
+      "slug": "thambaravila-lk6245255"
+    },
+    "code": {
+      "id": "LK6245255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11540"
+    ],
+    "geo": {
+      "lat": "7.279",
+      "lon": "79.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තෝප්පුතොට",
+      "en": "Thopputhota",
+      "slug": "thopputhota-lk6245260"
+    },
+    "code": {
+      "id": "LK6245260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11540"
+    ],
+    "geo": {
+      "lat": "7.273",
+      "lon": "79.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උදාසිරිගම",
+      "en": "Udasirigama",
+      "slug": "udasirigama-lk6245015"
+    },
+    "code": {
+      "id": "LK6245015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.365",
+      "lon": "79.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්හිටියාව උතුර",
+      "en": "Ulhitiyawa North",
+      "slug": "ulhitiyawa-north-lk6245065"
+    },
+    "code": {
+      "id": "LK6245065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "79.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්හිටියාව දකුණ",
+      "en": "Ulhitiyawa South",
+      "slug": "ulhitiyawa-south-lk6245110"
+    },
+    "code": {
+      "id": "LK6245110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "79.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උල්හිටියාව බටහිර",
+      "en": "Ulhitiyawa West",
+      "slug": "ulhitiyawa-west-lk6245060"
+    },
+    "code": {
+      "id": "LK6245060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "79.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වයික්කාල උතුර",
+      "en": "Waikkala North",
+      "slug": "waikkala-north-lk6245240"
+    },
+    "code": {
+      "id": "LK6245240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "79.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වයික්කාල දකුණ",
+      "en": "Waikkala South",
+      "slug": "waikkala-south-lk6245245"
+    },
+    "code": {
+      "id": "LK6245245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.278",
+      "lon": "79.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙල්ලමන්කරය",
+      "en": "Wellamankaraya",
+      "slug": "wellamankaraya-lk6245150"
+    },
+    "code": {
+      "id": "LK6245150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61110"
+    ],
+    "geo": {
+      "lat": "7.31",
+      "lon": "79.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙන්නප්පුව නැගෙනහ",
+      "en": "Wennappuwa East",
+      "slug": "wennappuwa-east-lk6245085"
+    },
+    "code": {
+      "id": "LK6245085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.342",
+      "lon": "79.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙන්නප්පුව උතුර",
+      "en": "Wennappuwa North",
+      "slug": "wennappuwa-north-lk6245045"
+    },
+    "code": {
+      "id": "LK6245045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61150"
+    ],
+    "geo": {
+      "lat": "7.35",
+      "lon": "79.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙන්නප්පුව දකුණ",
+      "en": "Wennappuwa South",
+      "slug": "wennappuwa-south-lk6245105"
+    },
+    "code": {
+      "id": "LK6245105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.334",
+      "lon": "79.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK6245075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙන්නප්පුව බටහිර",
+      "en": "Wennappuwa West",
+      "slug": "wennappuwa-west-lk6245075"
+    },
+    "code": {
+      "id": "LK6245075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK6245",
+      "level": 3,
+      "name": {
+        "local": "වෙන්නප්පුව",
+        "en": "Wennappuwa",
+        "slug": "wennappuwa-lk6245"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK6",
+        "level": 1,
+        "name": {
+          "local": "වයඹ පළාත",
+          "en": "North Western",
+          "slug": "north-western-lk6"
+        }
+      },
+      {
+        "id": "LK62",
+        "level": 2,
+        "name": {
+          "local": "පුත්තලම දිස්ත්‍රි",
+          "en": "Puttalam",
+          "slug": "puttalam-lk62"
+        }
+      },
+      {
+        "id": "LK6245",
+        "level": 3,
+        "name": {
+          "local": "වෙන්නප්පුව",
+          "en": "Wennappuwa",
+          "slug": "wennappuwa-lk6245"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "61170"
+    ],
+    "geo": {
+      "lat": "7.34",
+      "lon": "79.846"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

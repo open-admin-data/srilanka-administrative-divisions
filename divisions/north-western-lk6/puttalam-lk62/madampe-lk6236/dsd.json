@@ -1,0 +1,58 @@
+{
+  "id": "LK6236",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "මාදම්පෙ",
+    "en": "Madampe",
+    "slug": "madampe-lk6236"
+  },
+  "code": {
+    "id": "LK6236",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK62",
+    "level": 2,
+    "name": {
+      "local": "පුත්තලම දිස්ත්‍රි",
+      "en": "Puttalam",
+      "slug": "puttalam-lk62"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK6",
+      "level": 1,
+      "name": {
+        "local": "වයඹ පළාත",
+        "en": "North Western",
+        "slug": "north-western-lk6"
+      }
+    },
+    {
+      "id": "LK62",
+      "level": 2,
+      "name": {
+        "local": "පුත්තලම දිස්ත්‍රි",
+        "en": "Puttalam",
+        "slug": "puttalam-lk62"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 49
+  },
+  "zip_codes": [
+    "61233"
+  ],
+  "geo": {
+    "lat": "7.529",
+    "lon": "79.863"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,58 @@
+{
+  "id": "LK2136",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "යටිනුවර",
+    "en": "Yatinuwara",
+    "slug": "yatinuwara-lk2136"
+  },
+  "code": {
+    "id": "LK2136",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK21",
+    "level": 2,
+    "name": {
+      "local": "මහනුවර දිස්ත්‍රික",
+      "en": "Kandy",
+      "slug": "kandy-lk21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK21",
+      "level": 2,
+      "name": {
+        "local": "මහනුවර දිස්ත්‍රික",
+        "en": "Kandy",
+        "slug": "kandy-lk21"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 95
+  },
+  "zip_codes": [
+    "20465"
+  ],
+  "geo": {
+    "lat": "7.283",
+    "lon": "80.541"
+  },
+  "metadata": {},
+  "source": {}
+}

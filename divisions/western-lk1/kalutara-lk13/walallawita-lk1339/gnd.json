@@ -1,0 +1,3902 @@
+[
+  {
+    "id": "LK1339065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝගොඩ කන්ද",
+      "en": "Bogodakanda",
+      "slug": "bogodakanda-lk1339065"
+    },
+    "code": {
+      "id": "LK1339065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.431",
+      "lon": "80.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෝතලාව",
+      "en": "Bothalawa",
+      "slug": "bothalawa-lk1339050"
+    },
+    "code": {
+      "id": "LK1339050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.434",
+      "lon": "80.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්මන නැගෙනහිර",
+      "en": "Gammana East",
+      "slug": "gammana-east-lk1339220"
+    },
+    "code": {
+      "id": "LK1339220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12122"
+    ],
+    "geo": {
+      "lat": "6.394",
+      "lon": "80.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගම්මන බටහිර",
+      "en": "Gammana West",
+      "slug": "gammana-west-lk1339225"
+    },
+    "code": {
+      "id": "LK1339225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80354"
+    ],
+    "geo": {
+      "lat": "6.392",
+      "lon": "80.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකදූව",
+      "en": "Gorakadoowa",
+      "slug": "gorakadoowa-lk1339230"
+    },
+    "code": {
+      "id": "LK1339230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80352"
+    ],
+    "geo": {
+      "lat": "6.379",
+      "lon": "80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකදූව",
+      "en": "Gorakadoowa",
+      "slug": "gorakadoowa-lk1339260"
+    },
+    "code": {
+      "id": "LK1339260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.386",
+      "lon": "80.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුලනවත්ත",
+      "en": "Gulanawatta",
+      "slug": "gulanawatta-lk1339280"
+    },
+    "code": {
+      "id": "LK1339280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12142"
+    ],
+    "geo": {
+      "lat": "6.396",
+      "lon": "80.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුලවිට උතුර",
+      "en": "Gulavita North",
+      "slug": "gulavita-north-lk1339140"
+    },
+    "code": {
+      "id": "LK1339140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12124"
+    ],
+    "geo": {
+      "lat": "6.411",
+      "lon": "80.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුලවිට දකුණ",
+      "en": "Gulavita South",
+      "slug": "gulavita-south-lk1339205"
+    },
+    "code": {
+      "id": "LK1339205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12124"
+    ],
+    "geo": {
+      "lat": "6.399",
+      "lon": "80.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්වල",
+      "en": "Halwala",
+      "slug": "halwala-lk1339090"
+    },
+    "code": {
+      "id": "LK1339090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12118"
+    ],
+    "geo": {
+      "lat": "6.416",
+      "lon": "80.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හල්වලකැලේ මල්වතුක",
+      "en": "Halwalakele Malwathukanda",
+      "slug": "halwalakele-malwathukanda-lk1339070"
+    },
+    "code": {
+      "id": "LK1339070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.441",
+      "lon": "80.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ හෙවෙස්ස",
+      "en": "Ihala Hewessa",
+      "slug": "ihala-hewessa-lk1339290"
+    },
+    "code": {
+      "id": "LK1339290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80080"
+    ],
+    "geo": {
+      "lat": "6.346",
+      "lon": "80.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉත්තපාන නැගෙනහිර",
+      "en": "Ittapana East",
+      "slug": "ittapana-east-lk1339125"
+    },
+    "code": {
+      "id": "LK1339125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12116"
+    ],
+    "geo": {
+      "lat": "6.407",
+      "lon": "80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉත්තපාන උතුර",
+      "en": "Ittapana North",
+      "slug": "ittapana-north-lk1339105"
+    },
+    "code": {
+      "id": "LK1339105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12116"
+    ],
+    "geo": {
+      "lat": "6.427",
+      "lon": "80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉත්තපාන දකුණ",
+      "en": "Ittapana South",
+      "slug": "ittapana-south-lk1339120"
+    },
+    "code": {
+      "id": "LK1339120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12090"
+    ],
+    "geo": {
+      "lat": "6.406",
+      "lon": "80.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉත්තපාන බටහිර",
+      "en": "Ittapana West",
+      "slug": "ittapana-west-lk1339115"
+    },
+    "code": {
+      "id": "LK1339115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12116"
+    ],
+    "geo": {
+      "lat": "6.421",
+      "lon": "80.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කංකොටවත්ත",
+      "en": "Kankotawatta",
+      "slug": "kankotawatta-lk1339285"
+    },
+    "code": {
+      "id": "LK1339285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80144"
+    ],
+    "geo": {
+      "lat": "6.372",
+      "lon": "80.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කරපාගල",
+      "en": "Karapagala",
+      "slug": "karapagala-lk1339215"
+    },
+    "code": {
+      "id": "LK1339215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12126"
+    ],
+    "geo": {
+      "lat": "6.389",
+      "lon": "80.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුදොර",
+      "en": "Katudora",
+      "slug": "katudora-lk1339240"
+    },
+    "code": {
+      "id": "LK1339240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12124"
+    ],
+    "geo": {
+      "lat": "6.386",
+      "lon": "80.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කටුකැලේ වැල්මීගොඩ",
+      "en": "Katukele Welmeegoda",
+      "slug": "katukele-welmeegoda-lk1339150"
+    },
+    "code": {
+      "id": "LK1339150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.428",
+      "lon": "80.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩා මතුගම",
+      "en": "Kuda Mathugama",
+      "slug": "kuda-mathugama-lk1339080"
+    },
+    "code": {
+      "id": "LK1339080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12122"
+    ],
+    "geo": {
+      "lat": "6.416",
+      "lon": "80.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුම්බදූව",
+      "en": "Kumbadoowa",
+      "slug": "kumbadoowa-lk1339055"
+    },
+    "code": {
+      "id": "LK1339055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.424",
+      "lon": "80.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලිහිණියාව නැගෙනහි",
+      "en": "Lihiniyawa East",
+      "slug": "lihiniyawa-east-lk1339030"
+    },
+    "code": {
+      "id": "LK1339030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12136"
+    ],
+    "geo": {
+      "lat": "6.454",
+      "lon": "80.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලිහිණියාව බටහිර",
+      "en": "Lihiniyawa West",
+      "slug": "lihiniyawa-west-lk1339025"
+    },
+    "code": {
+      "id": "LK1339025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12136"
+    ],
+    "geo": {
+      "lat": "6.456",
+      "lon": "80.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ලූල්බද්දුව",
+      "en": "Loolbadduwa",
+      "slug": "loolbadduwa-lk1339130"
+    },
+    "code": {
+      "id": "LK1339130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12118"
+    ],
+    "geo": {
+      "lat": "6.406",
+      "lon": "80.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මද්දෙගම",
+      "en": "Maddegama",
+      "slug": "maddegama-lk1339060"
+    },
+    "code": {
+      "id": "LK1339060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.429",
+      "lon": "80.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මගුරුමස්විල",
+      "en": "Magurumasvila",
+      "slug": "magurumasvila-lk1339245"
+    },
+    "code": {
+      "id": "LK1339245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12134"
+    ],
+    "geo": {
+      "lat": "6.387",
+      "lon": "80.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකලන්දාව",
+      "en": "Makalandawa",
+      "slug": "makalandawa-lk1339195"
+    },
+    "code": {
+      "id": "LK1339195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.407",
+      "lon": "80.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාකලන්දාව දකුණ",
+      "en": "Makalandawa South",
+      "slug": "makalandawa-south-lk1339200"
+    },
+    "code": {
+      "id": "LK1339200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.397",
+      "lon": "80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාළඹේහේන",
+      "en": "Malambehena",
+      "slug": "malambehena-lk1339110"
+    },
+    "code": {
+      "id": "LK1339110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12116"
+    ],
+    "geo": {
+      "lat": "6.415",
+      "lon": "80.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වච්චිගොඩගඟබඩ",
+      "en": "Mallawachchigoda Gangabada",
+      "slug": "mallawachchigoda-gangabada-lk1339045"
+    },
+    "code": {
+      "id": "LK1339045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.441",
+      "lon": "80.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මණ්ඩාගල",
+      "en": "Mandagala",
+      "slug": "mandagala-lk1339160"
+    },
+    "code": {
+      "id": "LK1339160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12142"
+    ],
+    "geo": {
+      "lat": "6.42",
+      "lon": "80.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහතැන්න",
+      "en": "Meegahathenna",
+      "slug": "meegahathenna-lk1339040"
+    },
+    "code": {
+      "id": "LK1339040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.445",
+      "lon": "80.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිස්වත්ත",
+      "en": "Miriswatta",
+      "slug": "miriswatta-lk1339100"
+    },
+    "code": {
+      "id": "LK1339100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12114"
+    ],
+    "geo": {
+      "lat": "6.432",
+      "lon": "80.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරිස්වත්ත",
+      "en": "Miriswatta",
+      "slug": "miriswatta-lk1339265"
+    },
+    "code": {
+      "id": "LK1339265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.387",
+      "lon": "80.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරගල",
+      "en": "Moragala",
+      "slug": "moragala-lk1339035"
+    },
+    "code": {
+      "id": "LK1339035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12136"
+    ],
+    "geo": {
+      "lat": "6.462",
+      "lon": "80.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ හෙවෙස්ස උතුර",
+      "en": "Pahala Hewessa North",
+      "slug": "pahala-hewessa-north-lk1339170"
+    },
+    "code": {
+      "id": "LK1339170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.401",
+      "lon": "80.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ හෙවෙස්ස දකුණ",
+      "en": "Pahala Hewessa South",
+      "slug": "pahala-hewessa-south-lk1339175"
+    },
+    "code": {
+      "id": "LK1339175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.4",
+      "lon": "80.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නිල",
+      "en": "Pannila",
+      "slug": "pannila-lk1339095"
+    },
+    "code": {
+      "id": "LK1339095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12114"
+    ],
+    "geo": {
+      "lat": "6.432",
+      "lon": "80.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නිල නැගෙනහිර",
+      "en": "Pannila East",
+      "slug": "pannila-east-lk1339010"
+    },
+    "code": {
+      "id": "LK1339010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12114"
+    ],
+    "geo": {
+      "lat": "6.438",
+      "lon": "80.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පන්නිල දකුණ",
+      "en": "Pannila South",
+      "slug": "pannila-south-lk1339005"
+    },
+    "code": {
+      "id": "LK1339005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12114"
+    ],
+    "geo": {
+      "lat": "6.444",
+      "lon": "80.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරෙයිගම උතුර",
+      "en": "Pareigama North",
+      "slug": "pareigama-north-lk1339085"
+    },
+    "code": {
+      "id": "LK1339085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12118"
+    ],
+    "geo": {
+      "lat": "6.417",
+      "lon": "80.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරෙයිගම දකුණ",
+      "en": "Pareigama South",
+      "slug": "pareigama-south-lk1339135"
+    },
+    "code": {
+      "id": "LK1339135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12122"
+    ],
+    "geo": {
+      "lat": "6.403",
+      "lon": "80.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලවත්ත",
+      "en": "Pelawatta",
+      "slug": "pelawatta-lk1339185"
+    },
+    "code": {
+      "id": "LK1339185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.404",
+      "lon": "80.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලවත්ත නැගෙනහිර",
+      "en": "Pelawatta East",
+      "slug": "pelawatta-east-lk1339180"
+    },
+    "code": {
+      "id": "LK1339180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.4",
+      "lon": "80.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලවත්ත බටහිර උතුර",
+      "en": "Pelawatta West North",
+      "slug": "pelawatta-west-north-lk1339190"
+    },
+    "code": {
+      "id": "LK1339190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.405",
+      "lon": "80.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පැලවත්ත බටහිර දකු",
+      "en": "Pelawatta West South",
+      "slug": "pelawatta-west-south-lk1339255"
+    },
+    "code": {
+      "id": "LK1339255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.385",
+      "lon": "80.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රණේපුරගොඩ",
+      "en": "Ranepuragoda",
+      "slug": "ranepuragoda-lk1339155"
+    },
+    "code": {
+      "id": "LK1339155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12138"
+    ],
+    "geo": {
+      "lat": "6.421",
+      "lon": "80.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොටහ",
+      "en": "Thotaha",
+      "slug": "thotaha-lk1339300"
+    },
+    "code": {
+      "id": "LK1339300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12134"
+    ],
+    "geo": {
+      "lat": "6.366",
+      "lon": "80.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තුන්දොල",
+      "en": "Thundola",
+      "slug": "thundola-lk1339270"
+    },
+    "code": {
+      "id": "LK1339270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "80420"
+    ],
+    "geo": {
+      "lat": "6.376",
+      "lon": "80.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුගම",
+      "en": "Udugama",
+      "slug": "udugama-lk1339210"
+    },
+    "code": {
+      "id": "LK1339210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12126"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරගොඩ නැගෙනහිර",
+      "en": "Uragoda East",
+      "slug": "uragoda-east-lk1339020"
+    },
+    "code": {
+      "id": "LK1339020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12108"
+    ],
+    "geo": {
+      "lat": "6.452",
+      "lon": "80.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරගොඩ බටහිර",
+      "en": "Uragoda West",
+      "slug": "uragoda-west-lk1339015"
+    },
+    "code": {
+      "id": "LK1339015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12114"
+    ],
+    "geo": {
+      "lat": "6.449",
+      "lon": "80.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උතුම්ගම",
+      "en": "Uthumgama",
+      "slug": "uthumgama-lk1339075"
+    },
+    "code": {
+      "id": "LK1339075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12122"
+    ],
+    "geo": {
+      "lat": "6.43",
+      "lon": "80.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලල්ලාවිට නැගෙනහි",
+      "en": "Walallavita East",
+      "slug": "walallavita-east-lk1339250"
+    },
+    "code": {
+      "id": "LK1339250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12134"
+    ],
+    "geo": {
+      "lat": "6.373",
+      "lon": "80.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලල්ලාවිට දකුණ",
+      "en": "Walallavita South",
+      "slug": "walallavita-south-lk1339295"
+    },
+    "code": {
+      "id": "LK1339295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12134"
+    ],
+    "geo": {
+      "lat": "6.367",
+      "lon": "80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෙදවත්ත",
+      "en": "Wedawatta",
+      "slug": "wedawatta-lk1339145"
+    },
+    "code": {
+      "id": "LK1339145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12130"
+    ],
+    "geo": {
+      "lat": "6.416",
+      "lon": "80.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වීරකන්ද",
+      "en": "Weerakanda",
+      "slug": "weerakanda-lk1339275"
+    },
+    "code": {
+      "id": "LK1339275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12142"
+    ],
+    "geo": {
+      "lat": "6.386",
+      "lon": "80.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යගිරල",
+      "en": "Yagirala",
+      "slug": "yagirala-lk1339235"
+    },
+    "code": {
+      "id": "LK1339235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12124"
+    ],
+    "geo": {
+      "lat": "6.381",
+      "lon": "80.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1339165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යට්ටපාත",
+      "en": "Yattapatha",
+      "slug": "yattapatha-lk1339165"
+    },
+    "code": {
+      "id": "LK1339165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1339",
+      "level": 3,
+      "name": {
+        "local": "වලල්ලාවිට",
+        "en": "Walallawita",
+        "slug": "walallawita-lk1339"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1339",
+        "level": 3,
+        "name": {
+          "local": "වලල්ලාවිට",
+          "en": "Walallawita",
+          "slug": "walallawita-lk1339"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12142"
+    ],
+    "geo": {
+      "lat": "6.402",
+      "lon": "80.287"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

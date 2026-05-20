@@ -1,0 +1,58 @@
+{
+  "id": "LK3130",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "වැලිවිටිය-දිවිතුර",
+    "en": "Welivitiya-Divitura",
+    "slug": "welivitiya-divitura-lk3130"
+  },
+  "code": {
+    "id": "LK3130",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK31",
+    "level": 2,
+    "name": {
+      "local": "ගාල්ල දිස්ත්‍රික්",
+      "en": "Galle",
+      "slug": "galle-lk31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 20
+  },
+  "zip_codes": [
+    "80204"
+  ],
+  "geo": {
+    "lat": "6.217",
+    "lon": "80.164"
+  },
+  "metadata": {},
+  "source": {}
+}

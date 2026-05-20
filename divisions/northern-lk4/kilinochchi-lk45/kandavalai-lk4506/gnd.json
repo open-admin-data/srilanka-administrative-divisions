@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "LK4506005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලිමංකඩ",
+      "en": "Elephant Pass",
+      "slug": "elephant-pass-lk4506005"
+    },
+    "code": {
+      "id": "LK4506005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.503",
+      "lon": "80.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කල්මඩුනගර්",
+      "en": "Kalmadunagar",
+      "slug": "kalmadunagar-lk4506010"
+    },
+    "code": {
+      "id": "LK4506010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.378",
+      "lon": "80.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්ඩාවලෛ",
+      "en": "Kandawalai",
+      "slug": "kandawalai-lk4506015"
+    },
+    "code": {
+      "id": "LK4506015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.468",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝරක්කන්කට්ටු",
+      "en": "Korakkankattu",
+      "slug": "korakkankattu-lk4506020"
+    },
+    "code": {
+      "id": "LK4506020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.457",
+      "lon": "80.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුමාරපුරම්",
+      "en": "Kumarapuram",
+      "slug": "kumarapuram-lk4506025"
+    },
+    "code": {
+      "id": "LK4506025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.45",
+      "lon": "80.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මුරසුමෝට්ටෛ",
+      "en": "Murasumoddai",
+      "slug": "murasumoddai-lk4506030"
+    },
+    "code": {
+      "id": "LK4506030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.423",
+      "lon": "80.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරන්තන්",
+      "en": "Paranthan Town",
+      "slug": "paranthan-town-lk4506035"
+    },
+    "code": {
+      "id": "LK4506035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.442",
+      "lon": "80.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙරියකුලම්",
+      "en": "Periyakulam",
+      "slug": "periyakulam-lk4506040"
+    },
+    "code": {
+      "id": "LK4506040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.409",
+      "lon": "80.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිරමන්තනාරු",
+      "en": "Piramanthanaru",
+      "slug": "piramanthanaru-lk4506045"
+    },
+    "code": {
+      "id": "LK4506045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.418",
+      "lon": "80.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුලියම්පොක්කනෛ",
+      "en": "Puliyampokkanai",
+      "slug": "puliyampokkanai-lk4506050"
+    },
+    "code": {
+      "id": "LK4506050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.449",
+      "lon": "80.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුන්නෛනීරාවි",
+      "en": "Punnaineeravi",
+      "slug": "punnaineeravi-lk4506055"
+    },
+    "code": {
+      "id": "LK4506055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.418",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දර්මපුරම් නැගෙනහි",
+      "en": "Tharmapuram East",
+      "slug": "tharmapuram-east-lk4506065"
+    },
+    "code": {
+      "id": "LK4506065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.404",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දර්මපුරම් බටහිර",
+      "en": "Tharmapuram West",
+      "slug": "tharmapuram-west-lk4506070"
+    },
+    "code": {
+      "id": "LK4506070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.415",
+      "lon": "80.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තට්ටුවන්කොට්ටි",
+      "en": "Thattuwankotty",
+      "slug": "thattuwankotty-lk4506060"
+    },
+    "code": {
+      "id": "LK4506060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.493",
+      "lon": "80.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උමෛයාල්පුරම්",
+      "en": "Umaiyalpuram",
+      "slug": "umaiyalpuram-lk4506075"
+    },
+    "code": {
+      "id": "LK4506075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.466",
+      "lon": "80.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4506080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරියාන්",
+      "en": "Uriyan",
+      "slug": "uriyan-lk4506080"
+    },
+    "code": {
+      "id": "LK4506080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4506",
+      "level": 3,
+      "name": {
+        "local": "කණ්ඩාවලෙයි",
+        "en": "Kandavalai",
+        "slug": "kandavalai-lk4506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK45",
+        "level": 2,
+        "name": {
+          "local": "කිලිනොච්චි දිස්ත්",
+          "en": "Kilinochchi",
+          "slug": "kilinochchi-lk45"
+        }
+      },
+      {
+        "id": "LK4506",
+        "level": 3,
+        "name": {
+          "local": "කණ්ඩාවලෙයි",
+          "en": "Kandavalai",
+          "slug": "kandavalai-lk4506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "42000"
+    ],
+    "geo": {
+      "lat": "9.47",
+      "lon": "80.464"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

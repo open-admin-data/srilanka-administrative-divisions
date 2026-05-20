@@ -1,0 +1,58 @@
+{
+  "id": "LK3112",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "ඇල්පිටිය",
+    "en": "Elpitiya",
+    "slug": "elpitiya-lk3112"
+  },
+  "code": {
+    "id": "LK3112",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK31",
+    "level": 2,
+    "name": {
+      "local": "ගාල්ල දිස්ත්‍රික්",
+      "en": "Galle",
+      "slug": "galle-lk31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    },
+    {
+      "id": "LK31",
+      "level": 2,
+      "name": {
+        "local": "ගාල්ල දිස්ත්‍රික්",
+        "en": "Galle",
+        "slug": "galle-lk31"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 51
+  },
+  "zip_codes": [
+    "80400"
+  ],
+  "geo": {
+    "lat": "6.286",
+    "lon": "80.167"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "LK4142020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් මධ්‍යම",
+      "en": "Delft Centre",
+      "slug": "delft-centre-lk4142020"
+    },
+    "code": {
+      "id": "LK4142020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.505",
+      "lon": "79.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4142025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් මධ්‍යම නැගෙ",
+      "en": "Delft Centre East",
+      "slug": "delft-centre-east-lk4142025"
+    },
+    "code": {
+      "id": "LK4142025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.502",
+      "lon": "79.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4142015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් මධ්‍යම බටහි",
+      "en": "Delft Centre West",
+      "slug": "delft-centre-west-lk4142015"
+    },
+    "code": {
+      "id": "LK4142015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.515",
+      "lon": "79.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4142030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් නැගෙනහිර",
+      "en": "Delft East",
+      "slug": "delft-east-lk4142030"
+    },
+    "code": {
+      "id": "LK4142030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.502",
+      "lon": "79.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4142010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් දකුණ",
+      "en": "Delft South",
+      "slug": "delft-south-lk4142010"
+    },
+    "code": {
+      "id": "LK4142010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.511",
+      "lon": "79.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK4142005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඩෙල්ෆ් බටහිර",
+      "en": "Delft West",
+      "slug": "delft-west-lk4142005"
+    },
+    "code": {
+      "id": "LK4142005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK4142",
+      "level": 3,
+      "name": {
+        "local": "ඩෙල්ෆ්",
+        "en": "Delft",
+        "slug": "delft-lk4142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK4",
+        "level": 1,
+        "name": {
+          "local": "උතුරු පළාත",
+          "en": "Northern",
+          "slug": "northern-lk4"
+        }
+      },
+      {
+        "id": "LK41",
+        "level": 2,
+        "name": {
+          "local": "යාපනය දිස්ත්‍රික්",
+          "en": "Jaffna",
+          "slug": "jaffna-lk41"
+        }
+      },
+      {
+        "id": "LK4142",
+        "level": 3,
+        "name": {
+          "local": "ඩෙල්ෆ්",
+          "en": "Delft",
+          "slug": "delft-lk4142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "40000"
+    ],
+    "geo": {
+      "lat": "9.536",
+      "lon": "79.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

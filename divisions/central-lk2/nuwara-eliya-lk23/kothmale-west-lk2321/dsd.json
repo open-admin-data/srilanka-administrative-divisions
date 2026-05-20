@@ -1,0 +1,58 @@
+{
+  "id": "LK2321",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "කොත්මලේ බටහිර",
+    "en": "Kothmale West",
+    "slug": "kothmale-west-lk2321"
+  },
+  "code": {
+    "id": "LK2321",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK23",
+    "level": 2,
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 49
+  },
+  "zip_codes": [
+    "22018"
+  ],
+  "geo": {
+    "lat": "7.029",
+    "lon": "80.612"
+  },
+  "metadata": {},
+  "source": {}
+}

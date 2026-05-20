@@ -1,0 +1,58 @@
+{
+  "id": "LK2312",
+  "level": 3,
+  "level_name": {
+    "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+    "en": "Divisional Secretariat"
+  },
+  "name": {
+    "local": "නුවර එළිය",
+    "en": "Nuwara Eliya",
+    "slug": "nuwara-eliya-lk2312"
+  },
+  "code": {
+    "id": "LK2312",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK23",
+    "level": 2,
+    "name": {
+      "local": "නුවරඑළිය දිස්ත්‍ර",
+      "en": "Nuwara Eliya",
+      "slug": "nuwara-eliya-lk23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK2",
+      "level": 1,
+      "name": {
+        "local": "මධ්‍යම පළාත",
+        "en": "Central",
+        "slug": "central-lk2"
+      }
+    },
+    {
+      "id": "LK23",
+      "level": 2,
+      "name": {
+        "local": "නුවරඑළිය දිස්ත්‍ර",
+        "en": "Nuwara Eliya",
+        "slug": "nuwara-eliya-lk23"
+      }
+    }
+  ],
+  "children_count": {
+    "gnd": 38
+  },
+  "zip_codes": [
+    "22212"
+  ],
+  "geo": {
+    "lat": "6.898",
+    "lon": "80.778"
+  },
+  "metadata": {},
+  "source": {}
+}

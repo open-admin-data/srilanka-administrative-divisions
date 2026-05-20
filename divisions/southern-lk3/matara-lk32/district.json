@@ -1,0 +1,50 @@
+{
+  "id": "LK32",
+  "level": 2,
+  "level_name": {
+    "local": "දිස්ත්‍රික්කය",
+    "en": "District"
+  },
+  "name": {
+    "local": "මාතර දිස්ත්‍රික්ක",
+    "en": "Matara",
+    "slug": "matara-lk32"
+  },
+  "code": {
+    "id": "LK32",
+    "iso": null
+  },
+  "parent": {
+    "id": "LK3",
+    "level": 1,
+    "name": {
+      "local": "දකුණු පළාත",
+      "en": "Southern",
+      "slug": "southern-lk3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "LK3",
+      "level": 1,
+      "name": {
+        "local": "දකුණු පළාත",
+        "en": "Southern",
+        "slug": "southern-lk3"
+      }
+    }
+  ],
+  "children_count": {
+    "dsd": 16,
+    "gnd": 650
+  },
+  "zip_codes": [
+    "81414"
+  ],
+  "geo": {
+    "lat": "6.158",
+    "lon": "80.519"
+  },
+  "metadata": {},
+  "source": {}
+}

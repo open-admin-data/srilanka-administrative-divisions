@@ -1,0 +1,4357 @@
+[
+  {
+    "id": "LK2103290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අදුන්ගම පල්කුඹුර",
+      "en": "Adungama Palkumbura",
+      "slug": "adungama-palkumbura-lk2103290"
+    },
+    "code": {
+      "id": "LK2103290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.343",
+      "lon": "80.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අක්කරවත්ත",
+      "en": "Akkarawatta",
+      "slug": "akkarawatta-lk2103035"
+    },
+    "code": {
+      "id": "LK2103035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.383",
+      "lon": "80.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අලවත්තේගම",
+      "en": "Alawattegama",
+      "slug": "alawattegama-lk2103070"
+    },
+    "code": {
+      "id": "LK2103070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.365",
+      "lon": "80.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹගහහේන",
+      "en": "Ambagahahena",
+      "slug": "ambagahahena-lk2103025"
+    },
+    "code": {
+      "id": "LK2103025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.389",
+      "lon": "80.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බාංඅංග",
+      "en": "Ban Anga",
+      "slug": "ban-anga-lk2103080"
+    },
+    "code": {
+      "id": "LK2103080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.365",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බරන්දර",
+      "en": "Barandara",
+      "slug": "barandara-lk2103165"
+    },
+    "code": {
+      "id": "LK2103165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "‍‍බොනකෝට්",
+      "en": "Bonakot",
+      "slug": "bonakot-lk2103040"
+    },
+    "code": {
+      "id": "LK2103040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.38",
+      "lon": "80.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දමුණුගස්තැන්ත",
+      "en": "Damunugasthenna",
+      "slug": "damunugasthenna-lk2103095"
+    },
+    "code": {
+      "id": "LK2103095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.384",
+      "lon": "80.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙහිදෙණිය",
+      "en": "Dehideniya",
+      "slug": "dehideniya-lk2103250"
+    },
+    "code": {
+      "id": "LK2103250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.35",
+      "lon": "80.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දෙල්ගස්යාය",
+      "en": "Delgasyaya",
+      "slug": "delgasyaya-lk2103050"
+    },
+    "code": {
+      "id": "LK2103050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.382",
+      "lon": "80.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දියපලාගොඩ",
+      "en": "Diyapalagoda",
+      "slug": "diyapalagoda-lk2103260"
+    },
+    "code": {
+      "id": "LK2103260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.352",
+      "lon": "80.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටඹේගොඩ",
+      "en": "Etambegoda",
+      "slug": "etambegoda-lk2103240"
+    },
+    "code": {
+      "id": "LK2103240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.355",
+      "lon": "80.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇතාමුල්ල",
+      "en": "Ethamulla",
+      "slug": "ethamulla-lk2103085"
+    },
+    "code": {
+      "id": "LK2103085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.359",
+      "lon": "80.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලබාව",
+      "en": "Galabawa",
+      "slug": "galabawa-lk2103015"
+    },
+    "code": {
+      "id": "LK2103015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.394",
+      "lon": "80.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර",
+      "en": "Galagedara",
+      "slug": "galagedara-lk2103115"
+    },
+    "code": {
+      "id": "LK2103115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.377",
+      "lon": "80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර මඩිගේ",
+      "en": "Galagedara Madige",
+      "slug": "galagedara-madige-lk2103120"
+    },
+    "code": {
+      "id": "LK2103120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.375",
+      "lon": "80.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර මඩිගේ බටහිර",
+      "en": "Galagedara Madige South",
+      "slug": "galagedara-madige-south-lk2103110"
+    },
+    "code": {
+      "id": "LK2103110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.371",
+      "lon": "80.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගලගෙදර බටහිර",
+      "en": "Galagedara West",
+      "slug": "galagedara-west-lk2103100"
+    },
+    "code": {
+      "id": "LK2103100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.37",
+      "lon": "80.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්ලෙනවත්ත",
+      "en": "Gallenawatta",
+      "slug": "gallenawatta-lk2103055"
+    },
+    "code": {
+      "id": "LK2103055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.369",
+      "lon": "80.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගංගොඩපිටිය",
+      "en": "Gangodapitiya",
+      "slug": "gangodapitiya-lk2103150"
+    },
+    "code": {
+      "id": "LK2103150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.39",
+      "lon": "80.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගුණදහ",
+      "en": "Gunadaha",
+      "slug": "gunadaha-lk2103135"
+    },
+    "code": {
+      "id": "LK2103135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.376",
+      "lon": "80.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හද්දාපිටිය",
+      "en": "Haddapitiya",
+      "slug": "haddapitiya-lk2103045"
+    },
+    "code": {
+      "id": "LK2103045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.375",
+      "lon": "80.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනේගමපල්කුඹුර",
+      "en": "Henegama Palkumbura",
+      "slug": "henegama-palkumbura-lk2103275"
+    },
+    "code": {
+      "id": "LK2103275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.349",
+      "lon": "80.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හික්ගොඩ වල්පොල",
+      "en": "Hikgodawalpola",
+      "slug": "hikgodawalpola-lk2103205"
+    },
+    "code": {
+      "id": "LK2103205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.361",
+      "lon": "80.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හියදෑල",
+      "en": "Hiyadala",
+      "slug": "hiyadala-lk2103310"
+    },
+    "code": {
+      "id": "LK2103310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හියදෑල වල්පොල",
+      "en": "Hiyadala Walpola",
+      "slug": "hiyadala-walpola-lk2103320"
+    },
+    "code": {
+      "id": "LK2103320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20109"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉඩමේගම",
+      "en": "Idamegama",
+      "slug": "idamegama-lk2103280"
+    },
+    "code": {
+      "id": "LK2103280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුවාන",
+      "en": "Kaluwana",
+      "slug": "kaluwana-lk2103170"
+    },
+    "code": {
+      "id": "LK2103170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.378",
+      "lon": "80.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කදන්හේන නැගෙනහිර",
+      "en": "Kandanhena East",
+      "slug": "kandanhena-east-lk2103060"
+    },
+    "code": {
+      "id": "LK2103060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.369",
+      "lon": "80.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්දෙකුඹුර",
+      "en": "Kandekumbura",
+      "slug": "kandekumbura-lk2103255"
+    },
+    "code": {
+      "id": "LK2103255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.354",
+      "lon": "80.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කන්නදෙණිය",
+      "en": "Kannadeniya",
+      "slug": "kannadeniya-lk2103160"
+    },
+    "code": {
+      "id": "LK2103160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20062"
+    ],
+    "geo": {
+      "lat": "7.387",
+      "lon": "80.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිණිගම නැගෙනහිර",
+      "en": "Kinigama East",
+      "slug": "kinigama-east-lk2103180"
+    },
+    "code": {
+      "id": "LK2103180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.37",
+      "lon": "80.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිණිගම බටහිර",
+      "en": "Kinigama West",
+      "slug": "kinigama-west-lk2103175"
+    },
+    "code": {
+      "id": "LK2103175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.372",
+      "lon": "80.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිදිවැල්පොළ",
+      "en": "Kirindiwelpola",
+      "slug": "kirindiwelpola-lk2103225"
+    },
+    "code": {
+      "id": "LK2103225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00200"
+    ],
+    "geo": {
+      "lat": "7.336",
+      "lon": "80.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කොබ්බෑගල",
+      "en": "Kobbegala",
+      "slug": "kobbegala-lk2103020"
+    },
+    "code": {
+      "id": "LK2103020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.393",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඹුරේගම",
+      "en": "Kumburegama",
+      "slug": "kumburegama-lk2103075"
+    },
+    "code": {
+      "id": "LK2103075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.358",
+      "lon": "80.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කූරගම",
+      "en": "Kuragama",
+      "slug": "kuragama-lk2103295"
+    },
+    "code": {
+      "id": "LK2103295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.351",
+      "lon": "80.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කූරගම උතුර",
+      "en": "Kuragama North",
+      "slug": "kuragama-north-lk2103230"
+    },
+    "code": {
+      "id": "LK2103230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.36",
+      "lon": "80.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මරවනාගොඩ",
+      "en": "Marawanagoda",
+      "slug": "marawanagoda-lk2103285"
+    },
+    "code": {
+      "id": "LK2103285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20084"
+    ],
+    "geo": {
+      "lat": "7.346",
+      "lon": "80.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ මැදගොඩ",
+      "en": "Medagoda Ihala",
+      "slug": "medagoda-ihala-lk2103195"
+    },
+    "code": {
+      "id": "LK2103195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.37",
+      "lon": "80.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ මැදගොඩ",
+      "en": "Medagoda Pahala",
+      "slug": "medagoda-pahala-lk2103140"
+    },
+    "code": {
+      "id": "LK2103140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.374",
+      "lon": "80.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිගහහේන",
+      "en": "Meegahahena",
+      "slug": "meegahahena-lk2103010"
+    },
+    "code": {
+      "id": "LK2103010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.402",
+      "lon": "80.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මීගහහේන දකුණ",
+      "en": "Meegahahena South",
+      "slug": "meegahahena-south-lk2103005"
+    },
+    "code": {
+      "id": "LK2103005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "60080"
+    ],
+    "geo": {
+      "lat": "7.409",
+      "lon": "80.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිණිගමුව",
+      "en": "Minigamuwa",
+      "slug": "minigamuwa-lk2103325"
+    },
+    "code": {
+      "id": "LK2103325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20109"
+    ],
+    "geo": {
+      "lat": "7.34",
+      "lon": "80.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිණිගමුව ඉහළගම",
+      "en": "Minigamuwa Ihala",
+      "slug": "minigamuwa-ihala-lk2103330"
+    },
+    "code": {
+      "id": "LK2103330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20109"
+    ],
+    "geo": {
+      "lat": "7.337",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කදන්හේන බටහිර",
+      "en": "Namaltenna",
+      "slug": "namaltenna-lk2103065"
+    },
+    "code": {
+      "id": "LK2103065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.371",
+      "lon": "80.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංවල",
+      "en": "Naranwala",
+      "slug": "naranwala-lk2103200"
+    },
+    "code": {
+      "id": "LK2103200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.366",
+      "lon": "80.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නිකතැන්ත",
+      "en": "Nikathenna",
+      "slug": "nikathenna-lk2103235"
+    },
+    "code": {
+      "id": "LK2103235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නියඹේපොළ",
+      "en": "Niyambepola",
+      "slug": "niyambepola-lk2103270"
+    },
+    "code": {
+      "id": "LK2103270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.35",
+      "lon": "80.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නියංගොඩ",
+      "en": "Niyangoda",
+      "slug": "niyangoda-lk2103265"
+    },
+    "code": {
+      "id": "LK2103265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20086"
+    ],
+    "geo": {
+      "lat": "7.349",
+      "lon": "80.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඕපල්ල",
+      "en": "Opalla",
+      "slug": "opalla-lk2103145"
+    },
+    "code": {
+      "id": "LK2103145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.384",
+      "lon": "80.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලේකොටුව",
+      "en": "Pallekotuwa",
+      "slug": "pallekotuwa-lk2103315"
+    },
+    "code": {
+      "id": "LK2103315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "00200"
+    ],
+    "geo": {
+      "lat": "7.33",
+      "lon": "80.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පාළුකෝපිවත්ත",
+      "en": "Palukopi Watta",
+      "slug": "palukopi-watta-lk2103090"
+    },
+    "code": {
+      "id": "LK2103090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.366",
+      "lon": "80.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරණගම",
+      "en": "Paranagama",
+      "slug": "paranagama-lk2103210"
+    },
+    "code": {
+      "id": "LK2103210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.358",
+      "lon": "80.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පවුල්පාව",
+      "en": "Pavulpawa",
+      "slug": "pavulpawa-lk2103220"
+    },
+    "code": {
+      "id": "LK2103220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පෙතිගේවල",
+      "en": "Pethigewela",
+      "slug": "pethigewela-lk2103125"
+    },
+    "code": {
+      "id": "LK2103125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.379",
+      "lon": "80.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොහොලියද්ද",
+      "en": "Poholiyadda",
+      "slug": "poholiyadda-lk2103305"
+    },
+    "code": {
+      "id": "LK2103305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පොන්නිල",
+      "en": "Ponnila",
+      "slug": "ponnila-lk2103185"
+    },
+    "code": {
+      "id": "LK2103185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.366",
+      "lon": "80.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුබ්බිලිය",
+      "en": "Pubbiliya",
+      "slug": "pubbiliya-lk2103155"
+    },
+    "code": {
+      "id": "LK2103155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.387",
+      "lon": "80.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රොක්හිල්",
+      "en": "Rokhill",
+      "slug": "rokhill-lk2103030"
+    },
+    "code": {
+      "id": "LK2103030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.386",
+      "lon": "80.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තහල්පිටිය",
+      "en": "Thahalpitiya",
+      "slug": "thahalpitiya-lk2103245"
+    },
+    "code": {
+      "id": "LK2103245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.347",
+      "lon": "80.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තැනනේවෙල",
+      "en": "Thennewela",
+      "slug": "thennewela-lk2103335"
+    },
+    "code": {
+      "id": "LK2103335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.34",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩහේනේපොල",
+      "en": "Udahenepola",
+      "slug": "udahenepola-lk2103300"
+    },
+    "code": {
+      "id": "LK2103300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20106"
+    ],
+    "geo": {
+      "lat": "7.338",
+      "lon": "80.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උදලාගම",
+      "en": "Udalagama",
+      "slug": "udalagama-lk2103130"
+    },
+    "code": {
+      "id": "LK2103130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.374",
+      "lon": "80.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩපිටිය",
+      "en": "Udapitiya",
+      "slug": "udapitiya-lk2103105"
+    },
+    "code": {
+      "id": "LK2103105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20100"
+    ],
+    "geo": {
+      "lat": "7.367",
+      "lon": "80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුව",
+      "en": "Uduwa",
+      "slug": "uduwa-lk2103190"
+    },
+    "code": {
+      "id": "LK2103190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20052"
+    ],
+    "geo": {
+      "lat": "7.362",
+      "lon": "80.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK2103215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑත්තෑව",
+      "en": "Wettewa",
+      "slug": "wettewa-lk2103215"
+    },
+    "code": {
+      "id": "LK2103215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK2103",
+      "level": 3,
+      "name": {
+        "local": "තුම්පනේ",
+        "en": "Tumpane",
+        "slug": "tumpane-lk2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK2",
+        "level": 1,
+        "name": {
+          "local": "මධ්‍යම පළාත",
+          "en": "Central",
+          "slug": "central-lk2"
+        }
+      },
+      {
+        "id": "LK21",
+        "level": 2,
+        "name": {
+          "local": "මහනුවර දිස්ත්‍රික",
+          "en": "Kandy",
+          "slug": "kandy-lk21"
+        }
+      },
+      {
+        "id": "LK2103",
+        "level": 3,
+        "name": {
+          "local": "තුම්පනේ",
+          "en": "Tumpane",
+          "slug": "tumpane-lk2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "20108"
+    ],
+    "geo": {
+      "lat": "7.364",
+      "lon": "80.513"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

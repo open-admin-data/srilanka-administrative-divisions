@@ -1,0 +1,5982 @@
+[
+  {
+    "id": "LK1233185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අහුගම්මන",
+      "en": "Ahugammana",
+      "slug": "ahugammana-lk1233185"
+    },
+    "code": {
+      "id": "LK1233185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11692"
+    ],
+    "geo": {
+      "lat": "6.995",
+      "lon": "80.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233460",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අක්බාර්ටවුන්",
+      "en": "Akbar Town",
+      "slug": "akbar-town-lk1233460"
+    },
+    "code": {
+      "id": "LK1233460",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.992",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අඹගස්පිටිය",
+      "en": "Ambagaspitiya",
+      "slug": "ambagaspitiya-lk1233040"
+    },
+    "code": {
+      "id": "LK1233040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.08",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුකුඹුර",
+      "en": "Amunukumbura",
+      "slug": "amunukumbura-lk1233075"
+    },
+    "code": {
+      "id": "LK1233075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.048",
+      "lon": "80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අමුණුකුඹුර දකුණ",
+      "en": "Amunukumbura South",
+      "slug": "amunukumbura-south-lk1233125"
+    },
+    "code": {
+      "id": "LK1233125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233420",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අප්පු‍ගෙවත්ත",
+      "en": "Appugewatta",
+      "slug": "appugewatta-lk1233420"
+    },
+    "code": {
+      "id": "LK1233420",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.003",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරමංගොඩ",
+      "en": "Aramangoda",
+      "slug": "aramangoda-lk1233145"
+    },
+    "code": {
+      "id": "LK1233145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10712"
+    ],
+    "geo": {
+      "lat": "7.032",
+      "lon": "80.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අරමංගොඩ උතුර",
+      "en": "Aramangoda North",
+      "slug": "aramangoda-north-lk1233115"
+    },
+    "code": {
+      "id": "LK1233115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10712"
+    ],
+    "geo": {
+      "lat": "7.032",
+      "lon": "80.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බලිවිල",
+      "en": "Balivila",
+      "slug": "balivila-lk1233130"
+    },
+    "code": {
+      "id": "LK1233130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11725"
+    ],
+    "geo": {
+      "lat": "7.043",
+      "lon": "80.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටේපොල",
+      "en": "Batepola",
+      "slug": "batepola-lk1233070"
+    },
+    "code": {
+      "id": "LK1233070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.062",
+      "lon": "80.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බටේපොල උතුර",
+      "en": "Batepola North",
+      "slug": "batepola-north-lk1233065"
+    },
+    "code": {
+      "id": "LK1233065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.064",
+      "lon": "80.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුත්පිටිය උතුර",
+      "en": "Buthpitiya North",
+      "slug": "buthpitiya-north-lk1233085"
+    },
+    "code": {
+      "id": "LK1233085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.058",
+      "lon": "80.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බුත්පිටිය දකුණ",
+      "en": "Buthpitiya South",
+      "slug": "buthpitiya-south-lk1233100"
+    },
+    "code": {
+      "id": "LK1233100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "80.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233390",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුපිටිය නැගෙනහිර",
+      "en": "Dalupitiya East",
+      "slug": "dalupitiya-east-lk1233390"
+    },
+    "code": {
+      "id": "LK1233390",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.995",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233400",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුපිටිය දකුණ",
+      "en": "Dalupitiya South",
+      "slug": "dalupitiya-south-lk1233400"
+    },
+    "code": {
+      "id": "LK1233400",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.994",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233405",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දළුපිටිය බටහිර",
+      "en": "Dalupitiya West",
+      "slug": "dalupitiya-west-lk1233405"
+    },
+    "code": {
+      "id": "LK1233405",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "6.997",
+      "lon": "79.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දංගහවෙල",
+      "en": "Dangahawela",
+      "slug": "dangahawela-lk1233260"
+    },
+    "code": {
+      "id": "LK1233260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11011"
+    ],
+    "geo": {
+      "lat": "7.039",
+      "lon": "79.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්දෙණිය නැගෙනහිර",
+      "en": "Eldeniya East",
+      "slug": "eldeniya-east-lk1233330"
+    },
+    "code": {
+      "id": "LK1233330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.004",
+      "lon": "79.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇල්දෙණිය බටහිර",
+      "en": "Eldeniya West",
+      "slug": "eldeniya-west-lk1233335"
+    },
+    "code": {
+      "id": "LK1233335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.005",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233435",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එ‍‍‍ඩේරමුල්ල නැගෙ",
+      "en": "Enderamulla East",
+      "slug": "enderamulla-east-lk1233435"
+    },
+    "code": {
+      "id": "LK1233435",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.993",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233430",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එඩේරමුල්ල දකුණ",
+      "en": "Enderamulla South",
+      "slug": "enderamulla-south-lk1233430"
+    },
+    "code": {
+      "id": "LK1233430",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "6.998",
+      "lon": "79.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233450",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එඩේරමුල්ල බටහිර",
+      "en": "Enderamulla West",
+      "slug": "enderamulla-west-lk1233450"
+    },
+    "code": {
+      "id": "LK1233450",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.993",
+      "lon": "79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටිකෙහෙල්ගල්ල නැග",
+      "en": "Etikehelgalla East",
+      "slug": "etikehelgalla-east-lk1233160"
+    },
+    "code": {
+      "id": "LK1233160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11710"
+    ],
+    "geo": {
+      "lat": "7.028",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටිකෙහෙල්ගල්ල බටහ",
+      "en": "Etikehelgalla West",
+      "slug": "etikehelgalla-west-lk1233165"
+    },
+    "code": {
+      "id": "LK1233165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.03",
+      "lon": "80.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනහේන නැගෙනහිර",
+      "en": "Gonahena East",
+      "slug": "gonahena-east-lk1233310"
+    },
+    "code": {
+      "id": "LK1233310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.001",
+      "lon": "79.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනහේන උතුර",
+      "en": "Gonahena North",
+      "slug": "gonahena-north-lk1233315"
+    },
+    "code": {
+      "id": "LK1233315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.005",
+      "lon": "79.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනහේන දකුණ",
+      "en": "Gonahena South",
+      "slug": "gonahena-south-lk1233320"
+    },
+    "code": {
+      "id": "LK1233320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "6.995",
+      "lon": "79.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගෝනහේන බටහිර",
+      "en": "Gonahena West",
+      "slug": "gonahena-west-lk1233325"
+    },
+    "code": {
+      "id": "LK1233325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "6.998",
+      "lon": "79.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233415",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොංගිතොට",
+      "en": "Gongithota",
+      "slug": "gongithota-lk1233415"
+    },
+    "code": {
+      "id": "LK1233415",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.004",
+      "lon": "79.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233425",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොංගිතොට බටහිර",
+      "en": "Gongithota West",
+      "slug": "gongithota-west-lk1233425"
+    },
+    "code": {
+      "id": "LK1233425",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.999",
+      "lon": "79.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනේගම",
+      "en": "Henegama",
+      "slug": "henegama-lk1233155"
+    },
+    "code": {
+      "id": "LK1233155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11710"
+    ],
+    "geo": {
+      "lat": "7.023",
+      "lon": "80.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කරගහමුන නැගෙන",
+      "en": "Ihala Karagahamuna East",
+      "slug": "ihala-karagahamuna-east-lk1233350"
+    },
+    "code": {
+      "id": "LK1233350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.016",
+      "lon": "79.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කරගහමුන උතුර",
+      "en": "Ihala Karagahamuna North",
+      "slug": "ihala-karagahamuna-north-lk1233355"
+    },
+    "code": {
+      "id": "LK1233355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.014",
+      "lon": "79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඉහළ කරගහමුන දකුණ",
+      "en": "Ihala Karagahamuna South",
+      "slug": "ihala-karagahamuna-south-lk1233345"
+    },
+    "code": {
+      "id": "LK1233345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.006",
+      "lon": "79.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කහටාන",
+      "en": "Kahatana",
+      "slug": "kahatana-lk1233150"
+    },
+    "code": {
+      "id": "LK1233150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11710"
+    ],
+    "geo": {
+      "lat": "7.03",
+      "lon": "80.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඳුමුල්ල",
+      "en": "Kandumulla",
+      "slug": "kandumulla-lk1233050"
+    },
+    "code": {
+      "id": "LK1233050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.072",
+      "lon": "80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දලියද්දපාලුව",
+      "en": "Kendaliyeddapaluwa East",
+      "slug": "kendaliyeddapaluwa-east-lk1233250"
+    },
+    "code": {
+      "id": "LK1233250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.038",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දලියද්දපාලුව",
+      "en": "Kendaliyeddapaluwa North",
+      "slug": "kendaliyeddapaluwa-north-lk1233255"
+    },
+    "code": {
+      "id": "LK1233255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11020"
+    ],
+    "geo": {
+      "lat": "7.052",
+      "lon": "79.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කැන්දලියද්දපාලුව",
+      "en": "Kendaliyeddapaluwa West",
+      "slug": "kendaliyeddapaluwa-west-lk1233265"
+    },
+    "code": {
+      "id": "LK1233265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.035",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිඹුල්ගොඩ",
+      "en": "Kimbulgoda",
+      "slug": "kimbulgoda-lk1233005"
+    },
+    "code": {
+      "id": "LK1233005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.068",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිණිගම",
+      "en": "Kinigama",
+      "slug": "kinigama-lk1233015"
+    },
+    "code": {
+      "id": "LK1233015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.063",
+      "lon": "80.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිකිත්ත නැගෙනහි",
+      "en": "Kirikitta East",
+      "slug": "kirikitta-east-lk1233175"
+    },
+    "code": {
+      "id": "LK1233175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11710"
+    ],
+    "geo": {
+      "lat": "7.017",
+      "lon": "80.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිකිත්ත උතුර",
+      "en": "Kirikitta North",
+      "slug": "kirikitta-north-lk1233170"
+    },
+    "code": {
+      "id": "LK1233170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11066"
+    ],
+    "geo": {
+      "lat": "7.023",
+      "lon": "80.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිකිත්ත බටහිර",
+      "en": "Kirikitta West",
+      "slug": "kirikitta-west-lk1233180"
+    },
+    "code": {
+      "id": "LK1233180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11710"
+    ],
+    "geo": {
+      "lat": "7.009",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිල්ලවල",
+      "en": "Kirillawala",
+      "slug": "kirillawala-lk1233235"
+    },
+    "code": {
+      "id": "LK1233235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.018",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිල්ලවල උතුර",
+      "en": "Kirillawala North",
+      "slug": "kirillawala-north-lk1233230"
+    },
+    "code": {
+      "id": "LK1233230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "79.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිල්ලවල දකුණ",
+      "en": "Kirillawala South",
+      "slug": "kirillawala-south-lk1233300"
+    },
+    "code": {
+      "id": "LK1233300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.014",
+      "lon": "79.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිල්ලවල බටහිර",
+      "en": "Kirillawala West",
+      "slug": "kirillawala-west-lk1233240"
+    },
+    "code": {
+      "id": "LK1233240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.025",
+      "lon": "79.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233395",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිමැටියාගාර",
+      "en": "Kirimetiyagara",
+      "slug": "kirimetiyagara-lk1233395"
+    },
+    "code": {
+      "id": "LK1233395",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.001",
+      "lon": "79.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233385",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෝපිවත්ත",
+      "en": "Kopiwatta",
+      "slug": "kopiwatta-lk1233385"
+    },
+    "code": {
+      "id": "LK1233385",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "6.997",
+      "lon": "79.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහර නුගේගොඩ නැගෙනහ",
+      "en": "Mahara Nugegoda East",
+      "slug": "mahara-nugegoda-east-lk1233280"
+    },
+    "code": {
+      "id": "LK1233280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.027",
+      "lon": "79.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහර නුගේගොඩ උතුර",
+      "en": "Mahara Nugegoda North",
+      "slug": "mahara-nugegoda-north-lk1233270"
+    },
+    "code": {
+      "id": "LK1233270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.024",
+      "lon": "79.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහර නුගේගොඩ දකුණ",
+      "en": "Mahara Nugegoda South",
+      "slug": "mahara-nugegoda-south-lk1233360"
+    },
+    "code": {
+      "id": "LK1233360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.017",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහර නුගේගොඩ බටහිර",
+      "en": "Mahara Nugegoda West",
+      "slug": "mahara-nugegoda-west-lk1233275"
+    },
+    "code": {
+      "id": "LK1233275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11012"
+    ],
+    "geo": {
+      "lat": "7.026",
+      "lon": "79.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාහරගම",
+      "en": "Maharagama",
+      "slug": "maharagama-lk1233020"
+    },
+    "code": {
+      "id": "LK1233020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.056",
+      "lon": "80.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාළිගාතැන්න",
+      "en": "Maligathenna",
+      "slug": "maligathenna-lk1233060"
+    },
+    "code": {
+      "id": "LK1233060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.062",
+      "lon": "80.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මල්වතුහිරිපිටිය",
+      "en": "Malwathuhiripitiya",
+      "slug": "malwathuhiripitiya-lk1233080"
+    },
+    "code": {
+      "id": "LK1233080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.052",
+      "lon": "80.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංවල",
+      "en": "Naranwala",
+      "slug": "naranwala-lk1233195"
+    },
+    "code": {
+      "id": "LK1233195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11063"
+    ],
+    "geo": {
+      "lat": "7.01",
+      "lon": "80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංවල දකුණ",
+      "en": "Naranwala South",
+      "slug": "naranwala-south-lk1233190"
+    },
+    "code": {
+      "id": "LK1233190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11063"
+    ],
+    "geo": {
+      "lat": "7.002",
+      "lon": "80.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233445",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාතුඩුව",
+      "en": "Nathuduwa",
+      "slug": "nathuduwa-lk1233445"
+    },
+    "code": {
+      "id": "LK1233445",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11600"
+    ],
+    "geo": {
+      "lat": "6.991",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233455",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාතුඩුව බටහිර",
+      "en": "Nathuduwa West",
+      "slug": "nathuduwa-west-lk1233455"
+    },
+    "code": {
+      "id": "LK1233455",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11104"
+    ],
+    "geo": {
+      "lat": "6.989",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීලම්මහර උතුර",
+      "en": "Neelamahara North",
+      "slug": "neelamahara-north-lk1233105"
+    },
+    "code": {
+      "id": "LK1233105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.046",
+      "lon": "80.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නීලම්මහර දකුණ",
+      "en": "Neelamahara South",
+      "slug": "neelamahara-south-lk1233110"
+    },
+    "code": {
+      "id": "LK1233110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.04",
+      "lon": "80.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233365",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නැලිගම",
+      "en": "Neligama",
+      "slug": "neligama-lk1233365"
+    },
+    "code": {
+      "id": "LK1233365",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.02",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233375",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කරගහමුන නැගෙනහ",
+      "en": "Pahala Karagahamuna East",
+      "slug": "pahala-karagahamuna-east-lk1233375"
+    },
+    "code": {
+      "id": "LK1233375",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.006",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233370",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කරගහමුන උතුර",
+      "en": "Pahala Karagahamuna North",
+      "slug": "pahala-karagahamuna-north-lk1233370"
+    },
+    "code": {
+      "id": "LK1233370",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.013",
+      "lon": "79.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233380",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පහළ කරගහමුන බටහිර",
+      "en": "Pahala Karagahamuna West",
+      "slug": "pahala-karagahamuna-west-lk1233380"
+    },
+    "code": {
+      "id": "LK1233380",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.002",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පස්ගම්මන",
+      "en": "Pasgammana",
+      "slug": "pasgammana-lk1233055"
+    },
+    "code": {
+      "id": "LK1233055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.059",
+      "lon": "80.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිළිකුත්තුව",
+      "en": "Pilikuttuwa",
+      "slug": "pilikuttuwa-lk1233030"
+    },
+    "code": {
+      "id": "LK1233030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.063",
+      "lon": "80.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233440",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නමැද",
+      "en": "Pinnameda",
+      "slug": "pinnameda-lk1233440"
+    },
+    "code": {
+      "id": "LK1233440",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "6.997",
+      "lon": "79.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233410",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පින්නමැද බටහිර",
+      "en": "Pinnameda West",
+      "slug": "pinnameda-west-lk1233410"
+    },
+    "code": {
+      "id": "LK1233410",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11010"
+    ],
+    "geo": {
+      "lat": "7.002",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිටුවල්ගොඩ",
+      "en": "Pituwalgoda",
+      "slug": "pituwalgoda-lk1233010"
+    },
+    "code": {
+      "id": "LK1233010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11054"
+    ],
+    "geo": {
+      "lat": "7.072",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුවක්පිටිය",
+      "en": "Puwakpitiya",
+      "slug": "puwakpitiya-lk1233120"
+    },
+    "code": {
+      "id": "LK1233120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11724"
+    ],
+    "geo": {
+      "lat": "7.041",
+      "lon": "80.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුවක්වැටිය",
+      "en": "Puwakwetiya",
+      "slug": "puwakwetiya-lk1233340"
+    },
+    "code": {
+      "id": "LK1233340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11640"
+    ],
+    "geo": {
+      "lat": "7.011",
+      "lon": "79.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "රම්මුතුගල",
+      "en": "Rammuthugala",
+      "slug": "rammuthugala-lk1233295"
+    },
+    "code": {
+      "id": "LK1233295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.014",
+      "lon": "79.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සිව්රළුමුල්ල",
+      "en": "Siwralumulla",
+      "slug": "siwralumulla-lk1233025"
+    },
+    "code": {
+      "id": "LK1233025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.051",
+      "lon": "80.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සූරියපාලුව නැ‍‍ගෙ",
+      "en": "Sooriyapaluwa East",
+      "slug": "sooriyapaluwa-east-lk1233285"
+    },
+    "code": {
+      "id": "LK1233285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.021",
+      "lon": "79.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සූරියපාලුව උතුර",
+      "en": "Sooriyapaluwa North",
+      "slug": "sooriyapaluwa-north-lk1233245"
+    },
+    "code": {
+      "id": "LK1233245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11856"
+    ],
+    "geo": {
+      "lat": "7.032",
+      "lon": "79.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සූරියපාලුව දකුණ",
+      "en": "Sooriyapaluwa South",
+      "slug": "sooriyapaluwa-south-lk1233290"
+    },
+    "code": {
+      "id": "LK1233290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.015",
+      "lon": "79.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුපිල නැගෙනහිර",
+      "en": "Udupila East",
+      "slug": "udupila-east-lk1233200"
+    },
+    "code": {
+      "id": "LK1233200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11063"
+    ],
+    "geo": {
+      "lat": "7.007",
+      "lon": "80.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුපිල උතුර",
+      "en": "Udupila North",
+      "slug": "udupila-north-lk1233210"
+    },
+    "code": {
+      "id": "LK1233210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11700"
+    ],
+    "geo": {
+      "lat": "7.003",
+      "lon": "80.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩුපිල දකුණ",
+      "en": "Udupila South",
+      "slug": "udupila-south-lk1233205"
+    },
+    "code": {
+      "id": "LK1233205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11063"
+    ],
+    "geo": {
+      "lat": "6.999",
+      "lon": "80.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුවල නැගෙනහිර",
+      "en": "Uruwala East",
+      "slug": "uruwala-east-lk1233090"
+    },
+    "code": {
+      "id": "LK1233090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.048",
+      "lon": "80.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඌරුවල බටහිර",
+      "en": "Uruwala West",
+      "slug": "uruwala-west-lk1233095"
+    },
+    "code": {
+      "id": "LK1233095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11720"
+    ],
+    "geo": {
+      "lat": "7.044",
+      "lon": "80.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විලිඹුල උතුර",
+      "en": "Vilimbula North",
+      "slug": "vilimbula-north-lk1233135"
+    },
+    "code": {
+      "id": "LK1233135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10712"
+    ],
+    "geo": {
+      "lat": "7.029",
+      "lon": "80.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "විලිඹුල දකුණ",
+      "en": "Vilimbula South",
+      "slug": "vilimbula-south-lk1233140"
+    },
+    "code": {
+      "id": "LK1233140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10712"
+    ],
+    "geo": {
+      "lat": "7.021",
+      "lon": "80.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වරපලාන",
+      "en": "Warapalana",
+      "slug": "warapalana-lk1233045"
+    },
+    "code": {
+      "id": "LK1233045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.076",
+      "lon": "80.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑබඩ නැගෙනහිර",
+      "en": "Webada East",
+      "slug": "webada-east-lk1233305"
+    },
+    "code": {
+      "id": "LK1233305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.013",
+      "lon": "79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑබඩ උතුර",
+      "en": "Webada North",
+      "slug": "webada-north-lk1233220"
+    },
+    "code": {
+      "id": "LK1233220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.023",
+      "lon": "79.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑබඩ දකුණ",
+      "en": "Webada South",
+      "slug": "webada-south-lk1233215"
+    },
+    "code": {
+      "id": "LK1233215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11858"
+    ],
+    "geo": {
+      "lat": "7.02",
+      "lon": "79.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑබඩ බටහිර",
+      "en": "Webada West",
+      "slug": "webada-west-lk1233225"
+    },
+    "code": {
+      "id": "LK1233225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11850"
+    ],
+    "geo": {
+      "lat": "7.025",
+      "lon": "79.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1233035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "යොන්ගම්මුල්ල",
+      "en": "Yongammulla",
+      "slug": "yongammulla-lk1233035"
+    },
+    "code": {
+      "id": "LK1233035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1233",
+      "level": 3,
+      "name": {
+        "local": "මහර",
+        "en": "Mahara",
+        "slug": "mahara-lk1233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK12",
+        "level": 2,
+        "name": {
+          "local": "ගම්පහ දිස්ත්‍රික්",
+          "en": "Gampaha",
+          "slug": "gampaha-lk12"
+        }
+      },
+      {
+        "id": "LK1233",
+        "level": 3,
+        "name": {
+          "local": "මහර",
+          "en": "Mahara",
+          "slug": "mahara-lk1233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "11052"
+    ],
+    "geo": {
+      "lat": "7.07",
+      "lon": "80.055"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

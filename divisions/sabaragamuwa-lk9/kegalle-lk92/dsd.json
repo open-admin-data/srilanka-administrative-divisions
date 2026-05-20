@@ -1,0 +1,640 @@
+[
+  {
+    "id": "LK9209",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "අරණායක",
+      "en": "Aranayake",
+      "slug": "aranayake-lk9209"
+    },
+    "code": {
+      "id": "LK9209",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 61
+    },
+    "zip_codes": [
+      "71540"
+    ],
+    "geo": {
+      "lat": "7.159",
+      "lon": "80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9224",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "බුලත්කොහුපිටිය",
+      "en": "Bulathkohipitiya",
+      "slug": "bulathkohipitiya-lk9224"
+    },
+    "code": {
+      "id": "LK9224",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 27
+    },
+    "zip_codes": [
+      "71230"
+    ],
+    "geo": {
+      "lat": "7.107",
+      "lon": "80.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9230",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දෙහිඕවිට",
+      "en": "Dehiowita",
+      "slug": "dehiowita-lk9230"
+    },
+    "code": {
+      "id": "LK9230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 39
+    },
+    "zip_codes": [
+      "71417"
+    ],
+    "geo": {
+      "lat": "6.937",
+      "lon": "80.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9233",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "දැරණියගල",
+      "en": "Deraniyagala",
+      "slug": "deraniyagala-lk9233"
+    },
+    "code": {
+      "id": "LK9233",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 26
+    },
+    "zip_codes": [
+      "71403"
+    ],
+    "geo": {
+      "lat": "6.914",
+      "lon": "80.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9215",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "ගලිගමුව",
+      "en": "Galigamuwa",
+      "slug": "galigamuwa-lk9215"
+    },
+    "code": {
+      "id": "LK9215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 51
+    },
+    "zip_codes": [
+      "71044"
+    ],
+    "geo": {
+      "lat": "7.214",
+      "lon": "80.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9212",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "කෑගල්ල",
+      "en": "Kegalle",
+      "slug": "kegalle-lk9212"
+    },
+    "code": {
+      "id": "LK9212",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 61
+    },
+    "zip_codes": [
+      "71210"
+    ],
+    "geo": {
+      "lat": "7.201",
+      "lon": "80.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9206",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "මාවනැල්ල",
+      "en": "Mawanella",
+      "slug": "mawanella-lk9206"
+    },
+    "code": {
+      "id": "LK9206",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 71
+    },
+    "zip_codes": [
+      "71527"
+    ],
+    "geo": {
+      "lat": "7.225",
+      "lon": "80.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9203",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රඹුක්කන",
+      "en": "Rambukkana",
+      "slug": "rambukkana-lk9203"
+    },
+    "code": {
+      "id": "LK9203",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 89
+    },
+    "zip_codes": [
+      "71100"
+    ],
+    "geo": {
+      "lat": "7.322",
+      "lon": "80.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9221",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "රුවන්වැල්ල",
+      "en": "Ruwanwella",
+      "slug": "ruwanwella-lk9221"
+    },
+    "code": {
+      "id": "LK9221",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 38
+    },
+    "zip_codes": [
+      "71303"
+    ],
+    "geo": {
+      "lat": "7.067",
+      "lon": "80.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9218",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "වරකාපොළ",
+      "en": "Warakapola",
+      "slug": "warakapola-lk9218"
+    },
+    "code": {
+      "id": "LK9218",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 78
+    },
+    "zip_codes": [
+      "71601"
+    ],
+    "geo": {
+      "lat": "7.206",
+      "lon": "80.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK9227",
+    "level": 3,
+    "level_name": {
+      "local": "ප්‍රාදේශීය ලේකම් කොට්ඨාශය",
+      "en": "Divisional Secretariat"
+    },
+    "name": {
+      "local": "යටියන්තොට",
+      "en": "Yatiyantota",
+      "slug": "yatiyantota-lk9227"
+    },
+    "code": {
+      "id": "LK9227",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK92",
+      "level": 2,
+      "name": {
+        "local": "කෑගල්ල දිස්ත්‍රික",
+        "en": "Kegalle",
+        "slug": "kegalle-lk92"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK9",
+        "level": 1,
+        "name": {
+          "local": "සබරගමුව පළාත",
+          "en": "Sabaragamuwa",
+          "slug": "sabaragamuwa-lk9"
+        }
+      },
+      {
+        "id": "LK92",
+        "level": 2,
+        "name": {
+          "local": "කෑගල්ල දිස්ත්‍රික",
+          "en": "Kegalle",
+          "slug": "kegalle-lk92"
+        }
+      }
+    ],
+    "children_count": {
+      "gnd": 32
+    },
+    "zip_codes": [
+      "71724"
+    ],
+    "geo": {
+      "lat": "7.019",
+      "lon": "80.37"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

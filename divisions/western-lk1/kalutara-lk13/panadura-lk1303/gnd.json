@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "LK1303100",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "අම්බලන්දූව",
+      "en": "Ambalanduwa",
+      "slug": "ambalanduwa-lk1303100"
+    },
+    "code": {
+      "id": "LK1303100",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.74",
+      "lon": "79.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303205",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවීදිය",
+      "en": "Bazaar",
+      "slug": "bazaar-lk1303205"
+    },
+    "code": {
+      "id": "LK1303205",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.714",
+      "lon": "79.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303190",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවීදිය උතුර",
+      "en": "Bazaar North",
+      "slug": "bazaar-north-lk1303190"
+    },
+    "code": {
+      "id": "LK1303190",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.719",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303200",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කඩවීදිය බටහිර",
+      "en": "Bazaar West",
+      "slug": "bazaar-west-lk1303200"
+    },
+    "code": {
+      "id": "LK1303200",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.714",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303135",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "බෙක්කේගම",
+      "en": "Bekkegama",
+      "slug": "bekkegama-lk1303135"
+    },
+    "code": {
+      "id": "LK1303135",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.733",
+      "lon": "79.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303280",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිබ්බැද්ද",
+      "en": "Dibbedda",
+      "slug": "dibbedda-lk1303280"
+    },
+    "code": {
+      "id": "LK1303280",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.7",
+      "lon": "79.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303285",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිබ්බැද්ද උතුර",
+      "en": "Dibbedda North",
+      "slug": "dibbedda-north-lk1303285"
+    },
+    "code": {
+      "id": "LK1303285",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.695",
+      "lon": "79.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303045",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "දිග්ගල",
+      "en": "Diggala",
+      "slug": "diggala-lk1303045"
+    },
+    "code": {
+      "id": "LK1303045",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.755",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303220",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "එළුවිල",
+      "en": "Eluvila",
+      "slug": "eluvila-lk1303220"
+    },
+    "code": {
+      "id": "LK1303220",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.71",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303180",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ඇටඹගොඩ",
+      "en": "Etambagoda",
+      "slug": "etambagoda-lk1303180"
+    },
+    "code": {
+      "id": "LK1303180",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.718",
+      "lon": "79.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303110",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්තුඩේ",
+      "en": "Galthude",
+      "slug": "galthude-lk1303110"
+    },
+    "code": {
+      "id": "LK1303110",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.738",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303105",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගල්තුඩේ උතුර",
+      "en": "Galthude North",
+      "slug": "galthude-north-lk1303105"
+    },
+    "code": {
+      "id": "LK1303105",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303025",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකාන",
+      "en": "Gorakana",
+      "slug": "gorakana-lk1303025"
+    },
+    "code": {
+      "id": "LK1303025",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.763",
+      "lon": "79.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303030",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකාන දකුණ",
+      "en": "Gorakana South",
+      "slug": "gorakana-south-lk1303030"
+    },
+    "code": {
+      "id": "LK1303030",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.76",
+      "lon": "79.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303090",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "ගොරකපොල",
+      "en": "Gorakapola",
+      "slug": "gorakapola-lk1303090"
+    },
+    "code": {
+      "id": "LK1303090",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.739",
+      "lon": "79.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303060",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හේනමුල්ල",
+      "en": "Henamulla",
+      "slug": "henamulla-lk1303060"
+    },
+    "code": {
+      "id": "LK1303060",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.746",
+      "lon": "79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303120",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරණ",
+      "en": "Hirana",
+      "slug": "hirana-lk1303120"
+    },
+    "code": {
+      "id": "LK1303120",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.738",
+      "lon": "79.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303115",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හිරණ බටහිර",
+      "en": "Hirana West",
+      "slug": "hirana-west-lk1303115"
+    },
+    "code": {
+      "id": "LK1303115",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10306"
+    ],
+    "geo": {
+      "lat": "6.74",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303010",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරේතුඩුව",
+      "en": "Horethuduwa",
+      "slug": "horethuduwa-lk1303010"
+    },
+    "code": {
+      "id": "LK1303010",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.772",
+      "lon": "79.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303015",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරේතුඩුව මධ්‍යම",
+      "en": "Horethuduwa Central",
+      "slug": "horethuduwa-central-lk1303015"
+    },
+    "code": {
+      "id": "LK1303015",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.77",
+      "lon": "79.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303005",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරේතුඩුව උතුර",
+      "en": "Horethuduwa North",
+      "slug": "horethuduwa-north-lk1303005"
+    },
+    "code": {
+      "id": "LK1303005",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.774",
+      "lon": "79.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303020",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "හොරේතුඩුව දකුණ",
+      "en": "Horethuduwa South",
+      "slug": "horethuduwa-south-lk1303020"
+    },
+    "code": {
+      "id": "LK1303020",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "10400"
+    ],
+    "geo": {
+      "lat": "6.767",
+      "lon": "79.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303255",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුදෑවල",
+      "en": "Kaludewala",
+      "slug": "kaludewala-lk1303255"
+    },
+    "code": {
+      "id": "LK1303255",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.703",
+      "lon": "79.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303260",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කළුදෑවල නැගෙනහිර",
+      "en": "Kaludewala East",
+      "slug": "kaludewala-east-lk1303260"
+    },
+    "code": {
+      "id": "LK1303260",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.703",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303050",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කෙසෙල්වත්ත",
+      "en": "Keselwatta",
+      "slug": "keselwatta-lk1303050"
+    },
+    "code": {
+      "id": "LK1303050",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.751",
+      "lon": "79.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303165",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කිරිබේරිය",
+      "en": "Kiriberiya",
+      "slug": "kiriberiya-lk1303165"
+    },
+    "code": {
+      "id": "LK1303165",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.731",
+      "lon": "79.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303340",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුඩා වාද්දුව",
+      "en": "Kuda Wadduwa",
+      "slug": "kuda-wadduwa-lk1303340"
+    },
+    "code": {
+      "id": "LK1303340",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.666",
+      "lon": "79.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303175",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "කුරුප්පුමුල්ල",
+      "en": "Kuruppumulla",
+      "slug": "kuruppumulla-lk1303175"
+    },
+    "code": {
+      "id": "LK1303175",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.722",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303330",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මහ වාද්දුව",
+      "en": "Maha Wadduwa",
+      "slug": "maha-wadduwa-lk1303330"
+    },
+    "code": {
+      "id": "LK1303330",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.68",
+      "lon": "79.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303170",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලමුල්ල නැගෙනහිර",
+      "en": "Malamulla",
+      "slug": "malamulla-lk1303170"
+    },
+    "code": {
+      "id": "LK1303170",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.72",
+      "lon": "79.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303160",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මාලමුල්ල බටහිර",
+      "en": "Malamulla West",
+      "slug": "malamulla-west-lk1303160"
+    },
+    "code": {
+      "id": "LK1303160",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12524"
+    ],
+    "geo": {
+      "lat": "6.725",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303070",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මිරියවත්ත",
+      "en": "Miriyawatta",
+      "slug": "miriyawatta-lk1303070"
+    },
+    "code": {
+      "id": "LK1303070",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.749",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303350",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිගොඩ",
+      "en": "Molligoda",
+      "slug": "molligoda-lk1303350"
+    },
+    "code": {
+      "id": "LK1303350",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.655",
+      "lon": "79.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303355",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිගොඩ උතුර",
+      "en": "Molligoda North",
+      "slug": "molligoda-north-lk1303355"
+    },
+    "code": {
+      "id": "LK1303355",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.66",
+      "lon": "79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303360",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොල්ලිගොඩ දකුණ",
+      "en": "Molligoda South",
+      "slug": "molligoda-south-lk1303360"
+    },
+    "code": {
+      "id": "LK1303360",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12580"
+    ],
+    "geo": {
+      "lat": "6.653",
+      "lon": "79.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303265",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "මොරවින්න",
+      "en": "Moravinna",
+      "slug": "moravinna-lk1303265"
+    },
+    "code": {
+      "id": "LK1303265",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.703",
+      "lon": "79.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303275",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලූරුව",
+      "en": "Nallooruwa",
+      "slug": "nallooruwa-lk1303275"
+    },
+    "code": {
+      "id": "LK1303275",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.696",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303270",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නල්ලූරුව උතුර",
+      "en": "Nallooruwa North",
+      "slug": "nallooruwa-north-lk1303270"
+    },
+    "code": {
+      "id": "LK1303270",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.699",
+      "lon": "79.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303290",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "නාරංපිටිය",
+      "en": "Narampitiya",
+      "slug": "narampitiya-lk1303290"
+    },
+    "code": {
+      "id": "LK1303290",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.689",
+      "lon": "79.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303315",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලියමංකඩ",
+      "en": "Pallimankada",
+      "slug": "pallimankada-lk1303315"
+    },
+    "code": {
+      "id": "LK1303315",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.673",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303085",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පල්ලිමුල්ල",
+      "en": "Pallimulla",
+      "slug": "pallimulla-lk1303085"
+    },
+    "code": {
+      "id": "LK1303085",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.743",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303040",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරත්ත",
+      "en": "Paratta",
+      "slug": "paratta-lk1303040"
+    },
+    "code": {
+      "id": "LK1303040",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.762",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303035",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පරත්ත බටහිර",
+      "en": "Paratta West",
+      "slug": "paratta-west-lk1303035"
+    },
+    "code": {
+      "id": "LK1303035",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.758",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303335",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිඑළිය",
+      "en": "Pattieliya",
+      "slug": "pattieliya-lk1303335"
+    },
+    "code": {
+      "id": "LK1303335",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.667",
+      "lon": "79.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303240",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය",
+      "en": "Pattiya",
+      "slug": "pattiya-lk1303240"
+    },
+    "code": {
+      "id": "LK1303240",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.709",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303185",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය උතුර",
+      "en": "Pattiya North",
+      "slug": "pattiya-north-lk1303185"
+    },
+    "code": {
+      "id": "LK1303185",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.722",
+      "lon": "79.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303250",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පට්ටිය දකුණ",
+      "en": "Pattiya South",
+      "slug": "pattiya-south-lk1303250"
+    },
+    "code": {
+      "id": "LK1303250",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.706",
+      "lon": "79.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303295",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිංවත්ත",
+      "en": "Pinwatta",
+      "slug": "pinwatta-lk1303295"
+    },
+    "code": {
+      "id": "LK1303295",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.689",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303300",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පිංවත්ත බටහිර",
+      "en": "Pinwatta West",
+      "slug": "pinwatta-west-lk1303300"
+    },
+    "code": {
+      "id": "LK1303300",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.689",
+      "lon": "79.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303155",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "පුංචිදෙනිය",
+      "en": "Punchideniya",
+      "slug": "punchideniya-lk1303155"
+    },
+    "code": {
+      "id": "LK1303155",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.724",
+      "lon": "79.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303195",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සාගර පෙදෙස",
+      "en": "Sagara Place",
+      "slug": "sagara-place-lk1303195"
+    },
+    "code": {
+      "id": "LK1303195",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.714",
+      "lon": "79.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303055",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "සරික්කමුල්ල",
+      "en": "Sarikkamulla",
+      "slug": "sarikkamulla-lk1303055"
+    },
+    "code": {
+      "id": "LK1303055",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.754",
+      "lon": "79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303305",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්පිටිය උතුර",
+      "en": "Thalpitiya North",
+      "slug": "thalpitiya-north-lk1303305"
+    },
+    "code": {
+      "id": "LK1303305",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.682",
+      "lon": "79.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303310",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තල්පිටිය දකුණ",
+      "en": "Thalpitiya South",
+      "slug": "thalpitiya-south-lk1303310"
+    },
+    "code": {
+      "id": "LK1303310",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.681",
+      "lon": "79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303130",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්තිරිමුල්ල",
+      "en": "Thanthirimulla",
+      "slug": "thanthirimulla-lk1303130"
+    },
+    "code": {
+      "id": "LK1303130",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.727",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303125",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තන්තිරිමුල්ල නැගෙ",
+      "en": "Thanthirimulla East",
+      "slug": "thanthirimulla-east-lk1303125"
+    },
+    "code": {
+      "id": "LK1303125",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.729",
+      "lon": "79.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303075",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "තොටවත්ත",
+      "en": "Thotawatta",
+      "slug": "thotawatta-lk1303075"
+    },
+    "code": {
+      "id": "LK1303075",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.745",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303150",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උඩහමුල්ල",
+      "en": "Udahamulla",
+      "slug": "udahamulla-lk1303150"
+    },
+    "code": {
+      "id": "LK1303150",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.722",
+      "lon": "79.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303245",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "උයන්කැලේ",
+      "en": "Uyankele",
+      "slug": "uyankele-lk1303245"
+    },
+    "code": {
+      "id": "LK1303245",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.704",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303325",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාද්දුව නැගෙනහිර",
+      "en": "Wadduwa East",
+      "slug": "wadduwa-east-lk1303325"
+    },
+    "code": {
+      "id": "LK1303325",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.669",
+      "lon": "79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303345",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාද්දුව දකුණ",
+      "en": "Wadduwa South",
+      "slug": "wadduwa-south-lk1303345"
+    },
+    "code": {
+      "id": "LK1303345",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.663",
+      "lon": "79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303320",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වාද්දුව බටහිර",
+      "en": "Wadduwa West",
+      "slug": "wadduwa-west-lk1303320"
+    },
+    "code": {
+      "id": "LK1303320",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12560"
+    ],
+    "geo": {
+      "lat": "6.667",
+      "lon": "79.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303145",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලාන",
+      "en": "Walana",
+      "slug": "walana-lk1303145"
+    },
+    "code": {
+      "id": "LK1303145",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.73",
+      "lon": "79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303095",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලාන උතුර",
+      "en": "Walana North",
+      "slug": "walana-north-lk1303095"
+    },
+    "code": {
+      "id": "LK1303095",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.738",
+      "lon": "79.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303140",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලාන දකුණ",
+      "en": "Walana South",
+      "slug": "walana-south-lk1303140"
+    },
+    "code": {
+      "id": "LK1303140",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.731",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303215",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලපල",
+      "en": "Walapala",
+      "slug": "walapala-lk1303215"
+    },
+    "code": {
+      "id": "LK1303215",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.716",
+      "lon": "79.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303210",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වලපල පට්ටිය",
+      "en": "Walapala Pattiya",
+      "slug": "walapala-pattiya-lk1303210"
+    },
+    "code": {
+      "id": "LK1303210",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.715",
+      "lon": "79.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303065",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වත්තල්පොල",
+      "en": "Wattalpola",
+      "slug": "wattalpola-lk1303065"
+    },
+    "code": {
+      "id": "LK1303065",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.742",
+      "lon": "79.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303225",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑකඩ නැගෙනහිර",
+      "en": "Wekada East",
+      "slug": "wekada-east-lk1303225"
+    },
+    "code": {
+      "id": "LK1303225",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.707",
+      "lon": "79.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303230",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑකඩ උතුර",
+      "en": "Wekada North",
+      "slug": "wekada-north-lk1303230"
+    },
+    "code": {
+      "id": "LK1303230",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.711",
+      "lon": "79.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303235",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වෑකඩ බටහිර",
+      "en": "Wekada West",
+      "slug": "wekada-west-lk1303235"
+    },
+    "code": {
+      "id": "LK1303235",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12500"
+    ],
+    "geo": {
+      "lat": "6.709",
+      "lon": "79.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "LK1303080",
+    "level": 4,
+    "level_name": {
+      "local": "ග්‍රාම නිලධාරී කොට්ඨාශය",
+      "en": "GN Division"
+    },
+    "name": {
+      "local": "වේරවත්ත",
+      "en": "Werawatta",
+      "slug": "werawatta-lk1303080"
+    },
+    "code": {
+      "id": "LK1303080",
+      "iso": null
+    },
+    "parent": {
+      "id": "LK1303",
+      "level": 3,
+      "name": {
+        "local": "පානදුර",
+        "en": "Panadura",
+        "slug": "panadura-lk1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "LK1",
+        "level": 1,
+        "name": {
+          "local": "බස්නාහිර පළාත",
+          "en": "Western",
+          "slug": "western-lk1"
+        }
+      },
+      {
+        "id": "LK13",
+        "level": 2,
+        "name": {
+          "local": "කඵතර දිස්ත්‍රික්ක",
+          "en": "Kalutara",
+          "slug": "kalutara-lk13"
+        }
+      },
+      {
+        "id": "LK1303",
+        "level": 3,
+        "name": {
+          "local": "පානදුර",
+          "en": "Panadura",
+          "slug": "panadura-lk1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "12550"
+    ],
+    "geo": {
+      "lat": "6.743",
+      "lon": "79.91"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
