@@ -27,5 +27,9 @@
     "lon": "80.723"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/lk/provinces/central-lk2/",
+    "api": "https://openadmindata.org/api/lk/"
+  }
 }

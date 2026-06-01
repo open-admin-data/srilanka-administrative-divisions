@@ -28,7 +28,11 @@
       "lon": "80.723"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/central-lk2/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK5",
@@ -59,7 +63,11 @@
       "lon": "81.412"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/eastern-lk5/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK7",
@@ -90,7 +98,11 @@
       "lon": "80.485"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/north-central-lk7/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK6",
@@ -121,7 +133,11 @@
       "lon": "80.107"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/north-western-lk6/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK4",
@@ -152,7 +168,11 @@
       "lon": "80.481"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/northern-lk4/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK9",
@@ -183,7 +203,11 @@
       "lon": "80.335"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/sabaragamuwa-lk9/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK3",
@@ -214,7 +238,11 @@
       "lon": "80.461"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/southern-lk3/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK8",
@@ -245,7 +273,11 @@
       "lon": "81.235"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/uva-lk8/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   },
   {
     "id": "LK1",
@@ -276,6 +308,10 @@
       "lon": "80.033"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/lk/provinces/western-lk1/",
+      "api": "https://openadmindata.org/api/lk/"
+    }
   }
 ]

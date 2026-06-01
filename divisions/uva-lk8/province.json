@@ -27,5 +27,9 @@
     "lon": "81.235"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/lk/provinces/uva-lk8/",
+    "api": "https://openadmindata.org/api/lk/"
+  }
 }

@@ -27,5 +27,9 @@
     "lon": "81.412"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/lk/provinces/eastern-lk5/",
+    "api": "https://openadmindata.org/api/lk/"
+  }
 }
